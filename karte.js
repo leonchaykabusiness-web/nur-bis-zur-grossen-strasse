@@ -3,6 +3,8 @@
 const FARBE = { meer: '#74bfe0', versunken: '#86cae7', flach: ['#8fd0ea', '#a9dcf0', '#c9ebf8'], land: ['#ffd968', '#ffe594', '#ffefbb', '#fff6da'],
   weg: '#fffdf6', tinte: '#0c2836', schule: '#c8321f', spiel: '#1c7c43', weiss: '#fff' };
 const KACHEL = 2000, ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 0 = graue Straße, 1 = Wasser. Beim ersten Öffnen läuft es einmal hoch, sonst ist es immer 1 */
+let wasser = 1; const meerfarbe = () => wasser >= 1 ? FARBE.meer : `rgb(${[[150, 116], [161, 191], [166, 224]].map(([a, b]) => Math.round(a + (b - a) * wasser))})`;
 const geholt = {};
 const hole = p => geholt[p] ??= fetch('daten/' + p).then(a => { if (!a.ok) throw Error(p); return a.json(); }).catch(f => { delete geholt[p]; throw f; });
 
@@ -56,11 +58,11 @@ class Karte {
 
 /* Grundbild: Meer, versunkene Stadt, Inseln. hoch[i]: 1 = Land, 0 = unter Wasser; ring[i] = über wie viele große Straßen */
 function grundbild(k, J, hoch, ring, T) {
-  const c = k.x, da = []; c.fillStyle = FARBE.meer; c.fillRect(0, 0, k.W, k.H); k.inWelt();
+  const c = k.x, da = []; c.fillStyle = meerfarbe(); c.fillRect(0, 0, k.W, k.H); k.inWelt();
   for (let i = 0; i < J.p.length; i++) if (k.sicht(J.b[i])) { if (hoch[i] > 0) da.push(i); if (hoch[i] < 1) { c.fillStyle = FARBE.versunken; c.fill(J.p[i], 'evenodd'); } }
   c.lineJoin = c.lineCap = 'round'; c.strokeStyle = '#79c2e1'; c.lineWidth = Math.max(5, .8 / k.S); if (k.S > .04) for (const t of T) c.stroke(t.klein);
-  FARBE.flach.forEach((f, n) => { c.strokeStyle = f; c.lineWidth = [30, 19, 9][n] / k.S; for (const i of da) if (hoch[i] > .5) c.stroke(J.p[i]); });
-  for (const i of da) { c.globalAlpha = hoch[i]; c.fillStyle = FARBE.land[Math.min(3, ring[i] ?? 0)]; c.fill(J.p[i], 'evenodd'); }
+  if (wasser > .3) FARBE.flach.forEach((f, n) => { c.globalAlpha = Math.min(1, (wasser - .3) / .7); c.strokeStyle = f; c.lineWidth = [30, 19, 9][n] / k.S; for (const i of da) if (hoch[i] > .5) c.stroke(J.p[i]); });
+  c.globalAlpha = 1; for (const i of da) { c.globalAlpha = hoch[i]; c.fillStyle = FARBE.land[Math.min(3, ring[i] ?? 0)]; c.fill(J.p[i], 'evenodd'); }
   c.globalAlpha = 1;
   if (k.S > .035) { c.save(); const P = new Path2D(); for (const i of da) if (hoch[i] > .5) P.addPath(J.p[i]); c.clip(P, 'evenodd'); c.strokeStyle = FARBE.weg; c.lineWidth = Math.max(7, 1.1 / k.S); for (const t of T) c.stroke(t.klein); c.restore(); }
   c.strokeStyle = FARBE.tinte; for (const i of da) if (hoch[i] > .5) { c.lineWidth = (ring[i] ? .8 : 2) / k.S; c.stroke(J.p[i]); }
