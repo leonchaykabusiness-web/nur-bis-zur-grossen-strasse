@@ -12,6 +12,7 @@
 <link rel="preload" href="schrift/lesen-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="schrift/lesen-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="stil.css">
+<noscript><style>#rundgang{display:none}</style></noscript>
 </head>
 <body>
 <a class="sprung" href="#befund">Zu den Ergebnissen für ganz Berlin</a>
@@ -19,7 +20,7 @@
 <div class="held">
   <div class="oben">
     <h1>„Du darfst raus. Aber nur bis zur großen Straße.“</h1>
-    <p class="einstieg">Wären Berlins große Straßen Wasser, bestünde die Stadt aus 760 Inseln. Auf welcher lebt euer Kind?</p>
+    <p class="einstieg">Wären Berlins große Straßen Wasser, bestünde die Stadt aus 760 Inseln. Auf welcher lebt euer Kind? <button type="button" id="rundgang"><i aria-hidden="true">?</i>Rundgang</button></p>
     <form id="f" autocomplete="off" data-s="5972" data-nr="17" data-name="Mainzer Straße (Neukölln)"><div class="feld"><label for="str">Eure Straße</label><input type="text" id="str" role="combobox" aria-expanded="false" aria-controls="vor" aria-autocomplete="list" spellcheck="false" value="Mainzer Straße (Neukölln)"><ul id="vor" role="listbox" aria-label="Vorschläge"></ul></div><div class="feld s"><label for="nr">Nummer</label><select id="nr"><option>17</option></select></div></form>
     <p id="fehler" role="alert"></p>
   </div>
@@ -88,7 +89,7 @@
   </div>
 </div></section>
 </main>
-<footer><div class="rand"><p>Beitrag zum Open-Data-Ideenwettbewerb Berlin 2026/27 von Leon Chayka.</p><p>Bei Recherche, Programmierung und Text hat die KI Claude von Anthropic geholfen. Die Seite selbst nutzt keine KI, setzt keine Cookies und lädt nichts von fremden Servern. GitHub stellt sie bereit und <a href="https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages">speichert dabei die IP-Adresse</a>.</p><p><a href="https://github.com/leonchaykabusiness-web/nur-bis-zur-grossen-strasse">Quellcode</a> · <a href="https://leonchayka.de/impressum/">Impressum</a></p></div></footer>
+<footer><div class="rand"><p>Beitrag zum Open-Data-Ideenwettbewerb Berlin 2026/27 von Leon Chayka.</p><p>Bei Recherche, Programmierung und Text hat die KI Claude von Anthropic geholfen. Die Seite selbst nutzt keine KI, setzt keine Cookies und lädt nichts von fremden Servern. GitHub stellt sie bereit und <a href="https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages">speichert dabei die IP-Adresse</a>.</p><p><b>Stimmt etwas nicht, oder fehlt euch etwas?</b> Schreibt mir, die Adresse steht im Impressum. Am besten mit Straße und Hausnummer.</p><p><a href="https://github.com/leonchaykabusiness-web/nur-bis-zur-grossen-strasse">Quellcode</a> · <a href="https://leonchayka.de/impressum/">Impressum</a></p></div></footer>
 <div id="druck"><h2 id="druckort"></h2><p><b id="druckregel"></b> <span id="druckrand"></span></p><img id="druckbild" alt=""><ol id="druckliste"></ol><p>Berlin nur bis zur großen Straße. Daten: Geoportal Berlin, © OpenStreetMap-Mitwirkende</p></div>
 <script src="karte.js" defer></script><script src="seite.js" defer></script>
 </body>
