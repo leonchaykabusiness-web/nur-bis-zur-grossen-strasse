@@ -14,11 +14,11 @@ function zieh(P, p, zu) { for (let i = 0; i < p.length; i += 2) i ? P.lineTo(p[i
 function rahmen(L) { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const p of L) for (let i = 0; i < p.length; i += 2) { a = Math.min(a, p[i]); c = Math.max(c, p[i]); b = Math.min(b, p[i + 1]); d = Math.max(d, p[i + 1]); } return [a, b, c, d]; }
 
 let INSEL = null, vorhanden = new Set();
-const inselnLaden = () => INSEL ??= Promise.all([hole('inseln.json'), hole('karte/liste.json')]).then(([J, L]) => { vorhanden = new Set(L); J.b = []; J.p = J.f.map((F, i) => { const P = new Path2D(), aussen = []; for (const flaeche of F) for (const [n, r] of flaeche.entries()) { const p = punkte(r); zieh(P, p, true); if (!n) aussen.push(p); } J.b[i] = rahmen(aussen); return P; }); return J; });
+const inselnLaden = () => INSEL ??= Promise.all([hole('inseln.json'), hole('karte/liste.json')]).then(([J, L]) => { vorhanden = new Set(L); J.b = []; J.p = J.f.map((F, i) => { const P = new Path2D(), aussen = []; for (const flaeche of F) for (const [n, r] of flaeche.entries()) { const p = punkte(r); zieh(P, p, true); if (!n) aussen.push(p); } J.b[i] = rahmen(aussen); return P; }); return J; }).catch(f => { INSEL = null; throw f; }); /* nach einem Fehler neu versuchen */
 const kacheln = {};
 function kachel(i, j, fertig) {
   const k = i + '_' + j; if (!vorhanden.has(k)) return false;
-  if (kacheln[k] === undefined) { kacheln[k] = null; hole(`karte/${k}.json`).then(T => { const klein = new Path2D(); T.k.forEach(l => zieh(klein, punkte(l))); kacheln[k] = { klein, gross: T.g.map(([n, l]) => ({ n, p: punkte(l) })), spiel: T.s, quer: T.q }; fertig(); }, () => { kacheln[k] = false; }); }
+  if (kacheln[k] === undefined) { kacheln[k] = null; hole(`karte/${k}.json`).then(T => { const klein = new Path2D(); T.k.forEach(l => zieh(klein, punkte(l))); kacheln[k] = { klein, gross: T.g.map(([n, l]) => ({ n, p: punkte(l) })), spiel: T.s, quer: T.q }; fertig(); }, () => { kacheln[k] = false; setTimeout(() => { delete kacheln[k]; fertig(); }, 5000); }); }
   return kacheln[k];
 }
 

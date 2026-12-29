@@ -10,7 +10,7 @@ a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(-
 .rand{max-width:1440px;margin-inline:auto;padding-inline:28px}
 
 /* Erster Bildschirm: das Meer */
-.held{position:relative;display:grid;grid-template-columns:minmax(0,32.5rem) 1fr;grid-template-rows:auto 1fr;min-height:max(100svh,760px);padding:34px 28px 34px max(28px,calc((100vw - 1384px)/2));gap:22px 0;overflow:hidden}
+.held{position:relative;display:grid;grid-template-columns:minmax(0,32.5rem) 1fr;grid-template-rows:auto 1fr;min-height:max(100svh,760px);padding:34px 28px 34px max(28px,calc((100vw - 1384px)/2));gap:22px 0}
 .held>*{position:relative;grid-column:1;z-index:1}.held .oben{z-index:2}.held .bild{position:absolute;inset:0;grid-column:auto;grid-row:auto;z-index:0}.bild canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
 .einstieg{margin:14px 0 20px;max-width:40ch}
 form,.reihe{display:flex;gap:10px}form.freunde,#sf{display:block}.feld{position:relative;flex:1;max-width:21.875rem}.feld.s{flex:0 0 7.25rem}label{display:block;font-weight:700;font-size:1rem;margin-bottom:4px}
@@ -50,12 +50,21 @@ footer{background:var(--tinte);color:#fff;padding-block:40px 50px;font-size:1.03
 
 @media(max-width:68.6875em){
  body{font-size:1.0625rem}.rand{padding-inline:18px}section{padding-block:52px}
- .held{display:flex;flex-direction:column;gap:0;padding:22px 0 30px;min-height:0}.held .oben{order:1}.held .bild{order:3}.held .unten{display:contents}.held>.oben,.unten>*{padding-inline:18px}.antwort{order:2;margin-top:18px;position:relative}.held .zeichen{order:4}#regel{order:5;margin-top:18px}#schule{order:6;margin:20px 18px 0;padding:14px 0 0}.freunde{order:7;margin:20px 18px 0;padding:14px 0 0}.unten .tun{order:8;margin-top:20px}.held .bild{position:relative;height:52svh;min-height:330px;margin-top:14px}.einstieg{margin:10px 0 14px}
+ .held{display:flex;flex-direction:column;gap:0;padding:22px 0 30px;min-height:0}.held .oben{order:1}.held .bild{order:3}.held .unten{display:contents}.held>.oben,.unten>*{padding-inline:18px}.held .antwort{order:2;margin:18px 18px 0;padding:0;position:relative}.held .zeichen{order:4}.held #regel{order:5;margin:18px 18px 0;padding:0}#schule{order:6;margin:20px 18px 0;padding:14px 0 0}.freunde{order:7;margin:20px 18px 0;padding:14px 0 0}.unten .tun{order:8;margin-top:20px}.held .bild{position:relative;height:52svh;min-height:330px;margin-top:14px}.einstieg{margin:10px 0 14px}
  .feld{max-width:none}.feld.s{flex-basis:6.125rem}.regel{grid-template-columns:repeat(3,1fr)}.regel label:first-child{grid-column:1/-1;border-bottom:2px solid var(--tinte)}.regel label:nth-child(2){border-left:0}
  .lupe{right:12px;top:auto;bottom:12px}.held .zeichen{position:static;padding:9px 18px 0;background:none;gap:2px 14px}
  .inselmeer,.zwei,.quer .zwei,.schulwege .zwei{grid-template-columns:minmax(0,1fr)}.inselmeer canvas{order:0}.klebt{position:static}.klebt canvas{height:54svh;min-height:320px}.quer .zwei:not(.probe)>:first-child{order:2}#stellen button{grid-template-columns:1fr}#stellen button>span:nth-of-type(2){text-align:left}
  td.b{width:38%}.schulwege .zwei{margin-top:18px}
 }
+/* Rundgang */
+#rundgang{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}#rundgang i{display:inline-grid;place-items:center;width:1.6em;height:1.6em;margin-right:.4em;border-radius:50%;background:var(--tinte);color:#fff;font-style:normal;line-height:1}
+.rundziel{outline:4px solid var(--tinte);outline-offset:8px}.inselmeer.rundziel{outline-offset:4px}.bild.rundziel{outline-offset:0}
+#rundkarte{position:fixed;z-index:8;right:24px;bottom:24px;width:min(27rem,calc(100% - 48px));max-height:70vh;overflow:auto;background:#fff;color:var(--tinte);border:2px solid var(--tinte);border-radius:0;padding:16px 20px 18px}#rundkarte .zahl{font-size:1rem}#rundkarte .titel{font-weight:700;font-size:1.3125rem;line-height:1.25}#rundkarte .satz{margin-top:4px;line-height:1.4}#rundkarte .wahl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:14px}#rundkarte .wahl .link{margin-left:auto;padding:8px 0}
+#rundkarte .knopf{background:var(--tinte);color:#fff}#rundkarte .zweit{background:#fff;color:var(--tinte);box-shadow:inset 0 0 0 2px var(--tinte)}
+#rundkarte .knopf:hover{background:var(--blau);color:#fff}#rundkarte.links{right:auto;left:24px}
+@media(max-width:40em){#rundkarte,#rundkarte.links{left:0;right:0;bottom:0;width:auto;border-width:2px 0 0;border-radius:0;padding:12px 18px calc(14px + env(safe-area-inset-bottom))}#rundkarte .satz{font-size:1.0625rem}#rundkarte .wahl{margin-top:10px}}
+@media print{#rundkarte,#rundgang{display:none}.rundziel{outline:0}}
+.link{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 /* Sehr schmal oder sehr große Schrift */
 @media(max-width:30em){#grenze:empty{min-height:8.375rem}}
 @media(max-width:24em){p,li,h1,h2,h3,summary,th,label,legend{overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:12 5 5}td.b{width:auto}td.b i{display:none}th,td{padding-right:.5rem}th{overflow-wrap:anywhere}}
