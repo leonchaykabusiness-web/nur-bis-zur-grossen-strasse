@@ -15,6 +15,8 @@ Stand der Daten: 28. Dezember 2026, Ampeln auf der Fahrbahn aus OpenStreetMap vo
 | Schule | Öffentliche Grund- oder Gemeinschaftsschule im eigenen Einschulungsbereich 2027. Bei mehreren zählt die mit den wenigsten großen Straßen | Privatschulen haben keinen Bereich |
 | Neuer Übergang | Stellen alle 40 m, mindestens 60 m vom nächsten Übergang und von jeder amtlich gelisteten Ampel entfernt, ohne durchgehendes Tempo 30. Gezählt werden Wege, die mindestens 100 m kürzer werden. Helfen mehrere Stellen derselben Straße fast gleich viel (mindestens 98 %, höchstens 250 m entfernt), zählt die nächste an einer Einmündung | Die Suche konzentriert sich auf die schnelleren Straßen. An Einmündungen ist ein Übergang eher möglich als auf einer Brücke |
 | Kinder ohne Weg | Rund 420 Kinder erreichen ihre Schule nirgends nur über Übergänge. Sie stehen in `kinder_ohne_weg.csv`, nicht in der Rangliste | Ohne heutigen Weg lässt sich keine Ersparnis in Metern angeben |
+| Zu Freunden | Gezählt werden die großen Straßen, die man mindestens überqueren muss, von Insel zu Insel und nur an Übergängen. Die Entfernung ist die Luftlinie | Es ist kein berechneter Fußweg. Dafür müsste die Seite das ganze Wegenetz laden |
+| Eure Schule | Je Wegstück die Kinder von 6 bis unter 10 Jahren, deren kürzester Schulweg dort entlangführt. Teilen sich Schulen einen Einschulungsbereich, geht jedes Kind zur Schule mit den wenigsten großen Straßen. Gezeigt sind höchstens sechs Übergänge mit mindestens fünf Kindern | Welche Kinder wirklich welche Schule besuchen und wo sie gehen, ist nicht veröffentlicht |
 
 ## Rechenweg
 
@@ -30,6 +32,7 @@ Stand der Daten: 28. Dezember 2026, Ampeln auf der Fahrbahn aus OpenStreetMap vo
 | Ist der gezeichnete Weg so lang wie angegeben? | 6.000 zufällige Schulwege, Abweichung im Median 8 m |
 | Quert der Weg große Straßen nur an Übergängen? | Rund 99 % der Querungen liegen höchstens 60 m von einem eingetragenen Übergang |
 | Liegt die Adresse in ihrer Insel? | 99,8 % |
+| Passen die Kinder je Wegstück zu den Kindern je Übergang und je Schule? | Ja, in allen 395 Einschulungsbereichen, bis auf Rundung |
 | Hängt das Ergebnis an der Definition? | Ohne Klasse IV hätten 61 statt 52 von 100 Kindern die Schule auf der Insel. Ohne die 195 km ergänzten Nebenstraßen und mit 50 statt 35 m Abstand zum Ampelpunkt bleiben es 52 |
 | Gibt es die Ampeln der amtlichen Liste wirklich? | Nicht alle. 109 von 2.305 waren in OpenStreetMap nicht zu finden. Auf dem [Luftbild vom Frühjahr 2026](https://daten.berlin.de/datensaetze/digitale-farbige-trueorthophotos-2026-dop20rgbi-wms-3801a94c) ist bei 10 davon eine Ampelquerung zu erkennen, bei 83 nicht, bei 16 ist es unklar. Die 99 ohne Beleg zählen nicht. Einzeln in `ampeln_luftbild.csv` |
 | Gibt es an den 15 Stellen wirklich keinen Übergang? | Auf dem Luftbild vom Frühjahr 2026 ist an keiner eine Ampel oder ein Zebrastreifen zu sehen |

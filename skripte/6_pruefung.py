@@ -6,7 +6,8 @@ Gerechnet wird hier nur mit den ausgelieferten Dateien und den Rohdaten, nicht m
 3. Liegt die Adresse in der Fläche ihrer Insel?
 4. Öffnet sich die Karte der Inseln richtig, und stimmen ihre Flächen?
 5. Liegen die Unfälle beim Überqueren wirklich so oft auf großen Straßen? (anderer Weg als in Schritt 5: zwei Abstände statt der nächsten Straße)
-6. Stimmen die Zahlen im Text der Seite?
+6. Passen die Kinder je Wegstück („Eure Schule“) zu den Kindern je Übergang und je Schule?
+7. Stimmen die Zahlen im Text der Seite?
 """
 import json
 import pathlib
@@ -71,6 +72,30 @@ for x, y, insel, esb, k, m in probe:
             if not st or min(np.hypot(*(np.array(st) - q).T)) > 60:
                 wild.append(tuple(q.round()))
 laenge = np.array(laenge)
+schief, stellen = [], 0
+for e, B in S['bereich'].items():
+    W = wege.get(int(e)) or js(f'weg/{e}.json')
+    dazu, je_stelle = np.zeros(len(W)), {}
+    for w in W:
+        if w[2] >= 0:
+            dazu[w[2]] += w[4]
+            v = w[2]                    # ein Übergang kann aus mehreren Wegstücken hintereinander bestehen: nur das letzte vor der Schule zählt
+            while w[3] >= 0 and v >= 0 and W[v][3] != w[3]:
+                v = W[v][2]
+            if w[3] >= 0 and v < 0:
+                je_stelle.setdefault(w[3], []).append(w[4])
+    zufluss = [len([1 for w in W if w[2] == i]) for i in range(len(W))] if len(W) < 400 else None
+    for i, w in enumerate(W):           # flussabwärts dürfen es nie weniger Kinder werden (gerundet je Zufluss um höchstens 0,5)
+        if w[2] >= 0 and w[4] + 1 + (zufluss[i] if zufluss else 6) / 2 < dazu[i]:
+            schief.append((e, i))
+    if sum(dazu[i] for i, w in enumerate(W) if w[2] < 0) > B['k'] * 1.01 + 5:
+        schief.append((e, 'Schule'))
+    for q, n in B['ue']:
+        stellen += 1
+        if abs(sum(je_stelle.get(q, [0])) - n) > max(3, .02 * n):
+            schief.append((e, 'Übergang', q, n, je_stelle.get(q)))
+fehler += ['Kinder je Wegstück'] if schief else []
+sag(f"Kinder je Wegstück in {len(S['bereich'])} Einschulungsbereichen und an {stellen} Übergängen verglichen, Abweichungen: {len(schief)}", schief[:6])
 sag(f'{ANZAHL} Schulwege: Länge aus der Zeichnung weicht im Mittel {np.median(np.abs(laenge)):.0f} m ab, bei 95 von 100 unter {np.quantile(np.abs(laenge), .95):.0f} m')
 sag(f'{geprueft} Kreuzungen mit großen Straßen, davon {len(wild)} weiter als 60 m vom nächsten eingetragenen Übergang ({len(wild) / geprueft:.1%}), Orte: {len(set(wild))}')
 sag(f'Adresse in ihrer Insel (30 m Spielraum): {innen / sum(a[2] >= 0 for a in probe):.1%}')

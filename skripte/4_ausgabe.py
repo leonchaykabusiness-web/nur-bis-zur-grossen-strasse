@@ -151,6 +151,16 @@ def baum(e):
             i = X[i][2]
         for st in weg:
             stelle_n[int(st)] += k
+    # Kinder je Wegstück: So wird auf der Karte „Eure Schule“ die Linie dicker, wo mehr Kinder gehen
+    fluss = np.zeros(len(X))
+    for s, k in last.items():
+        i = knoten[s]
+        while i >= 0:
+            fluss[i] += k
+            i = X[i][2]
+    for q, f in zip(X, fluss):
+        if q[2] >= 0:
+            q.append(round(float(f)))
     return e, X, dict(zip(T.index.tolist(), [knoten[int(s)] for s in start])), dict(stelle_n)
 
 
@@ -251,9 +261,10 @@ def main():
         t = da[da.esb == e]
         k = t.kinder.sum()
         je[e] = dict(k=round(k), null=round(t.kinder[t.stufe == 0].sum() / k * 100) if k else 0,
-                     ue=[[int(q), round(n)] for q, n in sorted(je_schule[e].items(), key=lambda q: -q[1])[:3] if n >= 5])
+                     ue=[[int(q), round(n)] for q, n in sorted(je_schule[e].items(), key=lambda q: -q[1])[:6] if n >= 5])
     ESB = ebene('schulbereiche')[0].esb.tolist()
-    schreib(ZIEL / 'schulen.json', dict(schule=[[*r((c.x, c.y)), neu.get(c.insel, -1), c.schulname] for c in C.itertuples()], bereich=je,
+    bez, zu = sorted(set(C.bezirk)), {s: int(e) for e, L_ in schulen_in.items() for s in L_}
+    schreib(ZIEL / 'schulen.json', dict(schule=[[*r((c.x, c.y)), neu.get(c.insel, -1), c.schulname, bez.index(c.bezirk), zu.get(c.Index, -1)] for c in C.itertuples()], bezirk=bez, bereich=je,
                                        stelle=[[q.name_, q.ort, q.art, *r((q.x, q.y))] for q in ST.rename(columns={'name': 'name_'}).itertuples()]))
     for c in C.itertuples():
         e = next((e for e, s in schulen_in.items() if c.Index in s), None)
