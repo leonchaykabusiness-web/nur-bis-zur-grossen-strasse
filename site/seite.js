@@ -7,7 +7,7 @@ const WORT = ['keine', 'eine', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben
 const norm = t => t.toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/str\.?(?=$|\s)/g, 'strasse').replace(/[^a-z0-9]/g, '').replace(/([a-z])\1+/g, '$1'); /* doppelte Buchstaben zählen einfach: Kottbusser findet auch, wer Kottbuser schreibt */
 
 /* ---------- Adresse ---------- */
-let NAMEN = null, NORM, str = -1, HAEUSER = [], HAUS = null, auftrag = 0, n = 0;
+let NAMEN = null, NORM, str = -1, strname = '', getippt = false, HAEUSER = [], HAUS = null, auftrag = 0, n = 0;
 const namen = () => hole('strassen.json').then(L => { if (!NAMEN) { NAMEN = L.map(s => s.split('|')); NORM = NAMEN.map(s => norm(s[0])); } return NAMEN; });
 const zeig = i => NAMEN[i][0] + (NAMEN[i][1] ? ` (${NAMEN[i][1]})` : '');
 async function strasse(s, nr, name) {
@@ -15,12 +15,12 @@ async function strasse(s, nr, name) {
   try {
     const T = await hole(`adr/${Math.floor(s / 40)}.json`); if (a !== auftrag) return; let x = 0, y = 0; str = s;
     HAEUSER = T[s].map(h => ({ nr: h[0], x: x += h[1], y: y += h[2], insel: h[3], esb: h[4], k: h[5], weg: h[6], andere: h[7] ?? -1, anderer: h[8] }));
-    $('str').value = NAMEN ? zeig(s) : name; $('nr').replaceChildren(...HAEUSER.map((h, i) => new Option(h.nr, i))); const i = HAEUSER.findIndex(h => h.nr === nr); $('nr').value = Math.max(0, i); if (nr && i < 0) $('fehler').textContent = `Die Nummer ${nr} steht nicht in der Adressliste. Wählt rechts eine andere.`; await haus();
+    strname = NAMEN ? zeig(s) : name; if (!getippt) $('str').value = strname; $('nr').replaceChildren(...HAEUSER.map((h, i) => new Option(h.nr, i))); const i = HAEUSER.findIndex(h => h.nr === nr); $('nr').value = Math.max(0, i); if (nr && i < 0) $('fehler').textContent = `Die Nummer ${nr} steht nicht in der Adressliste. Wählt rechts eine andere.`; await haus();
   } catch (f) { if (a === auftrag) $('fehler').textContent = 'Die Daten konnten nicht geladen werden. Prüft die Verbindung und wählt die Straße noch einmal.'; console.error(f); }
 }
 async function haus() {
   const h = HAEUSER[+$('nr').value], [J, S, W] = await Promise.all([inselnLaden(), hole('schulen.json'), HAEUSER.length && h.k >= 0 ? hole(`weg/${h.esb}.json`) : null]);
-  HAUS = { ...h, name: $('str').value.replace(/ \(.*/, '') + ' ' + h.nr, S, weglinie: null, ueber: [] };
+  HAUS = { ...h, name: strname.replace(/ \(.*/, '') + ' ' + h.nr, S, weglinie: null, ueber: [] };
   if (W) { let i = h.k; const p = [h.x, h.y]; while (i >= 0) { p.push(W[i][0], W[i][1]); if (W[i][2] < 0) HAUS.ziel = S.schule[W[i][4]]; const st = W[i][3], v = HAUS.ueber.at(-1); if (st >= 0 && !(v && (v.st === st || v.name === S.stelle[st][0] && Math.hypot(v.x - S.stelle[st][3], v.y - S.stelle[st][4]) < 45))) HAUS.ueber.push({ st, name: S.stelle[st][0], an: S.stelle[st][1], art: S.stelle[st][2], x: S.stelle[st][3], y: S.stelle[st][4] }); i = W[i][2]; } HAUS.weglinie = p; }
   D = weite(J, h.insel); zeigen(); merke(); stadtInfo?.();
 }
@@ -28,10 +28,16 @@ const merke = () => { if (NAMEN && gewaehlt) history.replaceState(null, '', '#' 
 let gewaehlt = false, vs = [], vi = -1, vn = '';
 const zu = () => { vs = []; vi = -1; $('vor').replaceChildren(); $('str').setAttribute('aria-expanded', 'false'); $('str').removeAttribute('aria-activedescendant'); };
 function malVor() { $('vor').innerHTML = vs.map((s, i) => `<li role="option" id="v${i}" aria-selected="${i === vi}">${esc(zeig(s))}</li>`).join('') || ($('str').value.length > 1 ? '<li role="option" aria-disabled="true" aria-selected="false">Keine Straße gefunden</li>' : ''); $('str').setAttribute('aria-expanded', vs.length > 0); vi >= 0 ? $('str').setAttribute('aria-activedescendant', 'v' + vi) : $('str').removeAttribute('aria-activedescendant'); }
-const nimm = i => { const s = vs[i]; if (s == null) return; zu(); gewaehlt = true; strasse(s, vn); };
+const nimm = i => { const s = vs[i]; if (s == null) return; zu(); gewaehlt = true; getippt = false; strasse(s, vn); };
 function suche(t) { const q = norm(t), L = []; if (q.length > 1) { for (let i = 0; i < NORM.length && L.length < 7; i++) if (NORM[i].startsWith(q)) L.push(i); for (let i = 0; i < NORM.length && L.length < 7; i++) if (!NORM[i].startsWith(q) && NORM[i].includes(q)) L.push(i); } return L; }
-$('str').oninput = async () => { $('fehler').textContent = ''; await namen(); const t = $('str').value, m = t.match(/^(.*\D)\s*?(\d+ ?[a-z]?)$/i); vs = suche(t); vn = ''; if (!vs.length && m) { vs = suche(m[1]); vn = m[2].replace(' ', '').toLowerCase(); } vi = vs.length ? 0 : -1; malVor(); };
-$('str').onfocus = e => { namen(); e.target.select(); }; $('str').onblur = () => { zu(); if (str >= 0 && NAMEN) $('str').value = zeig(str); };
+/* Bei langsamem Netz ist man schneller als die Daten: Die Eingabe bleibt stehen, und nach dem Laden erscheinen die Vorschläge dazu */
+$('str').oninput = async () => {
+  $('fehler').textContent = ''; getippt = true; const noch = NAMEN ? 0 : setTimeout(() => { if (!NAMEN) $('fehler').textContent = 'Einen Moment, die Straßen werden noch geladen.'; }, 500);
+  try { await namen(); } catch { $('fehler').textContent = 'Die Straßen konnten nicht geladen werden. Prüft die Verbindung und tippt noch einmal.'; return; } finally { clearTimeout(noch); }
+  if (noch) $('fehler').textContent = ''; if (document.activeElement !== $('str')) return weg();
+  const t = $('str').value, m = t.match(/^(.*\D)\s*?(\d+ ?[a-z]?)$/i); vs = suche(t); vn = ''; if (!vs.length && m) { vs = suche(m[1]); vn = m[2].replace(' ', '').toLowerCase(); } vi = vs.length ? 0 : -1; malVor();
+};
+$('str').onfocus = e => { namen(); e.target.select(); }; const weg = $('str').onblur = () => { zu(); if (!NAMEN) return; getippt = false; if (str >= 0) $('str').value = strname = zeig(str); };
 $('str').onkeydown = e => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (vs.length) { vi = (vi + (e.key === 'ArrowDown' ? 1 : -1) + vs.length) % vs.length; malVor(); } } else if (e.key === 'Enter') { e.preventDefault(); if (vi >= 0) nimm(vi); else if ($('str').value.trim() && !(NAMEN && str >= 0 && $('str').value === zeig(str))) $('fehler').textContent = 'Diese Straße steht nicht in der Adressliste. Prüft die Schreibweise.'; } else if (e.key === 'Escape') zu(); };
 $('vor').onpointerdown = e => { e.preventDefault(); const l = e.target.closest('li[id]'); if (l) nimm(+l.id.slice(1)); };
 $('nr').onchange = () => { gewaehlt = true; namen().then(haus); }; $('f').onsubmit = e => e.preventDefault();
