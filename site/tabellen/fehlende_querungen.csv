@@ -1,0 +1,31 @@
+rang,strasse,an,ortsteil,bezirk,kinder_6_bis_9,adressen,schulweg_heute_m,kuerzer_um_m,breite,laenge,x,y
+1,Friedrich-Engels-Straße,Nordendstraße,Niederschönhausen,Pankow,206,545,3242,1446,52.588639,13.388264,390814,5827731
+2,Elsenstraße,Hultschiner Damm,Mahlsdorf,Marzahn-Hellersdorf,182,1033,2131,1078,52.500384,13.612742,405832,5817599
+3,Sandhauser Straße,Am Krähenberg,Konradshöhe,Reinickendorf,29,145,7904,5946,52.58878,13.225178,379767,5828007
+4,Niederneuendorfer Allee,Aalemannufer,Hakenfelde,Spandau,92,263,3615,1507,52.573484,13.212477,378865,5826327
+5,Germanenstraße,Schirnerstraße,Altglienicke,Treptow-Köpenick,57,317,2690,1808,52.411641,13.555824,401771,5807805
+6,Dahlemer Weg,Melker Straße,Zehlendorf,Steglitz-Zehlendorf,250,922,2178,406,52.422135,13.275289,382719,5809390
+7,Lichterfelder Ring,Geitnerweg,Lichterfelde,Steglitz-Zehlendorf,42,219,3700,2269,52.410695,13.327173,386218,5808035
+8,Quickborner Straße,Alter Bernauer Heerweg,Lübars,Reinickendorf,19,179,7460,4578,52.612037,13.358553,388861,5830379
+9,Wernerstraße,Uckermarkstraße,Kaulsdorf,Marzahn-Hellersdorf,98,329,3560,775,52.518692,13.596105,404742,5819657
+10,Odernheimer Straße,Becherbacher Straße,Müggelheim,Treptow-Köpenick,57,489,2384,1226,52.415479,13.66811,409416,5808085
+11,Hultschiner Damm,Winklerstraße,Mahlsdorf,Marzahn-Hellersdorf,82,397,3166,698,52.47774,13.600711,404966,5815096
+12,Neue Kreisstraße,Kohlhasenbrücker Straße,Wannsee,Steglitz-Zehlendorf,15,43,6273,3728,52.401325,13.14356,373703,5807298
+13,Simon-Bolivar-Straße,Küstriner Straße,Alt-Hohenschönhausen,Lichtenberg,88,106,1491,627,52.538105,13.486818,397372,5821966
+14,Regattastraße,Lahmertstraße,Grünau,Treptow-Köpenick,126,153,1327,429,52.422866,13.576247,403185,5809026
+15,Neuköllnische Allee,Chris-Gueffroy-Allee,Neukölln,Neukölln,21,13,4579,2544,52.461035,13.473096,396261,5813414
+16,Buchberger Straße,Schulze-Boysen-Straße,Lichtenberg,Lichtenberg,101,74,1379,456,52.507214,13.479112,396777,5818542
+17,Louis-Lewin-Straße,Quedlinburger Straße,Hellersdorf,Marzahn-Hellersdorf,46,59,1903,890,52.541241,13.619353,406368,5822135
+18,Rothenbachstraße,Romain-Rolland-Straße,Heinersdorf,Pankow,49,106,1668,752,52.569716,13.437497,394104,5825553
+19,Hellersdorfer Straße,FGB Kastanienallee,Hellersdorf,Marzahn-Hellersdorf,110,130,1664,322,52.535674,13.60105,405114,5821540
+20,Raoul-Wallenberg-Straße,Stolzenhagener Straße,Marzahn,Marzahn-Hellersdorf,65,25,2096,544,52.549057,13.553814,401940,5823091
+21,Marienfelder Allee,Stegerwaldstraße,Marienfelde,Tempelhof-Schöneberg,136,149,1347,247,52.420558,13.369114,389095,5809067
+22,Donizettistraße,Lemkestraße,Mahlsdorf,Marzahn-Hellersdorf,46,151,1825,724,52.512292,13.620169,406361,5818914
+23,Poelchaustraße,Langhoffstraße,Marzahn,Marzahn-Hellersdorf,115,53,930,287,52.534333,13.543004,401174,5821468
+24,Am Dachsbau,Schulzendorfer Straße,Heiligensee,Reinickendorf,41,204,1799,750,52.612449,13.231674,380272,5830628
+25,Kurfürstendamm,Bleibtreustraße,Charlottenburg,Charlottenburg-Wilmersdorf,140,292,1174,197,52.501635,13.319747,385948,5818161
+26,Kastanienallee,Oderberger Straße,Prenzlauer Berg,Pankow,79,79,1071,350,52.538418,13.409551,392133,5822114
+27,Bohnsdorfer Weg,Lianenweg,Altglienicke,Treptow-Köpenick,93,165,983,291,52.418018,13.537837,400562,5808539
+28,Koenigsallee,Delbrückstraße,Grunewald,Charlottenburg-Wilmersdorf,87,291,1883,298,52.48775,13.274012,382807,5816690
+29,Britzer Straße,Nr. 37,Mariendorf,Tempelhof-Schöneberg,90,296,2025,281,52.439411,13.405664,391626,5811108
+30,Otisstraße,Quäkerstraße,Tegel,Reinickendorf,17,53,2401,1455,52.575291,13.305703,385187,5826375

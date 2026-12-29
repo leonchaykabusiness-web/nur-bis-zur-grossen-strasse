@@ -1,0 +1,417 @@
+bsn,schule,bezirk,einschulungsbereich,schulen_im_bereich,kinder_6_bis_9,prozent_ohne_grosse_strasse,prozent_eine_grosse_strasse,prozent_zwei_oder_mehr,uebergang_1,uebergang_2,uebergang_3
+04K11,11. Schule,Charlottenburg-Wilmersdorf,0454,1,57,100,0,0,,,
+04G23,Alt-Schmargendorf-Grundschule,Charlottenburg-Wilmersdorf,0423,2,530,53,47,0,Breite Straße / Kirchstraße (90 Kinder),Breite Straße / Zoppoter Straße (68 Kinder),Forckenbeckstraße / Cunostraße (59 Kinder)
+04G26,Birger-Forell-Grundschule,Charlottenburg-Wilmersdorf,0426,1,390,53,37,10,Blissestraße / Birger-Forell-Platz (105 Kinder),Mecklenburgische Straße / Blissestraße (35 Kinder),Blissestraße / Detmolder Straße (34 Kinder)
+04G24,Carl-Orff-Grundschule,Charlottenburg-Wilmersdorf,0424,1,448,10,53,37,Hohenzollerndamm / Berkaer Straße (258 Kinder),Berkaer Straße / Hohenzollerndamm (82 Kinder),Warmbrunner Straße / Hubertusallee (74 Kinder)
+04G25,Cecilien-Schule,Charlottenburg-Wilmersdorf,0425,1,412,62,38,0,Bundesallee / Trautenaustraße (89 Kinder),Bundesallee / Güntzelstraße (54 Kinder),Bundesallee / Hohenzollerndamm (15 Kinder)
+04G15,Charles-Dickens-Grundschule,Charlottenburg-Wilmersdorf,0415,1,169,4,96,0,Passenheimer Straße / Heerstraße (154 Kinder),Flatowallee / Heilsberger Dreieck (9 Kinder),
+04G05,Dietrich-Bonhoeffer-Grundschule,Charlottenburg-Wilmersdorf,0405,1,410,31,48,20,Bolivarallee / Spandauer Damm (164 Kinder),Reichsstraße / Brixplatz (47 Kinder),Reichsstraße / Spandauer Damm (33 Kinder)
+04G01,Eichendorff-Grundschule,Charlottenburg-Wilmersdorf,0401,1,366,69,31,0,Leibnizstraße / Goethestraße (91 Kinder),Kaiser-Friedrich-Straße / Schillerstraße (10 Kinder),Leibnizstraße / Kantstraße (7 Kinder)
+04G18,Ernst-Habermann-Grundschule,Charlottenburg-Wilmersdorf,0418,1,279,49,51,0,Bundesallee / Hildegardstraße (42 Kinder),Badensche Straße / Prinzregentenstraße (32 Kinder),Badensche Straße / Babelsberger Straße (31 Kinder)
+04G09,Erwin-von-Witzleben-Grundschule,Charlottenburg-Wilmersdorf,0409,1,374,100,0,0,,,
+04G19,Grundschule am Rüdesheimer Platz,Charlottenburg-Wilmersdorf,0419,1,469,22,78,0,Wiesbadener Straße / Rüdesheimer Straße (187 Kinder),Südwestkorso / Laubenheimer Straße (80 Kinder),Wiesbadener Straße / Schlangenbader Straße (43 Kinder)
+04G22,Grunewald-Grundschule,Charlottenburg-Wilmersdorf,0422,1,456,39,52,9,Koenigsallee / Hasensprung (85 Kinder),Koenigsallee / Hubertusallee (52 Kinder),Hagenstraße / Koenigsallee (46 Kinder)
+04G21,Halensee-Grundschule,Charlottenburg-Wilmersdorf,0421,1,280,45,55,0,Kracauerplatz / Gervinusstraße (70 Kinder),Holtzendorffstraße / Rönnestraße (50 Kinder),Joachim-Friedrich-Straße / Nr. 23 (35 Kinder)
+04G11,Helmuth-James-von-Moltke-Grundschule,Charlottenburg-Wilmersdorf,0411,1,375,82,18,0,Heckerdamm / Nr. 225 (56 Kinder),Friedrich-Olbricht-Damm / Saatwinkler Damm (6 Kinder),
+04G04,Joan-Miró-Grundschule,Charlottenburg-Wilmersdorf,0404,1,392,25,48,28,Uhlandstraße / Kantstraße (65 Kinder),Kantstraße / Savignyplatz (55 Kinder),Kantstraße / Bleibtreustraße (41 Kinder)
+04G17,Johann-Peter-Hebel-Grundschule,Charlottenburg-Wilmersdorf,0417,1,824,44,31,25,Uhlandstraße / Düsseldorfer Straße (150 Kinder),Hohenzollerndamm / Emser Straße (122 Kinder),Bundesallee / Nachodstraße (82 Kinder)
+04G27,Judith-Kerr-Grundschule,Charlottenburg-Wilmersdorf,0423,2,530,53,47,0,Breite Straße / Kirchstraße (90 Kinder),Breite Straße / Zoppoter Straße (68 Kinder),Forckenbeckstraße / Cunostraße (59 Kinder)
+04G20,Katharina-Heinroth-Grundschule,Charlottenburg-Wilmersdorf,0420,1,483,20,39,41,Paulsborner Straße / Westfälische Straße (199 Kinder),Westfälische Straße / Paulsborner Straße (141 Kinder),Joachim-Friedrich-Straße / Westfälische Straße (80 Kinder)
+04G02,Lietzensee-Grundschule,Charlottenburg-Wilmersdorf,0402,1,378,36,64,0,Neue Kantstraße / Witzlebenstraße (85 Kinder),Suarezstraße / Pestalozzistraße (78 Kinder),Suarezstraße / Windscheidstraße (50 Kinder)
+04G07,Ludwig-Cauer-Grundschule,Charlottenburg-Wilmersdorf,0407,1,481,54,41,6,Cauerstraße / Guerickestraße (163 Kinder),Otto-Suhr-Allee / Leibnizstraße (91 Kinder),Cauerstraße / Otto-Suhr-Allee (90 Kinder)
+04G08,Mierendorff-Grundschule,Charlottenburg-Wilmersdorf,0408,1,467,7,80,12,Sömmeringstraße / Nordhauser Straße (168 Kinder),Mierendorffstraße / Mindener Straße (149 Kinder),Osnabrücker Straße / Mierendorffplatz (70 Kinder)
+04G13,Nehring-Grundschule,Charlottenburg-Wilmersdorf,0413,1,585,68,32,0,Spandauer Damm / Sophie-Charlotten-Straße (125 Kinder),Sophie-Charlotten-Straße / Knobelsdorffstraße (36 Kinder),Spandauer Damm / Klausenerplatz (13 Kinder)
+04K05,Paula-Fürst-Schule,Charlottenburg-Wilmersdorf,0455,1,339,32,59,9,Lewishamstraße / Gervinusstraße (95 Kinder),Lewishamstraße / Mommsenstraße (72 Kinder),Lewishamstraße / Wilmersdorfer Straße (31 Kinder)
+04G14,Reinhold-Otto-Grundschule,Charlottenburg-Wilmersdorf,0414,1,343,40,60,0,Königin-Elisabeth-Straße / Knobelsdorffstraße (49 Kinder),Reichsstraße / Länderallee (46 Kinder),Reichsstraße / Kastanienallee (27 Kinder)
+04G12,Schinkel-Grundschule,Charlottenburg-Wilmersdorf,0412,1,609,26,54,20,Kaiser-Friedrich-Straße / Schustehrusstraße (211 Kinder),Spandauer Damm / Luisenplatz (79 Kinder),Luisenplatz / Spandauer Damm (79 Kinder)
+04G06,Wald-Grundschule,Charlottenburg-Wilmersdorf,0406,1,289,39,61,0,Heerstraße / Teufelsseestraße (94 Kinder),Jafféstraße / Heerstraße (42 Kinder),Scholzplatz / Heerstraße (25 Kinder)
+02G37,37. Schule,Friedrichshain-Kreuzberg,0237,1,356,70,7,23,Friedenstraße / Landsberger Allee (92 Kinder),Platz der Vereinten Nationen / Friedenstraße (83 Kinder),Friedenstraße / Weinstraße (49 Kinder)
+02G31,Adolf-Glaßbrenner-Grundschule,Friedrichshain-Kreuzberg,0231,1,271,35,65,0,Yorckstraße / Möckernstraße (67 Kinder),Katzbachstraße / Viktoriapark (56 Kinder),Katzbachstraße / Kreuzbergstraße (28 Kinder)
+02G33,Aziz-Nesin-Grundschule,Friedrichshain-Kreuzberg,0292,2,105,100,0,0,,,
+02K04,Bergmannkiez-Gemeinschaftsschule,Friedrichshain-Kreuzberg,0294,1,336,68,25,6,Gneisenaustraße / Nostitzstraße (99 Kinder),Zossener Straße / Fürbringerstraße (27 Kinder),Blücherstraße / Zossener Straße (12 Kinder)
+02G36,Blumen-Grundschule,Friedrichshain-Kreuzberg,0236,1,613,27,63,10,Andreasstraße / Singerstraße (177 Kinder),Singerstraße / Andreasstraße (147 Kinder),Andreasstraße / Karl-Marx-Allee (124 Kinder)
+02G20,Bürgermeister-Herz-Grundschule,Friedrichshain-Kreuzberg,0220,1,283,45,55,0,Baerwaldstraße / Wilmsstraße (85 Kinder),Urbanstraße / Geibelstraße (71 Kinder),
+02K02,Carl-von-Ossietzky-Gemeinschaftsschule,Friedrichshain-Kreuzberg,0292,2,105,100,0,0,,,
+02G13,Charlotte-Salomon-Grundschule,Friedrichshain-Kreuzberg,0213,1,285,58,42,0,Mehringdamm / Fidicinstraße (47 Kinder),Yorckstraße / Großbeerenstraße (45 Kinder),Yorckstraße / Großbeerenstraße (25 Kinder)
+02G32,Clara-Grunwald-Grundschule,Friedrichshain-Kreuzberg,0299,2,390,28,58,13,Schöneberger Straße / Fanny-Hensel-Weg (133 Kinder),Hallesches Ufer / Mendelssohn-Bartholdy-Park (68 Kinder),Stresemannstraße / Hallesche Straße (63 Kinder)
+02K06,Emanuel-Lasker-Schule,Friedrichshain-Kreuzberg,0296,1,367,59,41,0,Modersohnstraße / Am Rudolfplatz (139 Kinder),Modersohnstraße / Rudolfstraße (79 Kinder),Revaler Straße / Dirschauer Straße (58 Kinder)
+02G19,Fanny-Hensel-Grundschule,Friedrichshain-Kreuzberg,0299,2,390,28,58,13,Schöneberger Straße / Fanny-Hensel-Weg (133 Kinder),Hallesches Ufer / Mendelssohn-Bartholdy-Park (68 Kinder),Stresemannstraße / Hallesche Straße (63 Kinder)
+02G23,Fichtelgebirge-Grundschule,Friedrichshain-Kreuzberg,0223,1,202,94,6,0,Schlesische Straße / Cuvrystraße (10 Kinder),,
+02G14,Galilei-Grundschule,Friedrichshain-Kreuzberg,0214,1,274,47,51,1,Lindenstraße / Franz-Klühs-Straße (144 Kinder),,
+02G08,Grundschule am Traveplatz,Friedrichshain-Kreuzberg,0208,1,298,48,52,0,Scharnweberstraße / Jessnerstraße (87 Kinder),Weichselstraße / Scharnweberstraße (36 Kinder),Gürtelstraße / Scharnweberstraße (13 Kinder)
+02G02,Hausburg-Grundschule,Friedrichshain-Kreuzberg,0202,1,453,13,51,36,Ebertystraße / Mühsamstraße (153 Kinder),Ebertystraße / Straßmannstraße (140 Kinder),Ebertystraße / Kochhannstraße (98 Kinder)
+02G29,Heinrich-Zille-Grundschule,Friedrichshain-Kreuzberg,0229,1,213,100,0,0,,,
+02G27,Hunsrück-Grundschule,Friedrichshain-Kreuzberg,0227,1,304,39,55,6,Wiener Straße / Skalitzer Straße (107 Kinder),Skalitzer Straße / Manteuffelstraße (61 Kinder),Adalbertstraße / Oranienstraße (14 Kinder)
+02G34,Jane-Goodall-Grundschule,Friedrichshain-Kreuzberg,0234,1,250,100,0,0,,,
+02G22,Jens-Nydahl-Grundschule,Friedrichshain-Kreuzberg,0222,1,341,72,28,0,Skalitzer Straße / Erkelenzdamm (69 Kinder),Skalitzer Straße / Kottbusser Tor (17 Kinder),Skalitzer Straße / Admiralstraße (10 Kinder)
+02G03,Justus-von-Liebig-Grundschule,Friedrichshain-Kreuzberg,0203,1,372,55,45,0,Proskauer Straße / Rigaer Straße (78 Kinder),Proskauer Straße / Bänschstraße (58 Kinder),Proskauer Straße / Eldenaer Straße (27 Kinder)
+02G12,Kurt-Schumacher-Grundschule,Friedrichshain-Kreuzberg,0212,1,336,47,49,4,Lindenstraße / Oranienstraße (109 Kinder),Wilhelmstraße / Hedemannstraße (43 Kinder),Oranienstraße / Alte Jakobstraße (11 Kinder)
+02G26,Lem-Grundschule,Friedrichshain-Kreuzberg,0226,1,242,45,55,0,Urbanstraße / Graefestraße (75 Kinder),Urbanstraße / Schönleinstraße (59 Kinder),
+02G07,Ludwig-Hoffmann-Grundschule,Friedrichshain-Kreuzberg,0291,2,30,100,0,0,,,
+02G10,Modersohn-Grundschule,Friedrichshain-Kreuzberg,0210,1,374,67,21,12,Wühlischstraße / Gärtnerstraße (100 Kinder),Grünberger Straße / Simon-Dach-Straße (35 Kinder),Kopernikusstraße / Warschauer Straße (24 Kinder)
+02G18,Nürtingen-Grundschule,Friedrichshain-Kreuzberg,0218,1,362,45,38,17,Adalbertstraße / Bethanienpark (120 Kinder),Bethaniendamm / Mariannenplatz (61 Kinder),Engeldamm / Melchiorstraße (61 Kinder)
+02G24,Otto-Wels-Grundschule,Friedrichshain-Kreuzberg,0224,1,371,37,63,0,Oranienstraße / Alexandrinenstraße (121 Kinder),Prinzenstraße / Wassertorstraße (87 Kinder),Prinzenstraße / Ritterstraße (25 Kinder)
+02G04,Pettenkofer-Grundschule,Friedrichshain-Kreuzberg,0204,1,395,100,0,0,,,
+02G21,Reinhardswald-Grundschule,Friedrichshain-Kreuzberg,0221,1,348,37,63,0,Baerwaldstraße / Gneisenaustraße (106 Kinder),Gneisenaustraße / Baerwaldstraße (103 Kinder),Gneisenaustraße / Mittenwalder Straße (27 Kinder)
+02G35,Rosa-Parks-Grundschule,Friedrichshain-Kreuzberg,0235,1,348,84,16,0,Glogauer Straße / Reichenberger Straße (54 Kinder),,
+02G01,Spartacus-Grundschule,Friedrichshain-Kreuzberg,0201,1,399,34,40,26,Platz der Vereinten Nationen / Nr. 28 (114 Kinder),Friedenstraße / Koppenstraße (102 Kinder),Platz der Vereinten Nationen / Mollstraße (46 Kinder)
+02K11,Temple-Grandin-Schule,Friedrichshain-Kreuzberg,0291,2,30,100,0,0,,,
+02G11,Thalia-Grundschule,Friedrichshain-Kreuzberg,0211,1,297,100,0,0,Alt-Stralau / Nr. 36 (66 Kinder),,
+02G09,Zille-Grundschule,Friedrichshain-Kreuzberg,0209,1,414,24,45,31,Holteistraße / Boxhagener Straße (189 Kinder),Boxhagener Straße / Holteistraße (161 Kinder),Wismarplatz / Boxhagener Straße (57 Kinder)
+11G07,07. Schule,Lichtenberg,1107,1,681,58,26,16,Frankfurter Allee / Alfredstraße (110 Kinder),Alfredstraße / Frankfurter Allee (106 Kinder),Buchberger Straße / Am Alten Lokschuppen (75 Kinder)
+11G39,39. Schule,Lichtenberg,1117,2,474,16,69,15,Liebenwalder Straße / Heiligenstadter Straße (398 Kinder),Zechliner Straße / Landsberger Allee (71 Kinder),
+11G06,Adam-Ries-Schule,Lichtenberg,1106,1,311,68,28,4,Gensinger Straße / Nr. 98 (86 Kinder),,
+11G11,Bernhard-Grzimek-Schule,Lichtenberg,1111,1,468,74,26,0,Sewanstraße / Mellenseestraße (68 Kinder),Sewanstraße / Dolgenseestraße (48 Kinder),
+11G17,Brodowin-Schule,Lichtenberg,1117,2,474,16,69,15,Liebenwalder Straße / Heiligenstadter Straße (398 Kinder),Zechliner Straße / Landsberger Allee (71 Kinder),
+11G09,Bürgermeister-Ziethen-Schule,Lichtenberg,1109,1,253,75,25,0,Alt-Friedrichsfelde / Rhinstraße (64 Kinder),,
+11G28,Feldmark-Schule,Lichtenberg,1128,2,477,69,31,0,Vincent-van-Gogh-Straße / Randowstraße (95 Kinder),Dorfstraße / Hellersdorfer Straße (27 Kinder),Falkenberger Chaussee / Welsestraße (25 Kinder)
+11G23,Friedrichsfelder Schule,Lichtenberg,1123,1,196,98,2,0,,,
+11G33,Gerda-Lagerlöf-Grundschule,Lichtenberg,1105,2,541,99,1,0,Siegfriedstraße / Gotlindestraße (79 Kinder),Rüdigerstraße / Atzpodienstraße (42 Kinder),Siegfriedstraße / Rüdigerstraße (15 Kinder)
+11G35,Grundschule am Tränkegraben,Lichtenberg,1135,1,238,36,64,0,Rummelsburger Straße / Lückstraße (101 Kinder),Sewanstraße / Michiganseestraße (35 Kinder),Sewanstraße / Rummelsburger Straße (17 Kinder)
+11G40,Grundschule am Wartenberger Feld,Lichtenberg,1140,1,271,100,0,0,,,
+11K10,Grüner Campus Malchow,Lichtenberg,1190,1,271,70,30,0,Ribnitzer Straße / Zum Hechtgraben (58 Kinder),Wartenberger Weg / Dorfstraße (24 Kinder),
+11G32,Hans-Rosenthal-Grundschule,Lichtenberg,1132,2,352,75,25,0,Landsberger Allee / Fennpfuhl (89 Kinder),,
+11G13,Karlshorster Schule,Lichtenberg,1113,1,369,100,0,0,,,
+11G12,Lew-Tolstoi-Schule,Lichtenberg,1112,1,232,75,25,0,Treskowallee / Hönower Straße (42 Kinder),Waldowallee / Treskowallee (12 Kinder),
+11G22,Martin-Niemöller-Grundschule,Lichtenberg,1122,1,307,69,31,0,Wartenberger Straße / Arnimstraße (95 Kinder),,
+11G29,Matibi-Schule,Lichtenberg,1129,1,384,13,87,0,Prendener Straße / Dorfstraße (298 Kinder),Ernst-Barlach-Straße / Schweriner Ring (26 Kinder),Ernst-Barlach-Straße / Egon-Erwin-Kisch-Straße (10 Kinder)
+11G19,Obersee-Schule,Lichtenberg,1119,1,383,39,58,2,Konrad-Wolf-Straße / Orankestraße (93 Kinder),Suermondtstraße / Seefelder Straße (68 Kinder),Konrad-Wolf-Straße / Werneuchener Straße (44 Kinder)
+11G34,Orankesee Schule,Lichtenberg,1134,1,324,14,21,65,Suermondtstraße / Seefelder Straße (188 Kinder),Malchower Weg / Seefelder Straße (181 Kinder),Wartenberger Straße / Gehrenseestraße (181 Kinder)
+11K12,Paul-und-Charlotte-Kniese-Schule,Lichtenberg,1192,1,463,70,30,0,Am Tierpark / Alfred-Kowalke-Straße (108 Kinder),Am Tierpark / Criegernweg (29 Kinder),
+11G36,Phönix-Grundschule,Lichtenberg,1128,2,477,69,31,0,Vincent-van-Gogh-Straße / Randowstraße (95 Kinder),Dorfstraße / Hellersdorfer Straße (27 Kinder),Falkenberger Chaussee / Welsestraße (25 Kinder)
+11G26,Randow-Schule,Lichtenberg,1125,2,308,100,0,0,,,
+11G14,Richard-Wagner-Schule,Lichtenberg,1114,1,506,37,63,0,Treskowallee / Wandlitzstraße (217 Kinder),Ehrlichstraße / Treskowallee (112 Kinder),Treskowallee / Dönhoffstraße (76 Kinder)
+11G08,Robinson-Schule,Lichtenberg,1108,1,241,56,31,13,Einbecker Straße / Rosenfelder Straße (61 Kinder),Rosenfelder Straße / Frankfurter Allee (35 Kinder),Alt-Friedrichsfelde / Rosenfelder Straße (32 Kinder)
+11G38,Schlaufuchs-Grundschule,Lichtenberg,1138,1,230,59,41,0,Landsberger Allee / Fennpfuhl (95 Kinder),,
+11G31,Schmetterlings-Grundschule,Lichtenberg,1131,1,202,100,0,0,,,
+11G21,Schule Am Faulen See,Lichtenberg,1121,1,291,48,21,31,Malchower Weg / Seefelder Straße (95 Kinder),Wartenberger Straße / Gehrenseestraße (90 Kinder),Malchower Weg / Degnerstraße (43 Kinder)
+11G02,Schule am Roederplatz,Lichtenberg,1132,2,352,75,25,0,Landsberger Allee / Fennpfuhl (89 Kinder),,
+11G18,Schule am Wilhelmsberg,Lichtenberg,1118,1,436,74,26,0,Konrad-Wolf-Straße / Sandinostraße (104 Kinder),Konrad-Wolf-Straße / Werneuchener Straße (53 Kinder),Zechliner Straße / Landsberger Allee (8 Kinder)
+11G25,Schule am Wäldchen,Lichtenberg,1125,2,308,100,0,0,,,
+11G16,Schule an der Victoriastadt,Lichtenberg,1116,1,497,1,99,0,Nöldnerstraße / Stadthausstraße (291 Kinder),Lückstraße / Nöldnerstraße (144 Kinder),Karlshorster Straße / Hauptstraße (26 Kinder)
+11G05,Schule auf dem lichten Berg,Lichtenberg,1105,2,541,99,1,0,Siegfriedstraße / Gotlindestraße (79 Kinder),Rüdigerstraße / Atzpodienstraße (42 Kinder),Siegfriedstraße / Rüdigerstraße (15 Kinder)
+11G03,Schule im Gutspark,Lichtenberg,1102,1,414,8,35,57,Josef-Orlopp-Straße / Möllendorffstraße (184 Kinder),Möllendorffstraße / Storkower Straße (147 Kinder),Storkower Straße / Möllendorffstraße (131 Kinder)
+11G10,Schule im Ostseekarree,Lichtenberg,1110,1,455,82,18,0,Zingster Straße / Ahrenshooper Straße (50 Kinder),Darßer Straße / Hansastraße (23 Kinder),Darßer Straße / Borner Straße (6 Kinder)
+11G37,Seepark-Grundschule,Lichtenberg,1137,1,121,98,2,0,,,
+11G01,Sonnenuhr-Schule,Lichtenberg,1101,1,312,69,31,0,Landsberger Allee / Judith-Auer-Straße (52 Kinder),Landsberger Allee / Judith-Auer-Straße (44 Kinder),Hohenschönhauser Straße / Otto-Marquardt-Straße (7 Kinder)
+10K14,14. Schule,Marzahn-Hellersdorf,1098,1,212,80,20,0,Dahlwitzer Straße / Terwestenstraße (21 Kinder),Dahlwitzer Straße / Hamburger Straße (21 Kinder),
+10G37,37. Schule,Marzahn-Hellersdorf,1037,1,379,0,45,55,Hultschiner Damm / Alt-Mahlsdorf (322 Kinder),Rahnsdorfer Straße / Pilgramer Straße (66 Kinder),Alt-Mahlsdorf / An der Schule (61 Kinder)
+10G38,38. Schule,Marzahn-Hellersdorf,1038,1,305,33,67,0,Poelchaustraße / Martha-Arendsee-Straße (178 Kinder),Poelchaustraße / Allee der Kosmonauten (25 Kinder),
+10G39,39. Schule,Marzahn-Hellersdorf,1039,1,112,62,38,0,Marzahner Chaussee / Merler Weg (43 Kinder),,
+10G40,40. Schule,Marzahn-Hellersdorf,1040,1,338,86,14,0,Weißenhöher Straße / Grabensprung (32 Kinder),Weißenhöher Straße / Nr. 97 (15 Kinder),
+10G17,Beatrix-Potter-Grundschule,Marzahn-Hellersdorf,1017,1,501,34,54,11,Alte Hellersdorfer Straße / Nr. 142 (183 Kinder),Zossener Straße / Alte Hellersdorfer Straße (115 Kinder),Alte Hellersdorfer Straße / Klausdorfer Straße (87 Kinder)
+10G19,Bücherwurm-Schule am Weiher,Marzahn-Hellersdorf,1019,1,455,75,15,10,Louis-Lewin-Straße / Weißenfelser Straße (70 Kinder),Louis-Lewin-Straße / Böhlener Straße (46 Kinder),Quedlinburger Straße / Zerbster Straße (46 Kinder)
+10G05,Ebereschen-Grundschule,Marzahn-Hellersdorf,1005,1,192,100,0,0,,,
+10G04,Falken-Grundschule,Marzahn-Hellersdorf,1004,1,168,83,13,4,Ahrensfelder Chaussee / Marie-Elisabeth-von-Humboldt-Straße (18 Kinder),Ahrensfelder Chaussee / Dessauer Straße (10 Kinder),Hohenschönhauser Straße / Pablo-Picasso-Straße (7 Kinder)
+10G31,Franz-Carl-Achard-Grundschule,Marzahn-Hellersdorf,1031,1,320,36,50,14,Heinrich-Grüber-Straße / Bausdorfstraße (64 Kinder),Alt-Kaulsdorf / Am Feldberg (59 Kinder),Bausdorfstraße / Heinrich-Grüber-Straße (56 Kinder)
+10G26,Friedrich-Schiller-Grundschule,Marzahn-Hellersdorf,1026,1,250,13,48,38,Donizettistraße / An der Schule (217 Kinder),Hönower Straße / Giesestraße (57 Kinder),Lemkestraße / Sudermannstraße (52 Kinder)
+10G16,Fuchsberg-Grundschule,Marzahn-Hellersdorf,1016,1,362,61,12,26,Köpenicker Straße / Heesestraße (94 Kinder),Köpenicker Straße / Habichtshorst (94 Kinder),Zimmermannstraße / Köpenicker Straße (41 Kinder)
+10G36,Glückskompass-Grundschule,Marzahn-Hellersdorf,1036,1,463,21,79,0,Quedlinburger Straße / Zerbster Straße (364 Kinder),,
+10K12,Gretel-Bergmann-Gemeinschaftsschule,Marzahn-Hellersdorf,1006,1,327,100,0,0,,,
+10G09,Grundschule am Bürgerpark,Marzahn-Hellersdorf,1009,1,487,84,16,0,Raoul-Wallenberg-Straße / Lea-Grundig-Straße (72 Kinder),Raoul-Wallenberg-Straße / Landsberger Allee (6 Kinder),
+10G28,Grundschule am Hollerbusch,Marzahn-Hellersdorf,1028,1,488,88,13,0,Hellersdorfer Straße / Feldberger Ring (36 Kinder),Hellersdorfer Straße / Neue Grottkauer Straße (23 Kinder),
+10G25,Grundschule am Schleipfuhl,Marzahn-Hellersdorf,1025,1,523,0,54,46,Glauchauer Straße / Kastanienallee (281 Kinder),Nossener Straße / Riesaer Straße (138 Kinder),Hellersdorfer Straße / Riesaer Straße (135 Kinder)
+10G12,Grundschule an der Geißenweide,Marzahn-Hellersdorf,1012,1,427,55,45,0,Allee der Kosmonauten / Landsberger Allee (55 Kinder),Allee der Kosmonauten / Blenheimstraße (50 Kinder),Allee der Kosmonauten / Kienbergstraße (48 Kinder)
+10G11,Grundschule an der Mühle,Marzahn-Hellersdorf,1011,1,308,57,43,0,Blumberger Damm / Eisenacher Straße (128 Kinder),Eisenacher Straße / Gärten der Welt (Erholungspark Marzahn) (21 Kinder),
+10G29,Grundschule an der Wuhle,Marzahn-Hellersdorf,1029,1,389,85,15,0,Cecilienstraße / Tollensestraße (59 Kinder),,
+10G14,Grundschule unter dem Regenbogen,Marzahn-Hellersdorf,1014,1,392,100,0,0,Allee der Kosmonauten / Helene-Weigel-Platz (128 Kinder),Allee der Kosmonauten / Eitelstraße (73 Kinder),
+10G13,Johann-Strauss-Grundschule,Marzahn-Hellersdorf,1013,1,582,34,66,0,Blumberger Damm / Cecilienstraße (204 Kinder),Oberfeldstraße / Cecilienstraße (126 Kinder),Blumberger Damm / Buckower Ring (40 Kinder)
+10G07,Karl-Friedrich-Friesen-Grundschule,Marzahn-Hellersdorf,1007,1,353,100,0,0,,,
+10G32,Kiekemal-Schule,Marzahn-Hellersdorf,1032,1,306,40,50,10,Hultschiner Damm / Lutherstraße (122 Kinder),Hultschiner Damm / Erich-Baron-Weg (62 Kinder),Akazienallee / Pilgramer Straße (30 Kinder)
+10G22,Kolibri-Grundschule,Marzahn-Hellersdorf,1022,1,494,64,36,0,Riesaer Straße / Jenaer Straße (143 Kinder),Louis-Lewin-Straße / Riesaer Straße (37 Kinder),
+10G30,Mahlsdorfer Grundschule,Marzahn-Hellersdorf,1030,1,377,31,69,0,Hönower Straße / Riesaer Straße (134 Kinder),Hönower Straße / Am Rosenhag (127 Kinder),
+10K11,Marcana-Schule,Marzahn-Hellersdorf,1035,1,280,27,73,0,Wuhletalstraße / Nr. 78 (203 Kinder),,
+10G01,Paavo-Nurmi-Grundschule,Marzahn-Hellersdorf,1001,1,344,100,0,0,,,
+10G10,Peter-Pan-Grundschule,Marzahn-Hellersdorf,1010,1,380,88,12,0,Raoul-Wallenberg-Straße / Märkische Allee (63 Kinder),Raoul-Wallenberg-Straße / Bürgerpark Marzahn (17 Kinder),
+10G18,Pusteblume-Grundschule,Marzahn-Hellersdorf,1018,1,448,86,14,0,Zossener Straße / Kastanienallee (44 Kinder),Zossener Straße / Stendaler Straße (20 Kinder),
+10G34,Schule am grünen Stadtrand,Marzahn-Hellersdorf,1034,1,299,48,52,0,Ahrensfelder Chaussee / Am Gehrensee (115 Kinder),Ahrensfelder Chaussee / Marie-Elisabeth-von-Humboldt-Straße (39 Kinder),
+10G03,Selma-Lagerlöf-Grundschule,Marzahn-Hellersdorf,1003,1,222,100,0,0,,,
+10G33,Ulmen-Grundschule,Marzahn-Hellersdorf,1033,1,370,33,33,34,Hultschiner Damm / Erich-Baron-Weg (73 Kinder),Akazienallee / Pilgramer Straße (73 Kinder),Ulmenstraße / Chemnitzer Straße (62 Kinder)
+10G08,Wilhelm-Busch-Grundschule,Marzahn-Hellersdorf,1008,1,398,83,17,0,Landsberger Allee / Prötzeler Ring (41 Kinder),Landsberger Allee / Blumberger Damm (25 Kinder),
+10K10,Wolfgang-Amadeus-Mozart-Schule,Marzahn-Hellersdorf,1099,1,370,35,65,0,Gothaer Straße / Nr. 54 (110 Kinder),Gothaer Straße / Eisenacher Straße (94 Kinder),Eisenacher Straße / Gothaer Straße (86 Kinder)
+01G43,Albert-Gutzmann-Schule,Mitte,0143,1,332,8,72,20,Schulstraße / Reinickendorfer Straße (139 Kinder),Schulstraße / Exerzierstraße (131 Kinder),Reinickendorfer Straße / Schulstraße (65 Kinder)
+01G44,Allegro-Grundschule,Mitte,0144,1,455,42,36,22,Potsdamer Straße / Lützowstraße (134 Kinder),Lützowufer / Lützowplatz (53 Kinder),Von-der-Heydt-Straße / Klingelhöferstraße (34 Kinder)
+01G36,Andersen-Grundschule,Mitte,0136,1,261,59,41,0,Wollankstraße / Kattegatstraße (106 Kinder),,
+01G42,Anna-Lindh-Schule,Mitte,0142,1,315,28,68,4,Seestraße / Reinickendorfer Straße (199 Kinder),Seestraße / Groninger Straße (21 Kinder),Aroser Allee / Holländerstraße (12 Kinder)
+01G15,Anne-Frank-Grundschule,Mitte,0115,1,184,55,45,0,Paulstraße / Lüneburger Straße (35 Kinder),Kirchstraße / Alt-Moabit (16 Kinder),Bartningallee / Flensburger Straße (15 Kinder)
+01G28,Brüder-Grimm-Grundschule,Mitte,0128,1,325,100,0,0,,,
+01G18,Carl-Bolle-Grundschule,Mitte,0118,1,443,86,14,0,Beusselstraße / Huttenstraße (35 Kinder),Beusselstraße / Wittstocker Straße (20 Kinder),Birkenstraße / Putlitzstraße (5 Kinder)
+01G32,Carl-Kraemer-Grundschule,Mitte,0132,1,327,74,19,8,Drontheimer Straße / Ritterlandweg (79 Kinder),Residenzstraße / Reginhardstraße (24 Kinder),Drontheimer Straße / Osloer Straße (7 Kinder)
+01G10,City-Grundschule,Mitte,0110,1,388,79,16,5,Gertraudenstraße / Fischerinsel (29 Kinder),Fischerinsel / Neue Roßstraße (22 Kinder),Breite Straße / Mühlendamm (21 Kinder)
+01G41,Erika-Mann-Grundschule,Mitte,0141,1,223,46,0,54,Seestraße / Müllerstraße (120 Kinder),Müllerstraße / Seestraße (120 Kinder),
+01G27,Gesundbrunnen-Grundschule,Mitte,0127,1,508,21,32,47,Badstraße / Prinzenallee (266 Kinder),Pankstraße / Badstraße (201 Kinder),Prinzenallee / Badstraße (92 Kinder)
+01G24,Gottfried-Röhl-Grundschule,Mitte,0124,1,376,28,53,19,Barfusstraße / Edinburger Straße (181 Kinder),Müllerstraße / Kameruner Straße (58 Kinder),Transvaalstraße / Cornelius-Fredericks-Straße (40 Kinder)
+01G49,Grundschule Luisenstadt,Mitte,0149,1,436,47,47,6,Heinrich-Heine-Straße / Köpenicker Straße (45 Kinder),Bethaniendamm / Bethanienpark (44 Kinder),Adalbertstraße / Bethanienpark (44 Kinder)
+01G05,Grundschule Neues Tor,Mitte,0105,1,101,20,78,2,Hannoversche Straße / Nr. 7 (76 Kinder),Hannoversche Straße / Oranienburger Tor (43 Kinder),Reinhardtstraße / Friedrichstraße (30 Kinder)
+01G01,Grundschule am Arkonaplatz,Mitte,0101,1,177,100,0,0,,,
+01G08,Grundschule am Brandenburger Tor,Mitte,0108,1,363,8,45,47,Leipziger Straße / Wilhelmstraße (131 Kinder),Mauerstraße / Leipziger Straße (114 Kinder),Glinkastraße / Anton-Wilhelm-Amo-Straße (103 Kinder)
+01G46,Grundschule am Koppenplatz,Mitte,0146,1,587,37,57,5,Torstraße / Ackerstraße (153 Kinder),Rosenthaler Straße / Torstraße (104 Kinder),Torstraße / Tucholskystraße (66 Kinder)
+01G48,Grundschule am Nordhafen,Mitte,0148,1,341,56,44,0,Chausseestraße / Boyenstraße (118 Kinder),Liesenstraße / Chausseestraße (61 Kinder),Heidestraße / Clara-Mleinek-Straße (19 Kinder)
+01G38,Gustav-Falke-Grundschule,Mitte,0138,1,545,71,18,11,Bernauer Straße / Strelitzer Straße (159 Kinder),Brunnenstraße / Anklamer Straße (45 Kinder),Brunnenstraße / Veteranenstraße (14 Kinder)
+01G07,GutsMuths-Grundschule,Mitte,0107,1,371,59,40,1,Karl-Marx-Allee / Berolinastraße (70 Kinder),Alexanderstraße / Magazinstraße (43 Kinder),Lichtenberger Straße / Singerstraße (39 Kinder)
+01G19,Hansa-Grundschule,Mitte,0119,1,178,17,78,5,Altonaer Straße / Lessingstraße (115 Kinder),Lessingstraße / Flensburger Straße (18 Kinder),Lessingstraße / Altonaer Straße (12 Kinder)
+01G37,Heinrich-Seidel-Grundschule,Mitte,0137,1,439,73,27,0,Rügener Straße / Swinemünder Straße (73 Kinder),Gleimstraße / Graunstraße (29 Kinder),Gleimstraße / Mauerpark (28 Kinder)
+01K04,Heinrich-von-Stephan-Gemeinschaftsschule,Mitte,0181,1,136,11,21,68,Kaiserin-Augusta-Allee / Neues Ufer (85 Kinder),Neues Ufer / Sickingenstraße (57 Kinder),Neues Ufer / Kaiserin-Augusta-Allee (57 Kinder)
+01G35,Humboldthain-Grundschule,Mitte,0135,1,437,18,67,15,Hochstraße / Wiesenstraße (223 Kinder),Neue Hochstraße / Gerichtstraße (89 Kinder),Wiesenstraße / Hochstraße (76 Kinder)
+01G04,Kastanienbaum-Grundschule,Mitte,0104,1,366,7,71,22,Rosenthaler Straße / Weinmeisterstraße (289 Kinder),Rosa-Luxemburg-Straße / Memhardstraße (76 Kinder),Karl-Liebknecht-Straße / Alexanderstraße (55 Kinder)
+01G11,Kurt-Tucholsky-Grundschule,Mitte,0111,2,491,76,24,0,Rathenower Straße / Birkenstraße (148 Kinder),Ellen-Epstein-Straße / Perleberger Straße (108 Kinder),Perleberger Straße / Lehrter Straße (102 Kinder)
+01G45,Leo-Lionni-Grundschule,Mitte,0145,1,487,33,50,17,Luxemburger Straße / Genter Straße (269 Kinder),Seestraße / Genter Straße (77 Kinder),Luxemburger Straße / Torfstraße (37 Kinder)
+01G47,Miriam-Makeba-Grundschule,Mitte,0147,1,474,46,32,22,Alt-Moabit / Gotzkowskystraße (165 Kinder),Gotzkowskystraße / Alt-Moabit (78 Kinder),Alt-Moabit / Jagowstraße (65 Kinder)
+01G16,Moabiter Grundschule,Mitte,0116,1,496,10,61,29,Alt-Moabit / Rathenower Straße (260 Kinder),Paulstraße / Alt-Moabit (161 Kinder),Turmstraße / Rathenower Straße (143 Kinder)
+01G40,Möwensee-Grundschule,Mitte,0140,1,454,26,58,16,Afrikanische Straße / Nr. 123 (226 Kinder),Afrikanische Straße / Anna-Mungunda-Allee (115 Kinder),Müllerstraße / Londoner Straße (76 Kinder)
+01G02,Papageno-Grundschule,Mitte,0102,1,384,3,26,71,Gartenstraße / Julie-Wolfthorn-Straße (289 Kinder),Caroline-Michaelis-Straße / Julie-Wolfthorn-Straße (143 Kinder),Bernauer Straße / Gartenstraße (126 Kinder)
+01G25,Rudolf-Wissell-Grundschule,Mitte,0125,1,531,50,50,0,Bornholmer Straße / Jülicher Straße (178 Kinder),Behmstraße / Bellermannstraße (51 Kinder),Badstraße / Böttgerstraße (21 Kinder)
+01K10,Theodor-Heuss-Gemeinschaftsschule,Mitte,0111,2,491,76,24,0,Rathenower Straße / Birkenstraße (148 Kinder),Ellen-Epstein-Straße / Perleberger Straße (108 Kinder),Perleberger Straße / Lehrter Straße (102 Kinder)
+01G39,Vineta-Grundschule,Mitte,0139,1,396,68,31,1,Bernauer Straße / Wolliner Straße (62 Kinder),Brunnenstraße / Demminer Straße (40 Kinder),Bernauer Straße / Brunnenstraße (23 Kinder)
+01G31,Wedding-Grundschule,Mitte,0131,1,413,48,52,0,Schulstraße / Maxstraße (123 Kinder),Schulstraße / Turiner Straße (75 Kinder),Schulstraße / Leopoldplatz (13 Kinder)
+01G29,Wilhelm-Hauff-Grundschule,Mitte,0129,1,301,60,40,0,Prinzenallee / Biesentaler Straße (50 Kinder),Prinzenallee / Soldiner Straße (42 Kinder),Wollankstraße / Prinzenallee (16 Kinder)
+08G38,38. Schule,Neukölln,0838,1,152,54,46,0,Mohriner Allee / Britzer Garten (34 Kinder),Britzer Damm / Alt-Britz (21 Kinder),Mohriner Allee / Am Britzer Garten (15 Kinder)
+08G13,Bruno-Taut-Schule,Neukölln,0813,1,332,48,52,0,Parchimer Allee / Fritz-Reuter-Allee (80 Kinder),Grüner Weg / Gutschmidtstraße (34 Kinder),Grüner Weg / Gielower Straße (29 Kinder)
+08G26,Christoph-Ruden-Schule,Neukölln,0826,1,415,66,23,12,An den Achterhöfen / Marienfelder Chaussee (123 Kinder),Marienfelder Chaussee / Rufacher Weg (39 Kinder),Alt-Buckow / Buckower Damm (12 Kinder)
+08G18,Eduard-Mörike-Schule,Neukölln,0818,1,418,77,23,0,Sonnenallee / Hertzbergstraße (87 Kinder),Sonnenallee / Roseggerstraße (10 Kinder),
+08G05,Elbe-Schule,Neukölln,0805,1,246,100,0,0,,,
+08K06,Fritz-Karsen-Schule,Neukölln,0856,1,177,86,14,0,Britzer Damm / Gradestraße (15 Kinder),Britzer Damm / Tempelhofer Weg (10 Kinder),
+08K13,Gemeinschaftsschule Campus Efeuweg,Neukölln,0863,1,219,37,63,0,Fritz-Erler-Allee / Efeuweg (86 Kinder),Lipschitzallee / Fritz-Erler-Allee (33 Kinder),Fritz-Erler-Allee / Lipschitzallee (20 Kinder)
+08K08,Gemeinschaftsschule auf dem Campus Rütli,Neukölln,0858,1,168,73,27,0,Pannierstraße / Pflügerstraße (31 Kinder),Pannierstraße / Weserstraße (15 Kinder),
+08G03,Hans-Fallada-Schule,Neukölln,0803,1,343,89,11,0,Wildenbruchstraße / Harzer Straße (39 Kinder),,
+08G19,Herman-Nohl-Schule,Neukölln,0819,1,278,29,70,1,Britzer Damm / Hannemannstraße (118 Kinder),Buschkrugallee / Späthstraße (52 Kinder),Buschkrugallee / Franz-Körner-Straße (28 Kinder)
+08G07,Hermann-Boddin-Schule,Neukölln,0807,1,366,52,48,0,Hermannstraße / Selchower Straße (92 Kinder),Hermannstraße / Flughafenstraße (41 Kinder),Flughafenstraße / Erlanger Straße (23 Kinder)
+08G15,Hermann-Sander-Schule,Neukölln,0815,1,472,23,20,57,Mariendorfer Weg / Nr. 69 (301 Kinder),Silbersteinstraße / Hermannstraße (242 Kinder),Mariendorfer Weg / Nr. 22 (63 Kinder)
+08G16,Hu-Heimann-Schule,Neukölln,0816,1,184,100,0,0,,,
+08G31,Janusz-Korczak-Schule,Neukölln,0831,1,264,67,33,0,Lipschitzallee / Nr. 63 (59 Kinder),Kölner Damm / Wildhüterweg (29 Kinder),
+08G12,Jenaplanschule Neukölln,Neukölln,0814,2,186,100,0,0,,,
+08G06,Karl-Weise-Schule,Neukölln,0806,1,259,100,0,0,,,
+08G08,Karlsgarten-Schule,Neukölln,0808,1,217,70,30,0,Hermannstraße / Karlsgartenstraße (64 Kinder),,
+08G14,Konrad-Agahd-Schule,Neukölln,0814,2,186,100,0,0,,,
+08G34,Lisa-Tetzner-Schule,Neukölln,0834,1,436,100,0,0,,,
+08G36,Löwenzahn-Schule,Neukölln,0836,1,321,88,6,6,Saalestraße / Nr. 72 (27 Kinder),Lahnstraße / Karl-Marx-Straße (18 Kinder),Saalestraße / Niemetzstraße (10 Kinder)
+08G28,Matthias-Claudius-Schule,Neukölln,0828,1,406,80,20,0,Neudecker Weg / Alt-Rudow (28 Kinder),Neudecker Weg / Selgenauer Weg (27 Kinder),Neudecker Weg / August-Froehlich-Straße (14 Kinder)
+08G25,Michael-Ende-Schule,Neukölln,0825,1,304,100,0,0,,,
+08G27,Oskar-Heinroth-Schule,Neukölln,0827,1,505,59,41,0,Johannisthaler Chaussee / Rohrdommelweg (194 Kinder),Rudower Straße / Johannisthaler Chaussee (15 Kinder),
+08G09,Regenbogen-Schule,Neukölln,0809,1,342,82,18,0,Hermannstraße / Leykestraße (40 Kinder),Hermannstraße / Leinestraße (20 Kinder),
+08G17,Richard-Schule,Neukölln,0817,1,255,100,0,0,,,
+08G01,Rixdorfer Schule,Neukölln,0801,1,366,54,46,0,Sonnenallee / Weichselstraße (55 Kinder),Erkstraße / Donaustraße (41 Kinder),Sonnenallee / Pannierstraße (34 Kinder)
+08G37,Rose-Oehmichen-Schule,Neukölln,0837,1,178,100,0,0,,,
+08G11,Schliemann-Grundschule,Neukölln,0811,1,562,39,18,43,Groß-Ziethener Chaussee / Pirnaer Straße (296 Kinder),Zittauer Straße / Straße 487 (194 Kinder),Groß-Ziethener Chaussee / Neuköllner Straße (104 Kinder)
+08G33,Schule am Fliederbusch,Neukölln,0833,1,465,17,33,50,Stubenrauchstraße / Neuköllner Straße (261 Kinder),Neuköllner Straße / Zwickauer Damm (131 Kinder),Neuköllner Straße / Fritz-Erler-Allee (130 Kinder)
+08G22,Schule am Regenweiher,Neukölln,0822,1,350,48,18,34,Johannisthaler Chaussee / Fritz-Erler-Allee (117 Kinder),Fritz-Erler-Allee / Johannisthaler Chaussee (115 Kinder),Fritz-Erler-Allee / Johannisthaler Chaussee (47 Kinder)
+08G30,Schule am Sandsteinweg,Neukölln,0830,1,322,58,42,0,Marienfelder Chaussee / Grauwackeweg (90 Kinder),Quarzweg / Marienfelder Chaussee (34 Kinder),Quarzweg / Asbestweg (8 Kinder)
+08G24,Schule am Teltowkanal,Neukölln,0824,1,208,81,19,0,Buschkrugallee / Grenzallee (28 Kinder),Grenzallee / Buschkrugallee (16 Kinder),Grenzallee / Naumburger Straße (16 Kinder)
+08G35,Schule in der Köllnischen Heide,Neukölln,0835,1,420,36,63,1,Sonnenallee / Hänselstraße (270 Kinder),Neuköllnische Allee / Grenzallee (6 Kinder),
+08G21,Silberstein-Schule,Neukölln,0821,1,353,54,46,0,Silbersteinstraße / Hertastraße (111 Kinder),Silbersteinstraße / Hertastraße (43 Kinder),Hertastraße / Silbersteinstraße (16 Kinder)
+08G20,Sonnen-Schule,Neukölln,0820,1,315,94,6,0,Dammweg / Aronsstraße (15 Kinder),,
+08G02,Theodor-Storm-Schule,Neukölln,0802,1,320,7,93,0,Sonnenallee / Hermannplatz (216 Kinder),Sonnenallee / Reuterstraße (83 Kinder),
+08K01,Walter-Gropius-Schule,Neukölln,0851,1,172,100,0,0,Fritz-Erler-Allee / Lipschitzallee (22 Kinder),Fritz-Erler-Allee / Goldammerstraße (22 Kinder),
+08G29,Wetzlar-Schule,Neukölln,0829,1,284,32,68,0,Gutschmidtstraße / Buckower Damm (66 Kinder),Buckower Damm / Rohrlegerweg (52 Kinder),Buckower Damm / Britzer Garten (44 Kinder)
+08G23,Zürich-Schule,Neukölln,0823,1,251,66,34,0,Britzer Damm / Germaniapromenade (85 Kinder),,
+03G47,47. Schule,Pankow,0347,1,237,82,18,0,Stiftsweg / Nr. 12 (25 Kinder),Damerowstraße / Hadlichstraße (19 Kinder),
+03G51,51. Schule,Pankow,0351,1,341,76,24,0,Blankenburger Straße / Grumbkowstraße (58 Kinder),Grumbkowstraße / Blankenburger Straße (30 Kinder),Blankenburger Straße / Lindenberger Straße (25 Kinder)
+03G26,Arnold-Zweig-Grundschule,Pankow,0326,1,367,13,87,0,Florastraße / Wollankstraße (134 Kinder),Florastraße / Görschstraße (79 Kinder),Wollankstraße / Florastraße (73 Kinder)
+03G14,Bornholmer Grundschule,Pankow,0314,1,449,31,69,0,Bornholmer Straße / Schönfließer Straße (206 Kinder),Bornholmer Straße / Malmöer Straße (98 Kinder),Bornholmer Straße / Björnsonstraße (8 Kinder)
+03G06,Bötzow-Grundschule,Pankow,0306,1,305,61,38,0,Kniprodestraße / John-Schehr-Straße (33 Kinder),Danziger Straße / Bötzowstraße (31 Kinder),Kniprodestraße / Danziger Straße (25 Kinder)
+03G25,Carl-Humann-Grundschule,Pankow,0325,1,498,39,34,27,Stahlheimer Straße / Erich-Weinert-Straße (228 Kinder),Prenzlauer Allee / Erich-Weinert-Straße (99 Kinder),Wichertstraße / Stahlheimer Straße (40 Kinder)
+03G36,Elisabeth-Christinen-Grundschule,Pankow,0336,1,218,14,72,14,Buchholzer Straße / Nr. 90 (135 Kinder),Blankenburger Straße / Dietzgenstraße (54 Kinder),Blankenburger Straße / Nr. 26 (50 Kinder)
+03G27,Elizabeth-Shaw-Grundschule,Pankow,0327,1,424,22,50,28,Mühlenstraße / Florastraße (164 Kinder),Breite Straße / Berliner Straße (85 Kinder),Breite Straße / Berliner Straße (85 Kinder)
+03G44,Georg-Zacharias-Grundschule,Pankow,0344,1,189,35,60,5,Hansastraße / Nr. 151 (108 Kinder),Hansastraße / KGA Sonnenschein (13 Kinder),Buschallee / Hansastraße (8 Kinder)
+03G23,Grundschule Alt-Karow,Pankow,0323,1,274,47,53,0,Blankenburger Chaussee / Straße 52 (105 Kinder),Bahnhofstraße / Blankenburger Chaussee (50 Kinder),Bahnhofstraße / Spinolastraße (30 Kinder)
+03G29,Grundschule Am Sandhaus,Pankow,0329,1,350,8,37,55,Wiltbergstraße / Röbellweg (218 Kinder),Pölnitzweg / Röbellweg (132 Kinder),Wiltbergstraße / Röntgentaler Weg (55 Kinder)
+03G43,Grundschule Wilhelmsruh,Pankow,0343,1,475,45,51,3,Hauptstraße / Schillerstraße (111 Kinder),Hauptstraße / Hertzstraße (90 Kinder),Hauptstraße / Edelweißstraße (29 Kinder)
+03G39,Grundschule Wolkenstein,Pankow,0339,1,447,42,58,0,Kissingenstraße / Neumannstraße (145 Kinder),Neumannstraße / Laudaer Straße (76 Kinder),Neumannstraße / Binzstraße (38 Kinder)
+03G50,Grundschule am Campus Buch,Pankow,0350,1,436,100,0,0,Karower Chaussee / Nr. 99 (178 Kinder),Karower Chaussee / Theodor-Brugsch-Straße (73 Kinder),Karower Chaussee / Lindenberger Weg (9 Kinder)
+03G10,Grundschule am Hohen Feld,Pankow,0310,1,468,100,0,0,,,
+03G03,Grundschule am Kollwitzplatz,Pankow,0303,1,233,100,0,0,,,
+03G08,Grundschule am Planetarium,Pankow,0308,1,346,50,50,0,Prenzlauer Allee / Diesterwegstraße (152 Kinder),Prenzlauer Allee / Raumerstraße (22 Kinder),
+03G16,Grundschule am Teutoburger Platz,Pankow,0316,1,251,33,67,0,Schönhauser Allee / Metzer Straße (163 Kinder),,
+03G22,Grundschule am Wasserturm,Pankow,0322,1,385,8,49,43,Tino-Schwierzina-Straße / Am Wasserturm (170 Kinder),Romain-Rolland-Straße / Tino-Schwierzina-Straße (127 Kinder),Tino-Schwierzina-Straße / Am Wasserturm (58 Kinder)
+03G17,Grundschule am Weißen See,Pankow,0320,3,407,81,19,0,Falkenberger Straße / Piesporter Straße (60 Kinder),Roelckestraße / Rennbahnstraße (35 Kinder),Falkenberger Straße / Wittlicher Straße (27 Kinder)
+03G32,Grundschule an den Buchen,Pankow,0332,2,303,25,52,23,Friedrich-Engels-Straße / Wilhelm-Wolff-Straße (120 Kinder),Hermann-Hesse-Straße / Pastor-Niemöller-Platz (101 Kinder),Grabbeallee / Pastor-Niemöller-Platz (59 Kinder)
+03G04,Grundschule an der Marie,Pankow,0304,1,344,100,0,0,,,
+03G49,Grundschule an der Rennbahn,Pankow,0320,3,407,81,19,0,Falkenberger Straße / Piesporter Straße (60 Kinder),Roelckestraße / Rennbahnstraße (35 Kinder),Falkenberger Straße / Wittlicher Straße (27 Kinder)
+03G38,Grundschule im Blumenviertel,Pankow,0338,1,178,75,22,3,Storkower Straße / Syringenweg (17 Kinder),Kniprodestraße / Hanns-Eisler-Straße (16 Kinder),Kniprodestraße / Storkower Straße (15 Kinder)
+03G46,Grundschule im Eliashof,Pankow,0346,1,156,100,0,0,,,
+03G45,Grundschule im Hofgarten,Pankow,0345,1,303,60,40,0,Prenzlauer Allee / Wörther Straße (73 Kinder),Prenzlauer Allee / Immanuelkirchstraße (48 Kinder),
+03G20,Grundschule im Moselviertel,Pankow,0320,3,407,81,19,0,Falkenberger Straße / Piesporter Straße (60 Kinder),Roelckestraße / Rennbahnstraße (35 Kinder),Falkenberger Straße / Wittlicher Straße (27 Kinder)
+03G24,Grundschule im Panketal,Pankow,0324,1,329,50,50,0,Achillesstraße / Chronisteneck (153 Kinder),Achillesstraße / Bucher Chaussee (10 Kinder),
+03G13,Grundschule in Rosenthal,Pankow,0313,1,457,14,41,45,Kastanienallee / Bratvogelweg (249 Kinder),Friedrich-Engels-Straße / Wilhelm-Wolff-Straße (206 Kinder),Friedrich-Engels-Straße / Kastanienallee (131 Kinder)
+03G21,Grundschule unter den Bäumen,Pankow,0321,1,271,29,71,0,Krugstege / Bahnhofstraße (100 Kinder),Alt-Blankenburg / Nr. 24 (83 Kinder),Alt-Blankenburg / Nr. 25 (83 Kinder)
+03G28,Hasengrund-Schule,Pankow,0332,2,303,25,52,23,Friedrich-Engels-Straße / Wilhelm-Wolff-Straße (120 Kinder),Hermann-Hesse-Straße / Pastor-Niemöller-Platz (101 Kinder),Grabbeallee / Pastor-Niemöller-Platz (59 Kinder)
+03G02,Heinrich-Roller-Grundschule,Pankow,0302,1,158,66,34,0,Prenzlauer Berg / Otto-Braun-Straße (53 Kinder),,
+03G05,Homer-Grundschule,Pankow,0305,1,384,100,0,0,,,
+03G33,Jeanne-Barez-Schule,Pankow,0333,1,586,46,38,16,Hauptstraße / Blankenfelder Straße (171 Kinder),Blankenfelder Straße / Schönhauser Straße (89 Kinder),Hauptstraße / Nr. 13 (47 Kinder)
+03G37,Klecks-Grundschule,Pankow,0337,1,450,54,26,21,Mühlenstraße / Tiroler Straße (86 Kinder),Berliner Straße / Elsa-Brändström-Straße (75 Kinder),Mühlenstraße / Maximilianstraße (58 Kinder)
+03G48,Maria-Leo-Grundschule,Pankow,0307,2,173,100,0,0,Conrad-Blenkle-Straße / Landsberger Allee (15 Kinder),Conrad-Blenkle-Straße / Rudi-Arndt-Straße (10 Kinder),
+03G34,Mendel-Grundschule,Pankow,0334,1,431,45,55,0,Stiftsweg / Nr. 12 (168 Kinder),Stiftsweg / Damerowstraße (43 Kinder),Damerowstraße / Hadlichstraße (42 Kinder)
+03G12,Paul-Lincke-Grundschule,Pankow,0312,1,418,51,32,17,Greifswalder Straße / Erich-Weinert-Straße (116 Kinder),Greifswalder Straße / Grellstraße (44 Kinder),Hosemannstraße / Erich-Weinert-Straße (20 Kinder)
+03G18,Picasso-Grundschule,Pankow,0318,1,440,100,0,0,,,
+03G35,Platanengrundschule,Pankow,0335,1,151,57,30,13,Blankenfelder Chaussee / Dietzgenstraße (27 Kinder),Rosenthaler Weg / Dietzgenstraße (26 Kinder),Hauptstraße / Blankenfelder Chaussee (24 Kinder)
+03G40,Schule am Birkenhof,Pankow,0340,1,364,79,5,16,Rosenthaler Weg / Cunistraße (58 Kinder),Blankenfelder Straße / Rosenthaler Weg (58 Kinder),Blankenfelder Straße / Rosenthaler Weg (18 Kinder)
+03G11,Schule am Falkplatz,Pankow,0311,1,472,70,30,0,Gleimstraße / Cantianstraße (103 Kinder),Gleimstraße / Am Falkplatz (40 Kinder),
+03G01,Schule am Hamburger Platz,Pankow,0301,1,454,22,64,14,Langhansstraße / Gustav-Adolf-Straße (210 Kinder),Gustav-Adolf-Straße / Langhansstraße (126 Kinder),Gustav-Adolf-Straße / Charlottenburger Straße (75 Kinder)
+03G15,Schule am Senefelderplatz,Pankow,0315,1,265,49,51,0,Kastanienallee / Schönhauser Allee (74 Kinder),Kastanienallee / Schönhauser Allee (74 Kinder),Kastanienallee / Schwedter Straße (60 Kinder)
+03K07,Tesla-Schule,Pankow,0307,2,173,100,0,0,Conrad-Blenkle-Straße / Landsberger Allee (15 Kinder),Conrad-Blenkle-Straße / Rudi-Arndt-Straße (10 Kinder),
+03G09,Thomas-Mann-Grundschule,Pankow,0309,1,326,41,59,0,Pappelallee / Raumerstraße (135 Kinder),Pappelallee / Stargarder Straße (53 Kinder),Pappelallee / Schönhauser Allee (5 Kinder)
+03G41,Trelleborg-Schule,Pankow,0341,1,471,65,35,0,Neumannstraße / Thulestraße (109 Kinder),Neumannstraße / Eschengraben (48 Kinder),Neumannstraße / Wisbyer Straße (10 Kinder)
+03K11,Wilhelm-von-Humboldt-Gemeinschaftsschule,Pankow,0342,1,188,45,55,0,Wichertstraße / Dunckerstraße (84 Kinder),Wichertstraße / Stahlheimer Straße (15 Kinder),
+12G14,Alfred-Brehm-Grundschule,Reinickendorf,1214,1,365,60,25,15,Bernauer Straße / Sterkrader Straße (33 Kinder),Bernauer Straße / Oelder Weg (29 Kinder),Bernauer Straße / Maienwerderweg (28 Kinder)
+12G12,Borsigwalder Grundschule,Reinickendorf,1212,1,334,50,47,3,Am Nordgraben / Park Borsigaue (74 Kinder),Gorkistraße / Miraustraße (70 Kinder),Gorkistraße / Am Steinbergpark (28 Kinder)
+12K12,Campus Hannah Höch,Reinickendorf,1290,1,163,67,33,0,Finsterwalder Straße / Eichhorster Weg (52 Kinder),,
+12G27,Chamisso-Grundschule,Reinickendorf,1227,1,446,100,0,0,,,
+12G32,Charlie-Chaplin-Grundschule,Reinickendorf,1232,1,444,40,60,0,Wilhelmsruher Damm / Gandenitzer Weg (253 Kinder),Dannenwalder Weg / Wilhelmsruher Damm (25 Kinder),Dannenwalder Weg / Nr. 163 (18 Kinder)
+12G17,Ellef-Ringnes-Grundschule,Reinickendorf,1217,1,319,82,16,2,Heiligenseestraße / Reiherallee (52 Kinder),Heiligenseestraße / Am Dachsbau (6 Kinder),Alt-Heiligensee / Hennigsdorfer Straße (6 Kinder)
+12G13,Franz-Marc-Grundschule,Reinickendorf,1213,1,236,79,21,0,Veitstraße / Medebacher Weg (22 Kinder),Veitstraße / Berliner Straße (17 Kinder),Bernstorffstraße / Alt-Tegel (11 Kinder)
+12G21,Grundschule am Fließtal,Reinickendorf,1221,1,355,58,42,0,Berliner Straße / Wachsmuthstraße (45 Kinder),Berliner Straße / Auguste-Viktoria-Straße (41 Kinder),Berliner Straße / Almutstraße (36 Kinder)
+12G02,Grundschule am Schäfersee,Reinickendorf,1202,1,335,59,37,4,Aroser Allee / Holländerstraße (87 Kinder),Aroser Allee / Gotthardstraße (35 Kinder),Emmentaler Straße / Aroser Allee (11 Kinder)
+12G18,Grundschule am Tegelschen Ort,Reinickendorf,1218,1,267,43,57,0,Friederikestraße / Gerlindeweg (182 Kinder),Eichelhäherstraße / Falkenhorststraße (83 Kinder),Alt-Heiligensee / Hennigsdorfer Straße (29 Kinder)
+12G20,Grundschule am Vierrutenberg,Reinickendorf,1220,1,227,36,54,9,Zabel-Krüger-Damm / Am Vierrutenberg (143 Kinder),Wilhelmsruher Damm / Gandenitzer Weg (19 Kinder),Wilhelmsruher Damm / Hauptstraße (19 Kinder)
+12G09,Grundschule an der Peckwisch,Reinickendorf,1209,2,517,27,63,10,Dannenwalder Weg / KGA Am Nordgraben (78 Kinder),Wilhelmsruher Damm / Eichhorster Weg (76 Kinder),Schorfheidestraße / Dannenwalder Weg (74 Kinder)
+12G28,Grundschule in den Rollbergen,Reinickendorf,1228,1,502,92,8,0,Wittenauer Straße / Dietrichinger Weg (34 Kinder),Wittenauer Straße / Lißberger Zeile (21 Kinder),Finsterwalder Straße / Calauer Straße (21 Kinder)
+12G22,Gustav-Dreyer-Grundschule,Reinickendorf,1222,1,288,76,24,0,Hermsdorfer Damm / Martin-Luther-Straße (92 Kinder),Frohnauer Straße / Hermsdorfer Damm (47 Kinder),Hermsdorfer Damm / Schulzendorfer Straße (39 Kinder)
+12G06,Hausotter-Grundschule,Reinickendorf,1263,2,838,46,54,0,Reginhardstraße / Winterstraße (132 Kinder),Pankower Allee / Kühleweinstraße (117 Kinder),Reginhardstraße / Pankower Allee (115 Kinder)
+12G01,Havelmüller-Grundschule,Reinickendorf,1201,1,237,100,0,0,,,
+12G29,Hermann-Schulz-Grundschule,Reinickendorf,1229,1,312,81,19,0,Waldstraße / Im Rodeland (41 Kinder),Waldstraße / Eichborndamm (9 Kinder),Waldstraße / Ollenhauerstraße (9 Kinder)
+12G15,Hoffmann-von-Fallersleben-Grundschule,Reinickendorf,1215,1,340,19,53,28,Ziekowstraße / Gorkistraße (122 Kinder),Gorkistraße / Ziekowstraße (122 Kinder),Gorkistraße / Ziekowstraße (92 Kinder)
+12G05,Kolumbus-Grundschule,Reinickendorf,1205,1,379,7,65,28,Klemkestraße / Büchsenweg (173 Kinder),Kopenhagener Straße / Klemkestraße (139 Kinder),Emmentaler Straße / Reginhardstraße (81 Kinder)
+12G33,Lauterbach-Grundschule,Reinickendorf,1233,1,506,100,0,0,,,
+12G07,Mark-Twain-Grundschule,Reinickendorf,1207,1,401,57,39,4,Scharnweberstraße / Hechelstraße (57 Kinder),Scharnweberstraße / Kurt-Schumacher-Damm (55 Kinder),Scharnweberstraße / General-Barby-Straße (32 Kinder)
+12G26,Märkische Grundschule,Reinickendorf,1209,2,517,27,63,10,Dannenwalder Weg / KGA Am Nordgraben (78 Kinder),Wilhelmsruher Damm / Eichhorster Weg (76 Kinder),Schorfheidestraße / Dannenwalder Weg (74 Kinder)
+12G19,Münchhausen-Grundschule,Reinickendorf,1219,1,399,35,49,15,Waidmannsluster Damm / Jean-Jaurès-Straße (155 Kinder),Waidmannsluster Damm / Artemisstraße (69 Kinder),Waidmannsluster Damm / Am Leitbruch (33 Kinder)
+12G34,Otfried-Preußler-Grundschule,Reinickendorf,1234,1,455,42,58,0,Ruppiner Chaussee / Am Dachsbau (99 Kinder),Heiligenseestraße / Alt-Heiligensee (51 Kinder),Hennigsdorfer Straße / Alt-Heiligensee (43 Kinder)
+12G10,Peter-Witte-Grundschule,Reinickendorf,1210,1,197,72,16,12,Am Nordgraben / Rathaussteg (50 Kinder),Alt-Wittenau / Techowpromenade (24 Kinder),Eichborndamm / Alt-Wittenau (20 Kinder)
+12G03,Reginhard-Grundschule,Reinickendorf,1263,2,838,46,54,0,Reginhardstraße / Winterstraße (132 Kinder),Pankower Allee / Kühleweinstraße (117 Kinder),Reginhardstraße / Pankower Allee (115 Kinder)
+12G30,Reineke-Fuchs-Grundschule,Reinickendorf,1230,1,426,66,18,16,Antonienstraße / Auguste-Viktoria-Allee (95 Kinder),Eichborndamm / Auguste-Viktoria-Allee (32 Kinder),Wittestraße / Antonienstraße (32 Kinder)
+12G24,Renée-Sintenis-Grundschule,Reinickendorf,1224,1,349,61,39,0,Sigismundkorso / Nr. 69 (100 Kinder),Ludolfingerplatz / Maximiliankorso (31 Kinder),Ludolfingerplatz / Welfenallee (31 Kinder)
+12G11,Ringelnatz-Grundschule,Reinickendorf,1211,1,262,65,7,28,Am Nordgraben / Roedernallee (78 Kinder),Alt-Wittenau / Roedernallee (56 Kinder),Oranienburger Straße / Alt-Wittenau (37 Kinder)
+12G04,Till-Eulenspiegel-Grundschule,Reinickendorf,1204,1,482,30,32,38,Humboldtstraße / Nr. 94 (330 Kinder),Teichstraße / Lindauer Allee (190 Kinder),Aroser Allee / Lindauer Allee (63 Kinder)
+12G23,Victor-llancz-Grundschule,Reinickendorf,1223,1,385,33,50,18,Zeltinger Straße / Markgrafenstraße (95 Kinder),Zeltinger Platz / Zeltinger Straße (58 Kinder),Zeltinger Platz / Burgfrauenstraße (58 Kinder)
+05K10,10. Schule,Spandau,0513,2,435,60,40,0,Gartenfelder Straße / KGA Neuer Exerzierplatz (82 Kinder),Gartenfelder Straße / Daumstraße (52 Kinder),Haselhorster Damm / Burscheider Weg (38 Kinder)
+05G33,33. Schule,Spandau,0533,1,286,75,25,0,Heerstraße / Weidenweg (41 Kinder),Heerstraße / Am Zeppelinpark (13 Kinder),Nennhauser Damm / Döberitzer Weg (11 Kinder)
+05G15,Askanier-Grundschule,Spandau,0515,1,278,100,0,0,,,
+05G17,Astrid-Lindgren-Grundschule,Spandau,0517,1,416,88,12,0,Magistratsweg / Weißenstadter Ring (51 Kinder),,
+05K05,B.-Traven-Gemeinschaftsschule,Spandau,0590,1,199,100,0,0,,,
+05G13,Bernd-Ryke-Grundschule,Spandau,0513,2,435,60,40,0,Gartenfelder Straße / KGA Neuer Exerzierplatz (82 Kinder),Gartenfelder Straße / Daumstraße (52 Kinder),Haselhorster Damm / Burscheider Weg (38 Kinder)
+05G30,Birken-Grundschule,Spandau,0530,1,336,62,38,0,Askanierring / Falkenhagener Tor (101 Kinder),Falkenhagener Straße / Askanierring (28 Kinder),
+05G20,Carl-Schurz-Grundschule,Spandau,0520,1,440,58,42,0,Niederneuendorfer Allee / Papenberger Weg (119 Kinder),Niederneuendorfer Allee / Mertensstraße (40 Kinder),Niederneuendorfer Allee / Werderstraße (27 Kinder)
+05G22,Christian-Morgenstern-Grundschule,Spandau,0522,1,487,100,0,0,,,
+05G05,Christoph-Földerich-Grundschule,Spandau,0505,1,489,38,51,11,Adamstraße / Földerichstraße (200 Kinder),Pichelsdorfer Straße / Adamstraße (114 Kinder),Pichelsdorfer Straße / Weißenburger Straße (51 Kinder)
+05G01,Ernst-Ludwig-Heim-Grundschule,Spandau,0501,1,459,22,53,25,Pichelswerderstraße / Ruhlebener Straße (193 Kinder),Charlottenburger Chaussee / An den Freiheitswiesen (90 Kinder),Stresowstraße / Stresowplatz (55 Kinder)
+05G26,Grundschule am Amalienhof,Spandau,0526,1,399,85,15,0,Heerstraße / Sandstraße (62 Kinder),,
+05G10,Grundschule am Birkenhain,Spandau,0510,1,355,2,92,6,Schmidt-Knobelsdorf-Straße / Seeburger Straße (200 Kinder),Seeburger Straße / Päwesiner Weg (71 Kinder),Seeburger Straße / Schmidt-Knobelsdorf-Straße (55 Kinder)
+05G23,Grundschule am Brandwerder,Spandau,0523,1,218,45,31,24,Brunsbütteler Damm / Magistratsweg (74 Kinder),Magistratsweg / Weißenstadter Ring (39 Kinder),Magistratsweg / Brunsbütteler Damm (24 Kinder)
+05G02,Grundschule am Eichenwald,Spandau,0502,1,288,40,53,8,Schönwalder Allee / Kronprinzenstraße (133 Kinder),Streitstraße / Chamissostraße (25 Kinder),Radelandstraße / Pausiner Straße (22 Kinder)
+05G19,Grundschule am Ritterfeld,Spandau,0519,1,511,39,59,2,Ritterfelddamm / Kladower Damm (227 Kinder),Sakrower Landstraße / Parnemannweg (76 Kinder),Kladower Damm / Nr. 182 (48 Kinder)
+05G25,Grundschule am Wasserwerk,Spandau,0525,1,197,86,14,0,Stadtrandstraße / Griesingerstraße (15 Kinder),Stadtrandstraße / Falkenseer Chaussee (12 Kinder),
+05G12,Grundschule am Weinmeisterhorn,Spandau,0512,1,173,36,64,0,Gatower Straße / Weinmeisterhornweg (88 Kinder),Gatower Straße / Heerstraße (23 Kinder),
+05G24,Grundschule am Windmühlenberg,Spandau,0524,1,139,35,65,0,Kladower Damm / Hellebergeweg (60 Kinder),Alt-Gatow / Plievierstraße (28 Kinder),
+05G28,Grundschule an der Pulvermühle,Spandau,0528,1,524,34,22,45,Kleine Eiswerderstraße / Daumstraße (289 Kinder),Pohleseestraße / Daumstraße (151 Kinder),Daumstraße / Pohleseestraße (83 Kinder)
+05G18,Grundschule im Beerwinkel,Spandau,0518,1,505,71,29,0,Stadtrandstraße / Falkenseer Chaussee (74 Kinder),Falkenseer Chaussee / Stadtrandstraße (74 Kinder),Falkenseer Chaussee / Freudstraße (39 Kinder)
+05G31,Havel-Grundschule,Spandau,0531,1,491,57,43,0,Rauchstraße / Goltzstraße (211 Kinder),Hugo-Cassirer-Straße / Rauchstraße (86 Kinder),Hugo-Cassirer-Straße / Franz-Meyer-Straße (18 Kinder)
+05G04,Klosterfeld-Grundschule,Spandau,0504,1,292,19,79,2,Nauener Straße / Seegefelder Straße (112 Kinder),Seegefelder Straße / Nr. 130 (56 Kinder),Seegefelder Straße / Zeppelinstraße (41 Kinder)
+05G08,Konkordia-Grundschule,Spandau,0508,1,361,45,55,0,Seeburger Straße / Elsflether Weg (145 Kinder),Wilhelmstraße / Seeburger Straße (110 Kinder),Klosterstraße / Altonaer Straße (46 Kinder)
+05G32,Lillian-Zeller-Grundschule,Spandau,0532,1,404,0,100,0,Askanierring / Fehrbelliner Tor (151 Kinder),Askanierring / Neuendorfer Straße (148 Kinder),Neuendorfer Straße / Schäferstraße (109 Kinder)
+05G14,Linden-Grundschule,Spandau,0514,1,344,44,44,12,Nennhauser Damm / Brunsbütteler Damm (142 Kinder),Brunsbütteler Damm / Nennhauser Damm (66 Kinder),Finkenkruger Weg / Torweg (20 Kinder)
+05G07,Lynar-Grundschule,Spandau,0507,1,298,69,31,0,Neuendorfer Straße / Eiswerderstraße (60 Kinder),Neuendorfer Straße / Triftstraße (24 Kinder),Eiswerderstraße / Neuendorfer Straße (10 Kinder)
+05G29,Mary-Poppins-Grundschule,Spandau,0529,1,302,69,31,0,Ritterfelddamm / Am Flugplatz Gatow (54 Kinder),Ritterfelddamm / Selbitzer Straße (27 Kinder),Ritterfelddamm / Seekorso (8 Kinder)
+05G21,Paul-Moor-Grundschule,Spandau,0521,1,132,100,0,0,,,
+05G27,Peter-Härtling-Grundschule,Spandau,0527,1,372,50,48,2,Flankenschanze / Falkenseer Damm (56 Kinder),Falkenseer Damm / Flankenschanze (56 Kinder),Falkenseer Damm / Ackerstraße (55 Kinder)
+05G11,Robert-Reinick-Grundschule,Spandau,0511,1,507,79,21,0,Rohrdamm / Saatwinkler Damm (68 Kinder),Nonnendammallee / Jungfernheideweg (38 Kinder),Jungfernheideweg / Saatwinkler Damm (37 Kinder)
+05G06,Siegerland-Grundschule,Spandau,0506,1,410,71,29,0,Falkenseer Chaussee / Westerwaldstraße (87 Kinder),Falkenseer Chaussee / Zeppelinstraße (33 Kinder),
+05G16,Zeppelin-Grundschule,Spandau,0516,1,179,34,65,1,Seegefelder Weg / Finkenkruger Weg (69 Kinder),Finkenkruger Weg / Seegefelder Weg (67 Kinder),Klosterbuschweg / Seegefelder Weg (23 Kinder)
+06G20,Alt-Lankwitzer Grundschule,Steglitz-Zehlendorf,0620,1,480,53,47,0,Kaiser-Wilhelm-Straße / Edenkobener Weg (62 Kinder),Kaiser-Wilhelm-Straße / Bruchwitzstraße (37 Kinder),Paul-Schneider-Straße / Mühlenstraße (37 Kinder)
+06K11,Anna-Essinger-Gemeinschaftsschule,Steglitz-Zehlendorf,0626,2,256,59,41,0,Hindenburgdamm / Karwendelstraße (106 Kinder),,
+06G18,Athene-Grundschule,Steglitz-Zehlendorf,0618,1,231,59,25,16,Drakestraße / Gardeschützenweg (92 Kinder),Unter den Eichen / Habelschwerdter Allee (33 Kinder),Gardeschützenweg / Drakestraße (8 Kinder)
+06G25,Clemens-Brentano-Grundschule,Steglitz-Zehlendorf,0625,1,311,33,45,22,Finckensteinallee / Berner Straße (76 Kinder),Carstennstraße / Finckensteinallee (66 Kinder),Finckensteinallee / Ringstraße (66 Kinder)
+06G05,Conrad-Schule,Steglitz-Zehlendorf,0605,1,367,29,64,7,Königstraße / Pfaueninselchaussee (126 Kinder),Chausseestraße / Charlottenstraße (85 Kinder),Wilhelmplatz / Glienicker Straße (16 Kinder)
+06G09,Dreilinden-Grundschule,Steglitz-Zehlendorf,0609,1,210,59,41,0,Potsdamer Chaussee / Isoldestraße (50 Kinder),Kronprinzessinnenweg / Ronnebypromenade (21 Kinder),Königstraße / Kronprinzessinnenweg (16 Kinder)
+06G15,Dunant-Grundschule,Steglitz-Zehlendorf,0615,1,561,11,71,19,Schildhornstraße / Gritznerstraße (332 Kinder),Lepsiusstraße / Harry-Bresslau-Park (119 Kinder),Lepsiusstraße / Schildhornstraße (85 Kinder)
+06G04,Erich-Kästner-Grundschule,Steglitz-Zehlendorf,0604,1,439,20,46,34,Königin-Luise-Straße / Bachstelzenweg (174 Kinder),Pacelliallee / Königin-Luise-Straße (106 Kinder),Clayallee / Königin-Luise-Straße (61 Kinder)
+06G33,Friedrich-Drake-Grundschule,Steglitz-Zehlendorf,0633,1,203,73,27,0,Karwendelstraße / Drakestraße (36 Kinder),Goerzallee / Altdorfer Straße (19 Kinder),
+06G22,Giesensdorfer Grundschule,Steglitz-Zehlendorf,0622,1,294,42,58,0,Ostpreußendamm / Waltroper Weg (84 Kinder),Ostpreußendamm / Osdorfer Straße (61 Kinder),Wismarer Straße / Prettauer Pfad (21 Kinder)
+06G10,Grundschule am Buschgraben,Steglitz-Zehlendorf,0610,1,288,26,43,31,Ludwigsfelder Straße / Nr. 40 (205 Kinder),Machnower Straße / Bismarckstraße (38 Kinder),Machnower Straße / Teltower Damm (23 Kinder)
+06G17,Grundschule am Insulaner,Steglitz-Zehlendorf,0617,1,355,36,50,14,Steglitzer Damm / Sembritzkistraße (69 Kinder),Steglitzer Damm / Munsterdamm (54 Kinder),Bergstraße / Thorwaldsenstraße (48 Kinder)
+06G29,Grundschule am Karpfenteich,Steglitz-Zehlendorf,0629,1,343,35,52,13,Hildburghauser Straße / Scheelestraße (141 Kinder),Oberhofer Weg / Geraer Straße (65 Kinder),Heinersdorfer Straße / Hildburghauser Straße (31 Kinder)
+06G27,Grundschule am Königsgraben,Steglitz-Zehlendorf,0627,1,460,68,23,10,Tautenburger Straße / KGA Königsgraben (108 Kinder),Malteserstraße / KGA Waltershauser Straße (42 Kinder),Gallwitzallee / Eiswaldtstraße (31 Kinder)
+06G32,Grundschule am Stadtpark Steglitz,Steglitz-Zehlendorf,0632,1,385,36,49,15,Albrechtstraße / Stindestraße (80 Kinder),Bismarckstraße / Steglitzer Damm (63 Kinder),Steglitzer Damm / Bismarckstraße (62 Kinder)
+06G31,Grundschule an der Bäke,Steglitz-Zehlendorf,0631,1,479,34,43,23,Birkbuschstraße / Haydnstraße (195 Kinder),Birkbuschstraße / Schützenstraße (49 Kinder),Klingsorstraße / Leydenallee (47 Kinder)
+06G34,Grundschule in der Plantagenstraße,Steglitz-Zehlendorf,0634,1,251,51,49,0,Filandastraße / Südendstraße (63 Kinder),Bergstraße / Jeverstraße (36 Kinder),Bergstraße / Joachim-Tiburtius-Brücke (29 Kinder)
+06G24,Grundschule unter den Kastanien,Steglitz-Zehlendorf,0624,1,298,28,61,11,Morgensternstraße / Königsberger Straße (147 Kinder),Oberhofer Weg / Brauerstraße (38 Kinder),Lorenzstraße / Lankwitzer Straße (28 Kinder)
+06G03,Johannes-Tews-Grundschule,Steglitz-Zehlendorf,0603,1,364,100,0,0,Spanische Allee / Schopenhauerstraße (134 Kinder),Spanische Allee / Tewsstraße (81 Kinder),
+06G23,Kronach-Grundschule,Steglitz-Zehlendorf,0623,1,346,48,52,0,Hindenburgdamm / Augustastraße (83 Kinder),Gardeschützenweg / Moltkestraße (79 Kinder),Gardeschützenweg / Tietzenweg (13 Kinder)
+06G26,Käthe-Kruse-Grundschule,Steglitz-Zehlendorf,0626,2,256,59,41,0,Hindenburgdamm / Karwendelstraße (106 Kinder),,
+06G28,Ludwig-Bechstein-Grundschule,Steglitz-Zehlendorf,0628,1,245,68,32,0,Belßstraße / Malteserstraße (78 Kinder),Preysingstraße / Malteserstraße (26 Kinder),
+06G30,Mercator-Grundschule,Steglitz-Zehlendorf,0630,1,380,51,42,8,Osdorfer Straße / Mercatorweg (188 Kinder),Schütte-Lanz-Straße / Scheelestraße (30 Kinder),Lichterfelder Ring / Waldsassener Straße (30 Kinder)
+06G06,Mühlenau-Grundschule,Steglitz-Zehlendorf,0606,1,475,24,46,30,Berliner Straße / Sundgauer Straße (179 Kinder),Sundgauer Straße / Berliner Straße (121 Kinder),Berliner Straße / Dahlemer Weg (103 Kinder)
+06G01,Nord-Grundschule,Steglitz-Zehlendorf,0601,1,340,4,69,27,Onkel-Tom-Straße / Potsdamer Straße (126 Kinder),Potsdamer Straße / Onkel-Tom-Straße (114 Kinder),Onkel-Tom-Straße / Scharfestraße (85 Kinder)
+06G21,Paul-Schneider-Grundschule,Steglitz-Zehlendorf,0621,1,450,38,61,1,Kaiser-Wilhelm-Straße / Seydlitzstraße (260 Kinder),Kaiser-Wilhelm-Straße / Dillgesstraße (21 Kinder),
+06G12,Quentin-Blake-Grundschule,Steglitz-Zehlendorf,0612,1,129,33,67,0,Hüttenweg / Fünf Morgen (35 Kinder),Hüttenweg / Nr. 43 (33 Kinder),Clayallee / Hüttenweg (31 Kinder)
+06G16,Rothenburg-Grundschule,Steglitz-Zehlendorf,0616,1,188,36,64,0,Grunewaldstraße / Rothenburgstraße (31 Kinder),Unter den Eichen / Begonienplatz (31 Kinder),Grunewaldstraße / Ermanstraße (20 Kinder)
+06G14,Sachsenwald-Grundschule,Steglitz-Zehlendorf,0614,1,292,44,56,0,Feuerbachstraße / Körnerstraße (62 Kinder),Bismarckstraße / Sachsenwaldstraße (58 Kinder),Feuerbachstraße / Knausstraße (19 Kinder)
+06G08,Schweizerhof-Grundschule,Steglitz-Zehlendorf,0608,1,423,28,67,5,Dahlemer Weg / Seehofstraße (250 Kinder),Wupperstraße / Goerzallee (29 Kinder),Seehofstraße / Jänickestraße (23 Kinder)
+06G02,Süd-Grundschule,Steglitz-Zehlendorf,0602,1,352,86,14,0,Teltower Damm / Nieritzweg (21 Kinder),Teltower Damm / Rendtorffstraße (14 Kinder),Teltower Damm / Laehrstraße (6 Kinder)
+06G07,Zinnowwald-Grundschule,Steglitz-Zehlendorf,0607,1,642,6,74,21,Argentinische Allee / Onkel-Tom-Straße (178 Kinder),Onkel-Tom-Straße / Argentinische Allee (140 Kinder),Onkel-Tom-Straße / Wilskistraße (132 Kinder)
+07G40,40. Schule,Tempelhof-Schöneberg,0799,2,575,46,54,0,Dominicusstraße / Ebersstraße (100 Kinder),Wexstraße / Prinzregentenstraße (77 Kinder),Wexstraße / Innsbrucker Platz (57 Kinder)
+07G30,Annedore-Leber-Grundschule,Tempelhof-Schöneberg,0730,1,588,5,95,0,Barnetstraße / Steinstraße (233 Kinder),Barnetstraße / Finchleystraße (156 Kinder),Barnetstraße / Simpsonweg (138 Kinder)
+07G32,Bruno-H.-Bürgel-Grundschule,Tempelhof-Schöneberg,0732,1,444,62,38,0,Buckower Chaussee / Richard-Tauber-Damm (78 Kinder),Barnetstraße / Simpsonweg (39 Kinder),Buckower Chaussee / Mariendorfer Damm (35 Kinder)
+07G31,Carl-Sonnenschein-Grundschule,Tempelhof-Schöneberg,0731,1,334,71,29,0,Britzer Straße / Nr. 53 (90 Kinder),Britzer Straße / Rotkopfweg (6 Kinder),
+07G02,Finow-Grundschule,Tempelhof-Schöneberg,0702,1,196,43,24,33,Martin-Luther-Straße / Lietzenburger Straße (39 Kinder),Kleiststraße / An der Urania (38 Kinder),Lietzenburger Straße / Ansbacher Straße (18 Kinder)
+07G15,Fläming-Grundschule,Tempelhof-Schöneberg,0715,1,481,9,77,14,Saarstraße / Dickhardtstraße (206 Kinder),Saarstraße / Rheinstraße (151 Kinder),Knausstraße / Thorwaldsenstraße (68 Kinder)
+07K12,Friedenauer Gemeinschaftsschule,Tempelhof-Schöneberg,0790,1,185,49,51,0,Vorarlberger Damm / Grazer Damm (34 Kinder),Rubensstraße / Vorarlberger Damm (25 Kinder),Grazer Damm / Grazer Platz (12 Kinder)
+07G18,Grundschule am Barbarossaplatz,Tempelhof-Schöneberg,0718,1,143,50,50,0,Grunewaldstraße / Eisenacher Straße (52 Kinder),Grunewaldstraße / Akazienstraße (19 Kinder),
+07G36,Grundschule am Dielingsgrund,Tempelhof-Schöneberg,0736,1,388,48,37,15,Töpchiner Weg / Seltersstraße (62 Kinder),Marienfelder Chaussee / Mariendorfer Damm (56 Kinder),Lichtenrader Damm / Buckower Chaussee (54 Kinder)
+07G21,Grundschule auf dem Tempelhofer Feld,Tempelhof-Schöneberg,0721,1,403,51,24,25,Manfred-von-Richthofen-Straße / Bayernring (120 Kinder),Boelckestraße / Bayernring (48 Kinder),Manfred-von-Richthofen-Straße / Schulenburgring (32 Kinder)
+07G26,Grundschule im Taunusviertel,Tempelhof-Schöneberg,0726,1,233,75,25,0,Groß-Ziethener Straße / Nahariyastraße (47 Kinder),Töpchiner Weg / Alt-Lichtenrade (10 Kinder),
+07G05,Havelland-Grundschule,Tempelhof-Schöneberg,0705,1,299,67,33,0,Kolonnenstraße / Kesselsdorfstraße (63 Kinder),Kolonnenstraße / Hohenfriedbergstraße (36 Kinder),
+07G37,Ikarus-Grundschule,Tempelhof-Schöneberg,0737,1,383,46,54,0,Mariendorfer Damm / Körtingstraße (124 Kinder),Großbeerenstraße / Körtingstraße (58 Kinder),Daimlerstraße / Säntisstraße (14 Kinder)
+07G28,Kiepert-Grundschule,Tempelhof-Schöneberg,0728,1,451,45,55,0,Marienfelder Allee / An der Heilandsweide (105 Kinder),Marienfelder Allee / Hranitzkystraße (95 Kinder),Marienfelder Allee / Belßstraße (36 Kinder)
+07G29,Käthe-Kollwitz-Grundschule,Tempelhof-Schöneberg,0729,1,343,100,0,0,,,
+07G07,Lindenhof-Grundschule,Tempelhof-Schöneberg,0707,1,207,65,35,0,Alboinplatz / Eythstraße (39 Kinder),Alboinstraße / Eresburgstraße (34 Kinder),
+07G14,Löcknitz-Grundschule,Tempelhof-Schöneberg,0714,1,333,15,47,38,Grunewaldstraße / Bayerischer Platz (133 Kinder),Grunewaldstraße / Martin-Luther-Straße (118 Kinder),Martin-Luther-Straße / Grunewaldstraße (38 Kinder)
+07G20,Maria-Montessori-Grundschule,Tempelhof-Schöneberg,0720,1,300,100,0,0,,,
+07G34,Marienfelder Schule,Tempelhof-Schöneberg,0734,1,799,58,36,6,Hildburghauser Straße / Tirschenreuther Ring (123 Kinder),Hildburghauser Straße / Weskammstraße (97 Kinder),Waldsassener Straße / Hildburghauser Straße (36 Kinder)
+07G25,Mascha-Kaléko-Grundschule,Tempelhof-Schöneberg,0725,1,288,58,42,0,Rathausstraße / Königstraße (46 Kinder),Rathausstraße / Kurfürstenstraße (31 Kinder),Ullsteinstraße / Mariendorfer Damm (24 Kinder)
+07G35,Nahariya-Grundschule,Tempelhof-Schöneberg,0735,1,537,88,12,0,Kirchhainer Damm / Paplitzer Straße (29 Kinder),Groß-Ziethener Straße / Volkspark Lichtenrade (15 Kinder),Groß-Ziethener Straße / Nahariyastraße (11 Kinder)
+07G13,Neumark-Grundschule,Tempelhof-Schöneberg,0713,1,383,89,11,0,Goebenstraße / Steinmetzstraße (36 Kinder),Bülowstraße / Kulmer Straße (7 Kinder),Goebenstraße / Bülowstraße (6 Kinder)
+07G22,Paul-Klee-Grundschule,Tempelhof-Schöneberg,0722,1,540,9,79,12,Attilastraße / Arnulfstraße (288 Kinder),Alarichstraße / Konradinstraße (138 Kinder),Gersdorfstraße / Attilastraße (54 Kinder)
+07G19,Paul-Simmel-Grundschule,Tempelhof-Schöneberg,0719,1,561,32,40,28,Germaniastraße / Ringbahnstraße (177 Kinder),Komturstraße / Oberlandstraße (109 Kinder),Germaniastraße / Oberlandstraße (83 Kinder)
+07G27,Rudolf-Hildebrand-Grundschule,Tempelhof-Schöneberg,0727,1,453,1,49,50,Alt-Mariendorf / Rathausstraße (249 Kinder),Rathausstraße / Ringstraße (161 Kinder),Friedenstraße / Mariendorfer Damm (115 Kinder)
+07G16,Ruppin-Grundschule,Tempelhof-Schöneberg,0716,1,396,18,68,15,Südwestkorso / Stubenrauchstraße (326 Kinder),Friedrich-Wilhelm-Platz / Sarrazinstraße (123 Kinder),Bundesallee / Südwestkorso (97 Kinder)
+07G12,Scharmützelsee-Grundschule,Tempelhof-Schöneberg,0712,1,286,38,59,3,Hohenstaufenstraße / Münchener Straße (83 Kinder),Martin-Luther-Straße / Hohenstaufenstraße (45 Kinder),Martin-Luther-Straße / Barbarossastraße (37 Kinder)
+07G23,Schätzelberg-Grundschule,Tempelhof-Schöneberg,0723,1,457,33,42,25,Eisenacher Straße / Steinhellenweg (198 Kinder),Eisenacher Straße / Rixdorfer Straße (73 Kinder),Mariendorfer Damm / Prühßstraße (64 Kinder)
+07G01,Spreewald-Grundschule,Tempelhof-Schöneberg,0701,1,491,29,45,25,Pallasstraße / Elßholzstraße (157 Kinder),Potsdamer Straße / Pallasstraße (81 Kinder),Grunewaldstraße / Elßholzstraße (44 Kinder)
+07G17,Stechlinsee-Grundschule,Tempelhof-Schöneberg,0717,1,420,51,29,20,Bundesallee / Friedrich-Wilhelm-Platz (60 Kinder),Bundesallee / Stubenrauchstraße (56 Kinder),Schmiljanstraße / Friedrich-Wilhelm-Platz (55 Kinder)
+07G06,Sternberg-Grundschule,Tempelhof-Schöneberg,0799,2,575,46,54,0,Dominicusstraße / Ebersstraße (100 Kinder),Wexstraße / Prinzregentenstraße (77 Kinder),Wexstraße / Innsbrucker Platz (57 Kinder)
+07G10,Teltow-Grundschule,Tempelhof-Schöneberg,0710,1,402,70,30,0,Kolonnenstraße / Herbertstraße (44 Kinder),Hauptstraße / Eisenacher Straße (32 Kinder),Hauptstraße / Albertstraße (21 Kinder)
+07G24,Tempelherren-Grundschule,Tempelhof-Schöneberg,0724,1,376,55,45,0,Boelckestraße / Hoeppnerstraße (100 Kinder),Werner-Voß-Damm / Boelckestraße (64 Kinder),Boelckestraße / Werner-Voß-Damm (64 Kinder)
+07G03,Werbellinsee-Grundschule,Tempelhof-Schöneberg,0703,1,336,54,46,0,Nollendorfplatz / Maaßenstraße (70 Kinder),Nollendorfplatz / Else-Lasker-Schüler-Straße (70 Kinder),Hohenstaufenstraße / Martin-Luther-Straße (36 Kinder)
+09K10,10. Schule,Treptow-Köpenick,0980,1,378,20,79,1,Hermann-Dorner-Allee / Eisenhutweg (193 Kinder),Max-Born-Straße / Rudower Chaussee (84 Kinder),Eisenhutweg / Straße am Flugplatz (68 Kinder)
+09G33,33. Schule,Treptow-Köpenick,0933,1,183,100,0,0,,,
+09G19,Amtsfeld-Schule,Treptow-Köpenick,0919,1,475,18,51,31,Wendenschloßstraße / Müggelheimer Straße (183 Kinder),Müggelheimer Straße / Wendenschloßstraße (176 Kinder),Müggelheimer Straße / Dorotheenstraße (96 Kinder)
+09K02,Anna-Seghers-Schule,Treptow-Köpenick,0992,1,181,50,50,0,Radickestraße / Friedenstraße (88 Kinder),,
+09G01,Bouché-Schule,Treptow-Köpenick,0901,1,429,92,8,0,Puschkinallee / Bouchéstraße (22 Kinder),Puschkinallee / Am Treptower Park (22 Kinder),Karl-Kunger-Straße / Wildenbruchstraße (12 Kinder)
+09G21,Edison-Grundschule,Treptow-Köpenick,0921,1,242,73,24,3,Nalepastraße / Siemensstraße (37 Kinder),Siemensstraße / Wilhelminenhofstraße (13 Kinder),Rummelsburger Straße / An der Wuhlheide (8 Kinder)
+09G27,Friedrichshagener Schule,Treptow-Köpenick,0927,2,272,61,35,5,Fürstenwalder Damm / Stillerzeile (65 Kinder),Fürstenwalder Damm / Bölschestraße (18 Kinder),Müggelseedamm / Charlotte-E.-Pauly-Straße (16 Kinder)
+09K09,Grünauer Gemeinschaftsschule,Treptow-Köpenick,0999,1,320,48,52,0,Regattastraße / Königsseestraße (168 Kinder),,
+09G23,Hauptmann-von-Köpenick-Schule,Treptow-Köpenick,0923,1,277,21,32,48,Seelenbinderstraße / Puchanstraße (160 Kinder),Seelenbinderstraße / Bahnhofstraße (60 Kinder),Bahnhofstraße / Seelenbinderstraße (58 Kinder)
+09G09,Heide-Schule,Treptow-Köpenick,0909,1,449,61,39,0,Dörpfeldstraße / Nipkowstraße (176 Kinder),,
+09G32,Hirschgarten-Grundschule,Treptow-Köpenick,0927,2,272,61,35,5,Fürstenwalder Damm / Stillerzeile (65 Kinder),Fürstenwalder Damm / Bölschestraße (18 Kinder),Müggelseedamm / Charlotte-E.-Pauly-Straße (16 Kinder)
+09G30,Kiefholz-Grundschule,Treptow-Köpenick,0930,1,165,37,63,0,Kiefholzstraße / Elsenstraße (58 Kinder),Kiefholzstraße / Nr. 402 (46 Kinder),Am Treptower Park / Elsenstraße (20 Kinder)
+09G06,Melli-Beese-Schule,Treptow-Köpenick,0906,1,284,15,72,13,Groß-Berliner Damm / Nieberstraße (68 Kinder),Sterndamm / Groß-Berliner Damm (64 Kinder),Königsheideweg / Herrenhausstraße (38 Kinder)
+09G20,Müggelheimer Schule,Treptow-Köpenick,0920,1,272,30,0,70,Alt-Müggelheim / Odernheimer Straße (189 Kinder),Alt-Müggelheim / Sobernheimer Straße (189 Kinder),Müggelheimer Damm / Müggellandstraße (66 Kinder)
+09G25,Müggelschlößchen-Schule,Treptow-Köpenick,0925,1,364,54,46,0,Salvador-Allende-Straße / Pablo-Neruda-Straße (167 Kinder),,
+09G24,Müggelsee-Schule,Treptow-Köpenick,0924,1,376,90,10,0,Müggelseedamm / Josef-Nawrocki-Straße (30 Kinder),Fürstenwalder Damm / Bölschestraße (8 Kinder),
+09G29,Schmöckwitzer Insel-Schule,Treptow-Köpenick,0929,1,221,15,56,29,Adlergestell / Beutenweg (124 Kinder),,
+09G13,Schule am Altglienicker Wasserturm,Treptow-Köpenick,0913,1,177,52,32,16,Normannenstraße / Lianenweg (72 Kinder),Grünauer Straße / Köpenicker Straße (15 Kinder),
+09G10,Schule am Berg,Treptow-Köpenick,0910,1,288,13,53,34,Köpenicker Straße / Grünauer Straße (198 Kinder),Rudower Straße / Köpenicker Straße (81 Kinder),Grünauer Straße / Köpenicker Straße (47 Kinder)
+09G14,Schule am Buntzelberg,Treptow-Köpenick,0914,1,621,35,65,0,Waltersdorfer Straße / Schulzendorfer Straße (300 Kinder),Buntzelstraße / Grottewitzstraße (84 Kinder),Buntzelstraße / Advokatensteig (62 Kinder)
+09G05,Schule am Ginkobaum,Treptow-Köpenick,0905,1,432,46,37,17,Sterndamm / Nr. 131 (110 Kinder),Sterndamm / Stubenrauchstraße (34 Kinder),Stubenrauchstraße / Sterndamm (30 Kinder)
+09G03,Schule am Heidekampgraben,Treptow-Köpenick,0903,1,503,34,35,31,Kiefholzstraße / Mosischstraße (132 Kinder),Kiefholzstraße / Eichbuschallee (106 Kinder),Baumschulenstraße / Ekkehardstraße (51 Kinder)
+09G15,Schule am Mohnweg,Treptow-Köpenick,0915,1,379,82,0,18,,,
+09G11,Schule am Pegasuseck,Treptow-Köpenick,0911,1,536,61,18,21,Schönefelder Chaussee / Nr. 225 (75 Kinder),Schönefelder Chaussee / Siriusstraße (75 Kinder),Schönefelder Chaussee / Nr. 172 (72 Kinder)
+09G26,Schule an den Püttbergen,Treptow-Köpenick,0926,1,465,60,40,0,Fürstenwalder Allee / Saarower Weg (150 Kinder),Fürstenwalder Allee / Nr. 49 (19 Kinder),Fürstenwalder Allee / Fahlenbergstraße (15 Kinder)
+09G22,Schule an der Wuhlheide,Treptow-Köpenick,0922,1,499,86,14,0,Wilhelminenhofstraße / Firlstraße (40 Kinder),Edisonstraße / Helmholtzstraße (28 Kinder),
+09G07,Schule an der alten Feuerwache,Treptow-Köpenick,0907,1,533,7,89,4,Schnellerstraße / Hasselwerderstraße (317 Kinder),Fennstraße / Schnellerstraße (166 Kinder),Spreestraße / Schnellerstraße (23 Kinder)
+09G18,Schule in der Köllnischen Vorstadt,Treptow-Köpenick,0918,1,513,65,35,0,Oberspreestraße / Ottomar-Geschke-Straße (96 Kinder),Grünauer Straße / Glienicker Straße (40 Kinder),Oberspreestraße / Köllnischer Platz (38 Kinder)
+09G04,Sonnenblumen-Schule,Treptow-Köpenick,0904,1,219,32,18,49,Südostallee / Baumschulenstraße (104 Kinder),Königsheideweg / Baumschulenstraße (104 Kinder),Kiefholzstraße / Hohenbirker Weg (34 Kinder)
+09K07,Sophie-Brahe-Gemeinschaftsschule,Treptow-Köpenick,0997,1,253,42,58,0,Köpenicker Landstraße / Am Plänterwald (143 Kinder),,
+09G17,Uhlenhorst-Grundschule,Treptow-Köpenick,0917,1,384,33,67,0,Gehsener Straße / Filehner Straße (150 Kinder),Kaulsdorfer Straße / Wongrowitzer Steig (54 Kinder),Gehsener Straße / Mahlsdorfer Straße (48 Kinder)
+09G16,Wendenschloß-Schule,Treptow-Köpenick,0916,1,446,72,28,0,Wendenschloßstraße / Dregerhoffstraße (126 Kinder),,
+09G31,Wildbienen-Grundschule,Treptow-Köpenick,0931,1,293,92,8,0,Weiskopffstraße / An der Wuhlheide (19 Kinder),,

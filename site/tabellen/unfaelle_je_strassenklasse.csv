@@ -1,0 +1,6 @@
+strassenklasse,grosse_strasse,kilometer,unfaelle_beim_ueberqueren,davon_getoetet_oder_schwer_verletzt,unfaelle_je_km_und_jahr
+I,ja,86,321,96,0.743
+II,ja,616,1711,525,0.556
+III,ja,446,765,220,0.343
+IV,ja,305,457,124,0.3
+V,nein,4026,1396,319,0.069

@@ -1,0 +1,105 @@
+bezirk,art,ort,datum,status,quelle,x,y,verortet,an_grosser_strasse
+Mitte,Mittelinsel,Kühnemannstraße / Provinzstraße,15.07.2024,angeordnet,Drs. 19/23729,,,,
+Pankow,Gehwegvorstreckung,Schönhauser Straße 2,03.07.2024,angeordnet,Drs. 19/23729,390277.5,5829005.9,Hausnummer,nein
+Pankow,Zebrastreifen,Am Friedrichshain / Käthe-Niederkirchner-Straße,02.05.2024,angeordnet,Drs. 19/23729,393784.6,5821056.8,Kreuzung,ja
+Steglitz-Zehlendorf,Zebrastreifen,Teltower Damm / Alt-Schönow,18.06.2024,angeordnet,Drs. 19/23729,382165.2,5807724.1,Kreuzung,ja
+Tempelhof-Schöneberg,Mittelinsel und Gehwegvorstreckung,Schichauweg / Egestorffstraße / Motzener Straße,03.04.2024,angeordnet,Drs. 19/23729,389910.5,5806430.1,Kreuzung,ja
+Treptow-Köpenick,Mittelinsel,Hermann-Dorner-Allee / Katharina-Boll-Dornberger Straße,19.02.2024,angeordnet,Drs. 19/23729,399784.5,5810654.9,Kreuzung,ja
+Friedrichshain-Kreuzberg,Gehwegvorstreckung,Grünberger Straße / Kadiner Straße,27.05.2024,angeordnet,Drs. 19/23729,394807.8,5819216.9,Kreuzung,ja
+Friedrichshain-Kreuzberg,Zebrastreifen,Stresemannstraße / Hedemannstraße,31.03.2025,angeordnet,Drs. 19/23729,390387.3,5818132.6,Kreuzung,ja
+Charlottenburg-Wilmersdorf,Gehwegvorstreckung,Wilmersdorfer Straße / Haubachstraße,,angeordnet,Drs. 19/23729,384960.4,5819738.2,Kreuzung,nein
+Spandau,Zebrastreifen,Weißenburger Straße / Wörther Straße,08.08.2024,angeordnet,Drs. 19/23729,377924.0,5820771.3,Kreuzung,ja
+Spandau,Zebrastreifen,Elsflether Weg 26-30,05.08.2024,angeordnet,Drs. 19/23729,377357.0,5821551.4,Hausnummer,nein
+Spandau,Zebrastreifen,Flankenschanze / Bismarckstraße,21.01.2025,angeordnet,Drs. 19/23729,377904.7,5823030.6,Kreuzung,nein
+Steglitz-Zehlendorf,Zebrastreifen,Ostpreußendamm 170b-172c,04.07.2024,angeordnet,Drs. 19/23729,385950.7,5810863.4,Hausnummer,nein
+Steglitz-Zehlendorf,Gehwegvorstreckung,Mühlenstraße / Georg-Stege-Weg,03.07.2024,angeordnet,Drs. 19/23729,,,,
+Steglitz-Zehlendorf,Zebrastreifen,Schorlemmer Allee / Breitenbachplatz,02.07.2024,angeordnet,Drs. 19/23729,,,,
+Steglitz-Zehlendorf,Zebrastreifen,Mariannenstraße / Geraer Straße,16.10.2024,angeordnet,Drs. 19/23729,386771.4,5809169.2,Kreuzung,ja
+Tempelhof-Schöneberg,Gehwegvorstreckung,Winterfeldstraße / Zietenstraße,05.07.2024,angeordnet,Drs. 19/23729,,,,
+Neukölln,Mittelinsel,Gutschmidtstraße / Wesenberger Ring (West),15.10.2025,angeordnet,Drs. 19/23729,,,,
+Neukölln,Mittelinsel,Gutschmidtstraße / Martin-Wagner-Ring 103,15.10.2025,angeordnet,Drs. 19/23729,393729.9,5811104.8,Kreuzung,ja
+Neukölln,Mittelinsel,Silbersteinstraße am FGÜ i. H. Grundschule,21.02.2025,angeordnet,Drs. 19/23729,,,,
+Treptow-Köpenick,Mittelinsel,Hermann-Dorner-Allee zw. B.-McClintock-Straße und Karl-Ziegler-Straße,14.06.2024,angeordnet,Drs. 19/23729,,,,
+Treptow-Köpenick,Zebrastreifen,Kiefholzstraße 274 / Mosischstraße,09.07.2024,angeordnet,Drs. 19/23729,397012.4,5814175.2,Hausnummer,ja
+Treptow-Köpenick,Gehwegvorstreckung,An der Wuhlheide / Firlstraße,07.10.2024,angeordnet,Drs. 19/23729,399833.3,5813748.0,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Baumschulenstraße / Frauenlobstraße,07.10.2024,angeordnet,Drs. 19/23729,397016.5,5813635.4,Kreuzung,ja
+Treptow-Köpenick,Mittelinsel,Baumschulenstraße / Schraderstraße,07.10.2024,angeordnet,Drs. 19/23729,396908.5,5813497.6,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Friedrichshagener Straße 3,07.10.2024,angeordnet,Drs. 19/23729,403355.1,5812309.3,Hausnummer,ja
+Treptow-Köpenick,Zebrastreifen,Elsenstraße / Heidelberger Straße,03.12.2024,angeordnet,Drs. 19/23729,394834.5,5816316.3,Kreuzung,nein
+Treptow-Köpenick,Zebrastreifen,Johannisthaler Chaussee / Ligusterweg,16.01.2025,angeordnet,Drs. 19/23729,396780.0,5811628.9,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Alt-Müggelheim / Odernheimer Straße,20.01.2025,angeordnet,Drs. 19/23729,409053.3,5807701.6,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Alt-Müggelheim / Sobernheimer Straße,20.01.2025,angeordnet,Drs. 19/23729,409019.8,5807666.8,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Waltersdorfer Straße / Spechtstraße,10.01.2025,angeordnet,Drs. 19/23729,402760.7,5805386.9,Kreuzung,ja
+Marzahn-Hellersdorf,Zebrastreifen,Weißenhöher Straße / Elsa-Ledetsch-Straße-Arno-Philippsthal-Straße,23.07.2024,angeordnet,Drs. 19/23729,,,,
+Marzahn-Hellersdorf,Zebrastreifen,Zimmermannstraße / Schwabenallee,24.10.2024,angeordnet,Drs. 19/23729,402366.8,5816079.4,Kreuzung,ja
+Marzahn-Hellersdorf,Gehwegvorstreckung,Hultschiner Damm 201,27.12.2025,angeordnet,Drs. 19/23729,405513.1,5816762.0,Hausnummer,nein
+Reinickendorf,Zebrastreifen,Falkentaler Steig 10,08.05.2024,angeordnet,Drs. 19/23729,385118.4,5831392.7,Hausnummer,nein
+Reinickendorf,Mittelinsel,Eichborndamm / Im Hufenschlag,17.05.2024,angeordnet,Drs. 19/23729,385989.5,5826872.2,Kreuzung,ja
+Reinickendorf,Zebrastreifen,Falkenplatz / Sandhauser Straße,11.06.2024,angeordnet,Drs. 19/23729,379876.8,5827675.3,Kreuzung,ja
+Reinickendorf,Gehwegvorstreckung,Gorkistraße / Haltestelle Am Hügel,,angeordnet,Drs. 19/23729,,,,
+Mitte,Zebrastreifen,Heinrich-Heine-Straße,05.03.2025,angeordnet,Drs. 19/23729,,,,
+Tempelhof-Schöneberg,Mittelinsel,Groß-Ziethener Straße / Taunusstraße,27.08.2025,angeordnet,Drs. 19/23729,392311.4,5806112.7,Kreuzung,ja
+Treptow-Köpenick,Mittelinsel,Ingeborg-Hunzinger Straße Höhe Haltestelle Waldschänke,10.09.2025,angeordnet,Drs. 19/23729,,,,
+Treptow-Köpenick,Zebrastreifen,Wegedornstraße / Dorothea-Viehmann-Straße,13.08.2025,angeordnet,Drs. 19/23729,399909.5,5808503.8,Kreuzung,ja
+Mitte,Mittelinsel,Tiergartenstraße / Herbert-von-Karajan-Straße,,in Anordnung,Drs. 19/23729,389285.8,5819093.9,Kreuzung,ja
+Friedrichshain-Kreuzberg,Gehwegvorstreckung,Travestraße / Müggelstraße,,in Anordnung,Drs. 19/23729,396179.8,5819006.6,Kreuzung,nein
+Friedrichshain-Kreuzberg,Gehwegvorstreckung,Tunnelstraße Höhe H Tunnelstraße,,in Anordnung,Drs. 19/23729,,,,
+Friedrichshain-Kreuzberg,Zebrastreifen,Waldemarstraße 64,,in Anordnung,Drs. 19/23729,392908.3,5818117.9,Hausnummer,nein
+Pankow,Zebrastreifen,Blankenfelder Straße / Kalvinistenweg,,in Anordnung,Drs. 19/23729,393433.4,5829294.7,Kreuzung,ja
+Pankow,Zebrastreifen,Kissingenstraße / Retzbacher Weg,,in Anordnung,Drs. 19/23729,393283.7,5825348.4,Kreuzung,ja
+Pankow,Gehwegvorstreckung,Kopenhagener Straße / Rhinowstraße,,in Anordnung,Drs. 19/23729,,,,
+Pankow,Zebrastreifen,Hermann-Hesse-Straße Höhe H Schönholzer Heide,,in Anordnung,Drs. 19/23729,,,,
+Pankow,Zebrastreifen,Parkstraße 21 A,,in Anordnung,Drs. 19/23729,394197.9,5829618.2,Hausnummer,nein
+Pankow,Gehwegvorstreckung,Lessingstraße / Fontanestraße,,in Anordnung,Drs. 19/23729,388984.4,5827910.2,Kreuzung,nein
+Charlottenburg-Wilmersdorf,Gehwegvorstreckung,Damaschkestraße / Kracauerplatz,,in Anordnung,Drs. 19/23729,384378.5,5818178.0,Kreuzung,ja
+Charlottenburg-Wilmersdorf,Gehwegvorstreckung,Reichenhaller Straße 55,,in Anordnung,Drs. 19/23729,384188.0,5815487.2,Hausnummer,nein
+Spandau,Zebrastreifen,Altonaer Straße / Grünhofer Weg,,in Anordnung,Drs. 19/23729,377106.5,5821808.2,Kreuzung,nein
+Tempelhof-Schöneberg,Gehwegvorstreckung,Halker Zeile i. H. der Annedore-Leber-Grundschule,,in Anordnung,Drs. 19/23729,,,,
+Tempelhof-Schöneberg,Zebrastreifen,Leberstraße / Leuthener Straße,,in Anordnung,Drs. 19/23729,388724.7,5815843.7,Kreuzung,nein
+Tempelhof-Schöneberg,Zebrastreifen,Albrechtstraße / Friedrich-Franz-Straße,,in Anordnung,Drs. 19/23729,389886.5,5813585.3,Kreuzung,nein
+Neukölln,Gehwegvorstreckung,Stubenrauchstraße / Glockenblumenweg,,in Anordnung,Drs. 19/23729,397356.9,5809704.9,Kreuzung,ja
+Neukölln,Mittelinsel,Lohmühlenstraße / Harzer Straße,,in Anordnung,Drs. 19/23729,,,,
+Treptow-Köpenick,Mittelinsel,Hermann-Dorner-Allee / James-Franck-Straße,,in Anordnung,Drs. 19/23729,399313.3,5810246.9,Kreuzung,ja
+Treptow-Köpenick,Mittelinsel,Hermann-Dorner-Allee / Alexander-von-Humboldt-Weg,,in Anordnung,Drs. 19/23729,399622.7,5810528.9,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Müggelheimer Damm 257,,in Anordnung,Drs. 19/23729,408769.8,5807974.8,Hausnummer,nein
+Treptow-Köpenick,Zebrastreifen,Hermann-Dorner-Allee,,in Anordnung,Drs. 19/23729,,,,
+Treptow-Köpenick,Zebrastreifen,Müggelheimer Damm / Müggellandstraße,,in Anordnung,Drs. 19/23729,408642.4,5808055.9,Kreuzung,ja
+Marzahn-Hellersdorf,Zebrastreifen,Quedlinburger Straße / Naumburger Ring (West),,in Anordnung,Drs. 19/23729,,,,
+Lichtenberg,Zebrastreifen,Vincent-van-Gogh-Straße / Welsestraße,,in Anordnung,Drs. 19/23729,399999.9,5824887.1,Kreuzung,ja
+Lichtenberg,Zebrastreifen,Lindenberger Straße 6 / Dorfstraße,,in Anordnung,Drs. 19/23729,399610.8,5826073.9,Hausnummer,nein
+Lichtenberg,Zebrastreifen,Dorfstraße / Lindenstraße,,in Anordnung,Drs. 19/23729,,,,
+Lichtenberg,Gehwegvorstreckung,Franz-Jacob-Straße / Karl-Lade-Straße,,in Anordnung,Drs. 19/23729,395999.9,5820926.5,Kreuzung,nein
+Lichtenberg,Zebrastreifen,Franz-Jacob-Straße Höhe Turnhalle,,in Anordnung,Drs. 19/23729,,,,
+Reinickendorf,Zebrastreifen,Ulmenstraße / Wachsmuthstraße,,in Anordnung,Drs. 19/23729,385578.3,5830990.3,Kreuzung,nein
+Reinickendorf,Querungsstelle,Gerlindenweg / Marlenestraße,,in Anordnung,Drs. 19/23729,,,,
+Reinickendorf,Querungsstelle,Falkentaler Steig / Bergstraße,,in Anordnung,Drs. 19/23729,384766.7,5831934.4,Kreuzung,nein
+Reinickendorf,Zebrastreifen,Provinzstraße / Granatenstraße,,in Anordnung,Drs. 19/23729,390147.9,5825547.3,Kreuzung,ja
+Reinickendorf,Gehwegvorstreckung,Provinzstraße / Mittelbruchzeile,,in Anordnung,Drs. 19/23729,390135.0,5825472.9,Kreuzung,ja
+Reinickendorf,Zebrastreifen,Senftenberger Ring / Calauer Straße,,in Anordnung,Drs. 19/23729,388364.2,5829487.5,Kreuzung,nein
+Reinickendorf,Gehwegvorstreckung,Provinzstraße / Winterstraße,,in Anordnung,Drs. 19/23729,390169.2,5825659.0,Kreuzung,ja
+Charlottenburg-Wilmersdorf,Zebrastreifen,Gervinusstraße / Dahlmannstraße,,in Anordnung,Drs. 19/23729,384869.3,5818414.1,Kreuzung,nein
+Charlottenburg-Wilmersdorf,Gehwegvorstreckung,Hundekehlestraße / Kösener Straße,,in Anordnung,Drs. 19/23729,383694.7,5815334.1,Kreuzung,ja
+Charlottenburg-Wilmersdorf,Gehwegvorstreckung,Hundekehlestraße / Sulzaer Straße,,in Anordnung,Drs. 19/23729,383589.8,5815360.1,Kreuzung,ja
+Charlottenburg-Wilmersdorf,Gehwegvorstreckung,Hildegardstraße / Koblenzer Straße,,in Anordnung,Drs. 19/23729,386027.7,5815952.8,Kreuzung,nein
+Charlottenburg-Wilmersdorf,Zebrastreifen,Hildegardstraße / Schrammstraße,,in Anordnung,Drs. 19/23729,386104.9,5815950.4,Kreuzung,nein
+Steglitz-Zehlendorf,Zebrastreifen,Morgensternstraße,,in Anordnung,Drs. 19/23729,,,,
+Tempelhof-Schöneberg,Gehwegvorstreckung,Rehagener Straße / Bahnhofstraße,,in Anordnung,Drs. 19/23729,391332.2,5805246.1,Kreuzung,ja
+Lichtenberg,Zebrastreifen,Schulze-Boysen-Straße / Buchberger Straße,,angeordnet,Drs. 19/23729,396755.9,5818550.8,Kreuzung,ja
+Lichtenberg,Zebrastreifen,Werneuchener Straße / Küstriner Straße,,angeordnet,Drs. 19/23729,397737.3,5822362.5,Kreuzung,ja
+Lichtenberg,Zebrastreifen,Simon-Bolivar-Straße / Goeckestraße,2023,angeordnet,Drs. 19/23729,397525.3,5821833.4,Kreuzung,ja
+Lichtenberg,Zebrastreifen,Rudolf-Seiffert-Straße 4,,angeordnet,Drs. 19/23729,396037.6,5820535.5,Hausnummer,nein
+Marzahn-Hellersdorf,Ampel,Hultschiner Damm / Elsenstraße,,geplant,Drs. 19/26625,405851.9,5817595.6,Kreuzung,ja
+Marzahn-Hellersdorf,Ampel,Hönower Straße / Treskowstraße,,geplant,Drs. 19/26625,405828.6,5818812.7,Kreuzung,ja
+Marzahn-Hellersdorf,Ampel,Hönower Straße / Fritz-Reuter-Straße,,geplant,Drs. 19/26625,405838.1,5818763.1,Kreuzung,ja
+Marzahn-Hellersdorf,Ampel,Hönower Straße / Pestalozzistraße,,geplant,Drs. 19/26625,405908.0,5818625.7,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Odernheimer Straße / Annweilerweg,05.2026,angeordnet,Drs. 19/26701,409394.5,5808061.3,Kreuzung,ja
+Steglitz-Zehlendorf,Mittelinsel,Dahlemer Weg / Mörchinger Straße,,geplant,Drs. 19/23729,383242.4,5811405.9,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Buntzelstraße / Zur Gartenstadt,,angeordnet,Drs. 19/21462,402587.6,5806827.3,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Dammweg / Erich-Lodemann-Straße,,angeordnet,Drs. 19/21462,396531.0,5815122.5,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Kiefholzstraße / Puderstraße,,angeordnet,Drs. 19/21462,395521.4,5815953.6,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Kiefholzstraße / Hänselstraße,,angeordnet,Drs. 19/21462,396786.8,5814426.5,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Köpenicker Straße 43,,angeordnet,Drs. 19/21462,400697.4,5808976.3,Hausnummer,ja
+Treptow-Köpenick,Zebrastreifen,Neue Krugallee 174,,angeordnet,Drs. 19/21462,397452.2,5814614.6,Hausnummer,nein
+Treptow-Köpenick,Zebrastreifen,Neue Krugallee / Willi-Sänger-Straße,,angeordnet,Drs. 19/21462,397140.0,5815268.1,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Fürstenwalder Allee / Fichtenauer Straße,,angeordnet,Drs. 19/21462,411156.0,5810678.4,Kreuzung,ja
+Treptow-Köpenick,Zebrastreifen,Am Studio / Ernst-Augustin-Straße,,angeordnet,Drs. 19/21462,400652.1,5810040.9,Kreuzung,ja

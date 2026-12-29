@@ -1,0 +1,110 @@
+lsa_id,standort,ampelquerung,zu_sehen,breite,laenge,x,y
+31,Blockdammweg - Ehrlichstr. / Blockdammweg,unklar,Baustelle und Schatten,52.484166,13.511141,398898.3,5815932.8
+53,B2 / Am Luchgraben,ja,Haltelinien und Furt,52.596516,13.504976,398738.5,5828437.4
+56,Fürstenwalder D./ Jastrower Weg,nein,"keine Haltelinie, keine Furt",52.452077,13.59974,404845.1,5812243.4
+59,Niederneuendorfer Al. (Papenberger Weg),ja,zwei Haltelinien und Furt,52.578842,13.210052,378715.5,5826926.7
+143,Nonnendammal. ( Nr. 101 / Siemens-Schuckert-Werke ),nein,"keine Haltelinie, keine Furt",52.537055,13.262933,382186.4,5822191.5
+148,Saatwinkler D. ( Ruderleistungszentrum ),unklar,Schatten,52.548511,13.274676,383013.2,5823446.5
+162,Tegeler Str. / Lynarstr.,nein,"keine Haltelinie, keine Furt",52.539989,13.358821,388696.8,5822365.6
+188,Chausseestr. ( Charlottenstr. ),ja,zwei Haltelinien,52.415319,13.145451,373871.4,5808850.6
+207,Beusselstr. / Behala - Großmarkt,nein,"keine Haltelinie, keine Furt",52.535795,13.327707,386576.0,5821947.6
+251,Neuköllner Str. (Nr.315),nein,"keine Haltelinie, keine Furt",52.418798,13.491579,397418.2,5808690.0
+257,Dominicusstr. (Torgauer Str.),nein,"keine Haltelinie, keine Furt",52.479668,13.353145,388158.8,5815665.4
+265,Tempelhofer Weg / Waldkraiburger Str.,nein,"keine Haltelinie, keine Furt",52.450941,13.434749,393631.1,5812347.2
+270,Karlshorster Str. – Marktstr. (Türrschmidtstr.),nein,"keine Haltelinie, keine Furt",52.502684,13.475468,396519.6,5818042.9
+282,Residenzstr. (U-Bhf. Franz-Neumann-Pl.),nein,"keine Haltelinie, keine Furt",52.564848,13.363789,389096.4,5825122.8
+284,Wilhelmsruher D. / Quickborner Str.,nein,"keine Haltelinie, keine Furt",52.597645,13.373946,389867.0,5828755.0
+287,Gatower Str. ( Nr. 241-243 ),nein,"keine Haltelinie, keine Furt",52.499935,13.179858,376448.4,5818201.9
+295,Bahnhofstr. (Briesingstr.),ja,vorläufig markierter Überweg,52.386694,13.398855,391033.7,5805255.0
+298,Bahnhofstr. (Rehagener Str.),nein,"keine Haltelinie, keine Furt",52.386697,13.403482,391348.6,5805248.4
+304,Pablo-Picasso-Str. / Seehausener Str.,nein,"keine Haltelinie, keine Furt",52.560791,13.52251,399844.7,5824439.4
+309,Gatower Str. Nr. 91-92 ( Sandheideweg ),nein,"keine Haltelinie, keine Furt",52.512758,13.1828,376683.9,5819623.1
+310,Köpenicker Str. - Rudolf-Rühl-Al. / Rudolf-Rühl-Al.,unklar,Haltelinie nur in der Nebenstraße,52.469657,13.553294,401728.2,5814260.9
+348,Blockdammweg / Hönower Wiesenweg,ja,Furten auf allen Seiten,52.484324,13.505796,398535.7,5815957.8
+400,Nahmitzer D. / Zufahrt Nr. 26,nein,"keine Haltelinie, keine Furt",52.410342,13.367392,388952.1,5807933.1
+408,Neuköllner Str. ( Nr. 340-342 ),nein,"keine Haltelinie, keine Furt",52.417083,13.493755,397562.2,5808496.2
+429,Daimlerstr. ( Nr. 123 ),nein,"keine Haltelinie, keine Furt",52.424003,13.37998,389842.3,5809433.1
+436,Hönower Str. / Pestalozzistr.,nein,"keine Haltelinie, keine Furt",52.50979,13.615381,406031.1,5818641.9
+446,Daimlerstr. ( Nr. 145-146 ),nein,"keine Haltelinie, keine Furt",52.425182,13.377225,389657.9,5809568.5
+449,Rudower Str. / Zufahrt KHS. Neukölln,nein,"keine Haltelinie, keine Furt",52.439086,13.460514,395353.8,5810991.0
+458,An der Schule (Nr. 46),nein,"keine Haltelinie, keine Furt",52.508288,13.615115,406009.8,5818475.3
+468,Johannisthaler Ch. (Nr. 328),nein,"keine Haltelinie, keine Furt",52.42892,13.452013,394751.8,5809872.7
+485,Waldstr. / General-Barby-Str.,nein,"keine Haltelinie, keine Furt",52.576087,13.318863,386080.6,5826442.8
+486,Waldstr. / Saalmannstr.,nein,"keine Haltelinie, keine Furt",52.575589,13.329309,386787.2,5826371.0
+507,Friedrich-Engels-Str. / Kastanienal.,nein,"keine Haltelinie, keine Furt",52.591197,13.384888,390592.0,5828021.1
+510,An der Wuhlheide - Lindenstr. (Pyramidenbrücke),unklar,Baustelle,52.4553,13.566743,402610.0,5812645.8
+516,Messed. (ZOB),nein,"keine Haltelinie, keine Furt",52.507798,13.281252,383351.2,5818907.8
+521,Märkische Al. (Nr. 310),nein,"keine Haltelinie, keine Furt",52.560663,13.556849,402172.0,5824378.0
+526,Schönerlinder Str. / Triftstr. (Karlshöhe),ja,vorläufige gelbe Haltelinie und Furt,52.614407,13.431978,393837.8,5830532.3
+527,Adlergestell (Nr. 782),nein,"keine Haltelinie, keine Furt",52.375925,13.648712,408014.6,5803710.2
+529,Gehrenseestr. (Bennostr.),nein,"keine Haltelinie, keine Furt",52.552112,13.516871,399442.6,5823481.9
+530,Saatwinkler D. (Buchholzweg),ja,Haltelinien und Furt,52.546568,13.318484,385978.4,5823160.3
+539,Am Bahnd. / Alte Kaulsdorfer Str.,nein,"keine Haltelinie, keine Furt",52.459217,13.578426,403412.4,5813065.8
+545,Antonienstr. / Neue Meteorstr.,nein,"keine Haltelinie, keine Furt",52.565704,13.30938,385411.0,5825303.1
+546,Eichbornd. / Neue Meteorstr.,nein,"keine Haltelinie, keine Furt",52.565381,13.310407,385479.8,5825265.5
+548,Wuhletalstr. / Märkische Al. (Westliche Rampen),nein,"keine Haltelinie, keine Furt",52.562799,13.558181,402267.1,5824613.9
+549,Wuhletalstr. / Märkische Al. (Östliche Rampen),nein,"keine Haltelinie, keine Furt",52.562161,13.560275,402407.6,5824540.0
+550,An der Wuhlheide (Nixenstr.),nein,"keine Haltelinie, keine Furt",52.456484,13.550447,401505.5,5812799.6
+594,Potsdamer Str. / Fürstenstr.,nein,"keine Haltelinie, keine Furt",52.43377,13.242598,380527.8,5810737.7
+595,Lankwitzer Str. / Altes Gaswerk Mariendorf,nein,"keine Haltelinie, keine Furt",52.436838,13.37309,389406.0,5810871.1
+596,Treskowal. (Hst. Traberweg),unklar,nur Übergang über die Gleise erkennbar,52.476917,13.523337,399710.0,5815109.5
+597,Ringstr. / Altes Gaswerk Mariendorf,nein,"keine Haltelinie, keine Furt",52.444864,13.370797,389270.2,5811767.3
+624,Friedrichstr. ( U-Bhf. ),unklar,Schatten,52.520433,13.388264,390644.9,5820145.6
+645,Kochstr. - Rudi-Dutschke-Str. / Friedrichstr.,ja,Haltelinien und Furten,52.506705,13.390518,390763.8,5818615.3
+657,Hallesches Ufer ( Nr. 60 / Postbank Berlin ),unklar,Schatten,52.499141,13.384208,390316.7,5817783.6
+678,Am Juliusturm ( Nr. 14-38 / BMW ),nein,"keine Haltelinie, keine Furt",52.537304,13.224009,379547.3,5822283.4
+743,Jülicher Str. ( Klever Str. - Mönkeberger Str. ),nein,"keine Haltelinie, keine Furt",52.552559,13.391792,390963.8,5823713.3
+745,Waldschulal. ( S-Bhf. Eichkamp ),nein,"keine Haltelinie, keine Furt",52.4979,13.26903,382495.5,5817826.7
+749,Mohriner Al. Nr. 151-153 ( Britzer Garten ),nein,"keine Haltelinie, keine Furt",52.441288,13.422699,392788.9,5811291.4
+757,Senftenberger Ring ( Nr.27 ),nein,"keine Haltelinie, keine Furt",52.603552,13.36253,389108.8,5829429.5
+761,Zabel-Krüger-D. ( Nr. 36 ),nein,"keine Haltelinie, keine Furt",52.609668,13.330023,386923.3,5830160.2
+763,Frohnauer Str. ( Nr.74-80 ),nein,"keine Haltelinie, keine Furt",52.621702,13.293922,384510.7,5831555.9
+793,Kirchhainer D. ( Nr. 84 ),nein,"keine Haltelinie, keine Furt",52.37851,13.416272,392199.1,5804318.7
+803,Groß-Ziethener Ch. ( Nr. 73 ),nein,"keine Haltelinie, keine Furt",52.411484,13.482637,396793.1,5807889.2
+870,Pablo-Picasso-Str. ( Nr. 9 ),nein,"keine Haltelinie, keine Furt",52.565535,13.516056,399418.1,5824976.0
+885,Breite Straße Nr. 13-14 / Wendekehre,nein,"keine Haltelinie, keine Furt",52.569987,13.40607,391974.7,5825630.3
+896,Karower Ch. ( Nr. 95-99 ),nein,"keine Haltelinie, keine Furt",52.625253,13.494901,398122.9,5831647.8
+943,Hellersdorfer Str. ( U-Bhf. Kienberg - Gärten der Welt ),nein,"keine Haltelinie, keine Furt",52.528416,13.589747,404332.0,5820747.3
+968,Puschkinallee ( Ehrenmal ),nein,"keine Haltelinie, keine Furt",52.488376,13.474304,396406.9,5816453.2
+975,Bölschestr. Nr.105 ( Kaufhalle ),nein,"keine Haltelinie, keine Furt",52.44895,13.624501,406521.1,5811863.3
+1031,Landsberger Al. ( Marzahner Prom. ),nein,"keine Haltelinie, keine Furt",52.541946,13.546849,401452.3,5822309.8
+1083,Karl-Marx-Al. ( U-Bhf. Weberwiese ),unklar,Schatten,52.51655,13.446333,394575.3,5819627.3
+1168,Hansastr. (Nr. 52-78),unklar,"Baustelle, nur Furt über den Mittelstreifen",52.547749,13.47248,396422.8,5823059.5
+1231,Columbiad. ( Friedhof Columbiadamm ),nein,"keine Haltelinie, keine Furt",52.481764,13.41026,392042.5,5815811.7
+1299,Eichbornd. ( Nr. 215 / Rathaus ),nein,"keine Haltelinie, keine Furt",52.590232,13.325491,386566.2,5828005.6
+1313,Wilhelmsruher D. ( U-Bhf. ),unklar,Schatten der Hochbahn,52.595635,13.336274,387310.6,5828589.6
+1346,Kurfürstend. ( Bhf. Halensee ),nein,"keine Haltelinie, keine Furt",52.496636,13.288821,383835.5,5817654.1
+1486,Rohrd. / Parkplatz Siemens,nein,"keine Haltelinie, keine Furt",52.532095,13.266903,382442.4,5821633.3
+1494,Kaiserd. ( Rognitzstr. ),nein,"keine Haltelinie, keine Furt",52.510245,13.285254,383629.4,5819173.4
+1500,Halenseestr. ( Str. am Westkreuz ),unklar,Baustelle,52.50147,13.281526,383353.1,5818203.6
+1507,Platanenal. ( Kastanienal. ),ja,Haltelinie und Furt,52.51374,13.269951,382600.2,5819586.9
+1527,Masurenal. ( Nr. 10 ( RBB ),nein,"keine Haltelinie, keine Furt",52.508081,13.274666,382905.1,5818949.9
+1581,Str. des 17. Juni ( Nr.128 / TU Audi Max ),nein,"keine Haltelinie, keine Furt",52.512858,13.325684,386379.7,5819399.6
+1662,Seestr. / Klinikum Virchow,unklar,Schatten,52.544333,13.340707,387479.5,5822876.8
+1674,Bornholmer Str. ( Bösebr. ),nein,"keine Haltelinie, keine Furt",52.554693,13.398128,391398.7,5823941.1
+1835,Berkaer Str. ( Berkaer Pl. ),nein,"keine Haltelinie, keine Furt",52.47745,13.287843,383718.6,5815521.9
+1854,Kronprinzessinnenweg ( Bhf. Wansee ),nein,"keine Haltelinie, keine Furt",52.421358,13.178401,376129.1,5809465.3
+1870,Sundgauer Str. ( Nr. 109 ),unklar,von Bäumen verdeckt,52.435383,13.274229,382682.2,5810865.2
+1872,Ludwigsfelder Str. ( Nr. 43/44 / Schule ),unklar,von Bäumen verdeckt,52.422461,13.244219,380607.4,5809477.2
+1882,Teltower D. ( J.F. Kennedy-Schule),nein,"keine Haltelinie, keine Furt",52.425222,13.261679,381801.9,5809755.6
+1885,Potsdamer Ch. ( Nr. 76 / Waldfriedhof ),nein,"keine Haltelinie, keine Furt",52.425389,13.207867,378143.7,5809863.5
+1892,Potsdamer Ch. ( Nr. 47/48 ),nein,"keine Haltelinie, keine Furt",52.424183,13.204685,377924.1,5809734.8
+1930,Leonorenstr. Nr.35 ( Stadtbad ),nein,"keine Haltelinie, keine Furt",52.44393,13.340151,387185.1,5811710.9
+1985,Malterserstr. ( Nr.171 ),nein,"keine Haltelinie, keine Furt",52.416681,13.361101,388540.2,5808647.8
+2156,Arnulfstr. Nr. 102 ( Domnauer Str. ),nein,"keine Haltelinie, keine Furt",52.455835,13.365955,388968.7,5812995.0
+2265,Hermannstr. ( St. Thomas-Friedhof ),nein,"keine Haltelinie, keine Furt",52.472803,13.428493,393258.9,5814787.9
+2300,Bismarckstr. ( Deutsche Oper Berlin ),nein,"keine Haltelinie, keine Furt",52.511701,13.307881,385168.6,5819299.2
+2313,Eberswalder Str. – ( Nr.6-9 / Gleisschleife ),nein,"keine Haltelinie, keine Furt",52.540568,13.404304,391782.6,5822360.8
+2335,Str. der Pariser Kommune / An der Ostbahn,nein,"keine Haltelinie, keine Furt",52.511232,13.437683,393975.6,5819048.5
+2337,Landsberger Al. ( Nr. 554 ),nein,"keine Haltelinie, keine Furt",52.548026,13.578766,403630.0,5822943.0
+2379,Ostpreußend. (Stadion Lichterfelde),nein,"keine Haltelinie, keine Furt",52.438821,13.325326,386164.4,5811165.9
+2404,Paulsternstr. / Nr. 9-13 - Zufahrt Eventpark,nein,"keine Haltelinie, keine Furt",52.539244,13.24778,381164.7,5822459.7
+2447,Groß-Berliner-D. ( Feuerwehr ),unklar,nur Weg zur Haltestelle erkennbar,52.449593,13.511302,398830.0,5812087.3
+2467,Französische Str. / Markgrafen Str.,unklar,Haltelinien nur in der Nebenstraße,52.515013,13.393017,390953.9,5819535.5
+2575,Vorfahrt Flughafen Tegel ( BVG-Haltestelle ),ja,Haltelinien in beiden Richtungen,52.549192,13.296031,384462.9,5823487.8
+2589,Kollwitzstr. ( Nr.64 ),nein,"keine Haltelinie, keine Furt",52.535381,13.41694,392626.9,5821765.1
+2636,Ernst-Barlach-Str. ( Schweriner Ring ),nein,"keine Haltelinie, keine Furt",52.57556,13.507003,398827.6,5826103.7
+2655,Dörpfeldstr. ( Waldstr. ) - Schulprov,nein,"keine Haltelinie, keine Furt",52.440433,13.555114,401786.9,5811008.1
+2739,Am Seegraben (A117 Nordost),nein,"keine Haltelinie, keine Furt",52.404983,13.555397,401727.3,5807064.8
+2740,Am Seegraben (A117 Südwest),nein,"keine Haltelinie, keine Furt",52.401836,13.550191,401366.2,5806721.9
+2741,Adlergestell (Am Seegraben),nein,"keine Haltelinie, keine Furt",52.418453,13.568585,402654.1,5808545.1
