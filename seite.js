@@ -288,7 +288,7 @@ const linkFehler = () => { $('fehler').textContent = 'Die Adresse aus dem Link k
 addEventListener('hashchange', () => ausAdresse().catch(linkFehler));
 (async () => {
   /* Erst Überschrift und Schrift zeigen, dann die Kartendaten holen */
-  const warte = t => new Promise(r => setTimeout(r, t)); await Promise.race([Promise.all([document.fonts?.load('700 1em Lesen'), document.fonts?.load('400 1em Lesen')]), warte(1500)]); await Promise.race([new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))), warte(300)]); await warte(80);
+  const warte = t => new Promise(r => setTimeout(r, t)); await Promise.race([Promise.allSettled([document.fonts?.load('700 1em Lesen'), document.fonts?.load('400 1em Lesen')]), warte(1500)]); await Promise.race([new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))), warte(300)]); await warte(80);
   /* Firefox stellt nach dem Neuladen die alte Regel wieder ein, gerechnet wird aber mit n */
   document.querySelector(`#regel input[value="${n}"]`).checked = true; let da = false, fehlt = false; try { da = await ausAdresse(); } catch { fehlt = true; }
   if (!da) { const d = $('f').dataset; await strasse(+d.s, d.nr, d.name); if (fehlt) linkFehler(); }

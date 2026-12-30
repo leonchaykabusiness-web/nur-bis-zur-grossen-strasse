@@ -1,10 +1,15 @@
 @font-face{font-family:Lesen;src:url(schrift/lesen-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Lesen;src:url(schrift/lesen-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* Bis die Schrift geladen ist, steht der Text in Arial oder Roboto, auf dieselbe Breite und Höhe gebracht. So brechen die Zeilen gleich um, und nichts springt */
+@font-face{font-family:"Lesen Arial";src:local("Arial"),local("ArialMT");font-weight:400;size-adjust:103.8%;ascent-override:117.6%;descent-override:37.6%;line-gap-override:0%}
+@font-face{font-family:"Lesen Roboto";src:local("Roboto"),local("Roboto-Regular");font-weight:400;size-adjust:105.2%;ascent-override:116%;descent-override:37.1%;line-gap-override:0%}
+@font-face{font-family:"Lesen Arial";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:700;size-adjust:101.4%;ascent-override:120.3%;descent-override:38.5%;line-gap-override:0%}
+@font-face{font-family:"Lesen Roboto";src:local("Roboto Bold"),local("Roboto-Bold");font-weight:700;size-adjust:104.1%;ascent-override:117.3%;descent-override:37.5%;line-gap-override:0%}
 :root{--meer:#74bfe0;--flach:#c9ebf8;--tinte:#0c2836;--land:#ffd968;--rot:#c8321f;--gruen:#0b6b38;--blau:#0a4a68}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--meer);color:var(--tinte);font:400 1.125rem/1.5 Lesen,Verdana,sans-serif}
+body{margin:0;background:var(--meer);color:var(--tinte);font:400 1.125rem/1.5 Lesen,"Lesen Arial","Lesen Roboto",sans-serif}
 h1,h2,h3,p,ul,ol,figure{margin:0}p,li{text-wrap:pretty}h1,h2,h3{line-height:1.12;text-wrap:balance}
-h1{font-size:clamp(2.0625rem,4.3vw,3.625rem);letter-spacing:-.015em}h2{font-size:clamp(1.6875rem,3.3vw,2.75rem);letter-spacing:-.01em;max-width:23ch}h3{font-size:1.3125rem}
+h1{font-size:clamp(2.0625rem,4.3vw,3.625rem);letter-spacing:-.015em}h2{font-size:clamp(1.6875rem,3.3vw,2.75rem);letter-spacing:-.01em;max-width:13.926em}h3{font-size:1.3125rem}
 a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--tinte);outline-offset:3px;box-shadow:0 0 0 3px #fff}[hidden]{display:none!important}
 .sprung{position:absolute;left:-999px}.sprung:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 14px}
 .rand{max-width:1440px;margin-inline:auto;padding-inline:28px}
@@ -12,7 +17,7 @@ a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(-
 /* Erster Bildschirm: das Meer */
 .held{position:relative;display:grid;grid-template-columns:minmax(0,32.5rem) 1fr;grid-template-rows:auto 1fr;min-height:max(100svh,760px);padding:34px 28px 34px max(28px,calc((100vw - 1384px)/2));gap:22px 0}
 .held>*{position:relative;grid-column:1;z-index:1}.held .oben{z-index:2}.held .bild{position:absolute;inset:0;grid-column:auto;grid-row:auto;z-index:0}.bild canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
-.einstieg{margin:14px 0 20px;max-width:40ch}
+.einstieg{margin:14px 0 20px;max-width:23.438em}
 form,.reihe{display:flex;gap:10px}form.freunde,#sf{display:block}.feld{position:relative;flex:1;max-width:21.875rem}.feld.s{flex:0 0 7.25rem}label{display:block;font-weight:700;font-size:1rem;margin-bottom:4px}
 input[type=text],select{width:100%;height:3.25rem;font:inherit;padding:0 12px;border:2px solid var(--tinte);border-radius:0;background:#fff;color:inherit}select{appearance:none;background:linear-gradient(45deg,transparent 50%,var(--tinte) 50%) calc(100% - 17px) 50%/7px 7px no-repeat,linear-gradient(-45deg,transparent 50%,var(--tinte) 50%) calc(100% - 11px) 50%/7px 7px no-repeat;background-color:#fff}
 [role=listbox]{position:absolute;z-index:5;inset:100% 0 auto;margin:0;padding:0;list-style:none;background:#fff;border:2px solid var(--tinte);border-top:0}[role=listbox]:empty{display:none}[role=listbox] li{padding:11px 12px;cursor:pointer;line-height:1.3}[role=listbox] li[aria-selected=true]{background:var(--tinte);color:#fff}
@@ -25,14 +30,14 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;font-weight:70
 .hinweis{font-size:0.9688rem;margin-top:6px}
 #haupt{font-size:clamp(1.4375rem,2.1vw,1.8125rem);font-weight:700;line-height:1.2;text-wrap:balance}#grenze{margin-top:6px}
 #schule{display:grid;gap:8px;border-top:2px solid var(--tinte);padding-top:14px}#schule ol{padding:0;list-style:none;counter-reset:u;display:grid;gap:4px}#schule li{counter-increment:u;padding-left:38px;position:relative;line-height:1.4}#schule li:before{content:counter(u);position:absolute;left:0;top:0;width:27px;height:26px;background:#fff;font-weight:700;text-align:center;line-height:27px}#schule .auch{background:var(--land);padding:9px 12px;margin-inline:-12px}
-.knopf{font:700 1rem/1.2 Lesen,sans-serif;color:var(--tinte);background:#fff;border:2px solid var(--tinte);min-height:2.875rem;padding:8px 16px;cursor:pointer}.knopf:hover{background:var(--tinte);color:#fff}.knopf:disabled{background:none;color:inherit;opacity:.55;cursor:default}
+.knopf{font:700 1rem/1.2 Lesen,"Lesen Arial","Lesen Roboto",sans-serif;color:var(--tinte);background:#fff;border:2px solid var(--tinte);min-height:2.875rem;padding:8px 16px;cursor:pointer}.knopf:hover{background:var(--tinte);color:#fff}.knopf:disabled{background:none;color:inherit;opacity:.55;cursor:default}
 .lupe{position:absolute;right:22px;top:26px;display:grid}.lupe .knopf{width:48px;height:48px;padding:0;font-size:1.5rem}.lupe .knopf+.knopf{border-top:0}
 .held .zeichen{position:absolute;right:88px;top:26px;margin:0;font-size:0.9375rem;background:rgba(201,235,248,.92);padding:7px 12px;display:flex;gap:4px 18px;flex-wrap:wrap;list-style:none}.zeichen i,.farben i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:7px;vertical-align:-1px}.zeichen .q{width:22px;height:9px;border-radius:0;vertical-align:1px;background:repeating-linear-gradient(90deg,#fff 0 3px,var(--tinte) 3px 5px);outline:1px solid var(--tinte)}
 
 .freunde{border-top:2px solid var(--tinte);padding-top:14px}.frage{font-weight:700;font-size:1.1875rem;margin-bottom:8px}#fantwort:not(:empty){margin-top:10px}
 
 /* Abschnitte */
-section{padding-block:76px}.text{max-width:62ch}.text p+p,.text+.text{margin-top:14px}h2+p,h2+.text{margin-top:18px}
+section{padding-block:76px}.text{max-width:36.328em}.text p+p,.text+.text{margin-top:14px}h2+p,h2+.text{margin-top:18px}
 .meer2{background:#4d9fc6}.inselmeer{display:grid;grid-template-columns:minmax(0,480px) 1fr;gap:20px 56px;align-items:center}.inselmeer canvas{width:100%;aspect-ratio:1.24;cursor:pointer}
 .farben{list-style:none;padding:0;margin-top:22px;display:grid;gap:7px}.farben i{border-radius:0;width:20px;height:20px;vertical-align:-4px;margin-right:10px}#stadtinfo{min-height:4.6em;margin-top:18px;font-weight:700}
 .balken{list-style:none;padding:0;margin-top:12px;display:grid;gap:8px}.balken i{display:block;height:16px;margin-top:3px;background:linear-gradient(90deg,var(--tinte) var(--n),var(--flach) 0)}
@@ -43,9 +48,9 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}capt
 #stellen{list-style:none;padding:0;border-bottom:1.5px solid var(--tinte)}#stellen button{width:100%;display:grid;grid-template-columns:1fr auto;gap:0 16px;text-align:left;font:inherit;line-height:1.35;color:inherit;background:none;border:0;border-top:1.5px solid var(--tinte);padding:10px 12px;cursor:pointer}#stellen button:hover{background:#fff}#stellen b{grid-column:1/-1}#stellen b span{font-weight:400}#stellen button>span:nth-of-type(2){text-align:right}#stellen em{grid-column:1/-1;font-style:normal;font-weight:700;color:var(--gruen)}#stellen button>span{font-size:1.0312rem}#stellen button[aria-pressed=true]{background:var(--tinte);color:#fff}#stellen button[aria-pressed=true] em{color:#a6f0c4}#stellen em.wunsch{color:inherit}
 .klebt{position:sticky;top:20px}.klebt canvas{display:block;width:100%;height:min(66vh,620px);min-height:360px}#neutext{background:#fff;padding:14px 18px;min-height:7.2em}.rot{color:var(--rot)}.gruen{color:var(--gruen)}
 .probe{margin-top:44px;border-top:2px solid var(--tinte);padding-top:24px}
-.methode{background:#fff}.fragen{margin-top:26px;max-width:56rem;border-bottom:1.5px solid #b9cdd6}details{border-top:1.5px solid #b9cdd6;scroll-margin-top:16px}summary{font-weight:700;font-size:1.1875rem;padding:14px 44px 14px 0;cursor:pointer;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary:hover{text-decoration:underline;text-underline-offset:3px}summary:after{content:"+";position:absolute;right:8px;top:7px;font-size:1.75rem;line-height:1.3;font-weight:400}[open]>summary:after{content:"−"}details>div{padding-bottom:20px;max-width:66ch}details p+p{margin-top:9px}.methode ul{padding-left:20px}
-.tun{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}#vorschlag h3{margin-bottom:12px}#vorschlag label{display:block;font-weight:700;margin:12px 0 6px}#vtext{display:block;width:100%;height:25rem;font:400 1.0625rem/1.5 Lesen,sans-serif;color:var(--tinte);background:#fff;border:2px solid var(--tinte);padding:14px 16px;resize:vertical;margin-bottom:14px}.link{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-footer{background:var(--tinte);color:#fff;padding-block:40px 50px;font-size:1.0312rem}footer p{max-width:78ch}footer p+p{margin-top:10px}
+.methode{background:#fff}.fragen{margin-top:26px;max-width:56rem;border-bottom:1.5px solid #b9cdd6}details{border-top:1.5px solid #b9cdd6;scroll-margin-top:16px}summary{font-weight:700;font-size:1.1875rem;padding:14px 44px 14px 0;cursor:pointer;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary:hover{text-decoration:underline;text-underline-offset:3px}summary:after{content:"+";position:absolute;right:8px;top:7px;font-size:1.75rem;line-height:1.3;font-weight:400}[open]>summary:after{content:"−"}details>div{padding-bottom:20px;max-width:38.672em}details p+p{margin-top:9px}.methode ul{padding-left:20px}
+.tun{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}#vorschlag h3{margin-bottom:12px}#vorschlag label{display:block;font-weight:700;margin:12px 0 6px}#vtext{display:block;width:100%;height:25rem;font:400 1.0625rem/1.5 Lesen,"Lesen Arial","Lesen Roboto",sans-serif;color:var(--tinte);background:#fff;border:2px solid var(--tinte);padding:14px 16px;resize:vertical;margin-bottom:14px}.link{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+footer{background:var(--tinte);color:#fff;padding-block:40px 50px;font-size:1.0312rem}footer p{max-width:45.703em}footer p+p{margin-top:10px}
 #druck{display:none}
 
 @media(max-width:68.6875em){
