@@ -161,4 +161,12 @@ kinder = [int(q) for q in re.findall(r'(\d+) Kinder, im Mittel', liste)]
 gut = fest == soll and kinder == [q['kinder'] for q in js('stellen.json')]
 fehler += [] if gut else ['Liste der Stellen']
 print('  ', 'stimmt ' if gut else 'FEHLER ', 'fest eingetragene Liste der 15 Stellen gleicht stellen.json')
+# Die erste Schule steht ebenfalls fest in der Seite, damit beim Nachladen nichts verrutscht
+roh, S = (BASIS / 'site' / 'index.html').read_text(), js('schulen.json')
+sname = re.search(r'id="sname"[^>]* value="([^"]+) \(', roh)[1]
+bereich = S['bereich'][str([q for q in S['schule'] if q[3] == sname][0][5])]
+text, liste = re.search(r'<p id="stext">(.*?)</p><ol id="sliste">(.*?)</ol>', roh, re.S).groups()
+gut = [int(q) for q in re.findall(r'rund (\d+) Kinder zwischen|(\d+) von 100', text) for q in q if q] == [int(bereich['k'] / 10 + .5) * 10, 100 - bereich['null']] and [int(q) for q in re.findall(r'rund (\d+) Kinder', liste)] == [z for _, z in bereich['ue']] and all(S['stelle'][st][0] in q and S['stelle'][st][1] in q for (st, _), q in zip(bereich['ue'], liste.split('</li>')))
+fehler += [] if gut else ['erste Schule']
+print('  ', 'stimmt ' if gut else 'FEHLER ', 'fest eingetragene erste Schule gleicht schulen.json |', sname)
 sag('Fehler:', fehler or 'keine')

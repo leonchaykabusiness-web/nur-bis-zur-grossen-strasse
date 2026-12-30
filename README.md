@@ -1,5 +1,7 @@
 # Nur bis zur großen Straße
 
+![Berlin als Inselmeer: Eine gelbe Insel zwischen großen Straßen, mit dem Weg zur Grundschule](site/bild/vorschau.jpg)
+
 Wie groß ist Berlin für ein Kind, das nur bis zur großen Straße darf? Die Karte zeigt zu jeder Adresse die eigene „Insel“, den Schulweg über Ampeln und Zebrastreifen und die großen Straßen auf dem Weg zu Freunden. Für jede öffentliche Grundschule zeigt sie, wo die Kinder hinüber müssen, auch als Blatt zum Drucken. Dazu kommen die Stellen, an denen ein neuer Übergang am meisten hilft.
 
 Beitrag zum Open-Data-Ideenwettbewerb Berlin 2026/27 von Leon Chayka.
