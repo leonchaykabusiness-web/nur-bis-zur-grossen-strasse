@@ -369,13 +369,13 @@ def main():
     E = J['ergebnis']
     bz = da.groupby('bez_name').apply(lambda q: pd.Series(dict(
         kinder=round(q.kinder.sum()), quer=round(q.kinder[q.stufe > 0].sum() / q.kinder.sum() * 100),
-        naeher=round(q.kinder[(q.stufe > 0) & (q.andere_weg <= q.weg)].sum())))).sort_values('quer', ascending=False)
+        naeher=round(q.kinder[(q.stufe > 0) & (q.andere_weg <= q.weg)].sum()))), include_groups=False).sort_values('quer', ascending=False)
     schreib(ZIEL / 'zahlen.json', dict(E, inseln_karte=len(ids), bezirke={k: list(map(int, v)) for k, v in zip(bz.index, bz.values)},
                                        stand=json.load(open(BASIS / 'rohdaten' / 'stand.json'))))
     # Tabelle je Planungsraum
     t = da.groupby(['plr_nr', 'plr_name', 'bez_name']).apply(lambda q: pd.Series(dict(
         kinder_6_bis_9=round(q.kinder.sum()), prozent_schule_ohne_grosse_strasse=round(q.kinder[q.stufe == 0].sum() / max(q.kinder.sum(), .01) * 100),
-        kinder_mit_naeherer_schule_auf_der_insel=round(q.kinder[(q.stufe > 0) & (q.andere_weg <= q.weg)].sum())))).reset_index()
+        kinder_mit_naeherer_schule_auf_der_insel=round(q.kinder[(q.stufe > 0) & (q.andere_weg <= q.weg)].sum()))), include_groups=False).reset_index()
     t.rename(columns=dict(bez_name='bezirk')).to_csv(TAB / 'planungsraeume.csv', index=False)
     gr_ = [(p.stat().st_size, p) for p in ZIEL.rglob('*.json')]
     sag('Dateien', len(gr_), 'zusammen', round(sum(q[0] for q in gr_) / 1e6, 1), 'MB, größte', [(q[1].name, q[0] // 1000) for q in sorted(gr_, key=lambda q: -q[0])[:4]])

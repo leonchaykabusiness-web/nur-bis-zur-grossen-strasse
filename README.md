@@ -20,7 +20,7 @@ Danach http://localhost:8000 öffnen. Die Seite besteht aus HTML, CSS und JavaSc
 
 ## Nachrechnen
 
-Python ab 3.9, rund 4 GB Arbeitsspeicher. Gemessen: vier Minuten auf einem Rechner mit acht Kernen.
+Python 3.9 bis 3.12, für neuere Versionen gibt es die festgelegten Pakete nicht fertig. Rund 4 GB Arbeitsspeicher. Gemessen: vier Minuten auf einem Rechner mit acht Kernen.
 
 ```bash
 pip install -r requirements.txt

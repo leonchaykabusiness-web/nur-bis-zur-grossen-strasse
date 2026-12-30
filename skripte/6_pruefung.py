@@ -7,7 +7,7 @@ Gerechnet wird hier nur mit den ausgelieferten Dateien und den Rohdaten, nicht m
 4. Öffnet sich die Karte der Inseln richtig, und stimmen ihre Flächen?
 5. Liegen die Unfälle beim Überqueren wirklich so oft auf großen Straßen? (anderer Weg als in Schritt 5: zwei Abstände statt der nächsten Straße)
 6. Passen die Kinder je Wegstück („Eure Schule“) zu den Kindern je Übergang und je Schule?
-7. Nennt die Seite zu jeder Insel die richtigen Grenzstraßen? (anderer Weg als in Schritt 4: vom Inselrand aus gemessen statt von der Straße aus)
+7. Nennt die Seite zu jeder Insel und zwischen zwei Nachbarinseln die richtigen großen Straßen? (anderer Weg als in Schritt 4: Messpunkte alle fünf Meter statt verschnittener Flächen)
 8. Stimmen die Zahlen im Text der Seite?
 """
 import json
@@ -124,6 +124,26 @@ for i, flaechen in enumerate(I['f']):
 fehler += ['Grenzstraßen'] if zuviel or len(fehlt) > 10 else []
 sag(f"Grenzstraßen: {sum(map(len, I['rand']))} genannt, davon {len(zuviel)} nicht am Rand, {len(fehlt)} Zweifelsfälle fehlen", fehlt[:6])
 
+# „Zu Freunden“: Punkte auf den großen Straßen, die von beiden Inseln höchstens 20 m entfernt sind, je Name gezählt
+orte_ = [shapely.line_interpolate_point(g, np.arange(2.5, g.length, 5)) for g in G]
+punkte, wem = np.concatenate(orte_), np.repeat(namen, [len(q) for q in orte_])
+i, p = shapely.STRtree(punkte).query(np.array(P, dtype=object), predicate='dwithin', distance=20)
+nah = pd.DataFrame(dict(insel=i, punkt=p))
+nah = nah.merge(nah, on='punkt').query('insel_x != insel_y')
+nah = nah.assign(name=wem[nah.punkt]).query('name != ""').groupby(['insel_x', 'insel_y', 'name']).size() * 5
+gemessen, falsch, paare = {}, [], 0
+for (i, v, n), m in nah.items():
+    gemessen.setdefault((i, v), {})[n] = m
+for i, nachbarn in enumerate(I['nb']):
+    for v, nummern in zip(nachbarn, I['zw'][i]):
+        genannt, je = {I['rand'][i][q] for q in nummern}, gemessen.get((i, v), {})
+        sicher, moeglich = {n for n, m in je.items() if m >= 90}, {n for n, m in je.items() if m >= 15}      # Spielraum wie bei den Grenzstraßen, die Flächen der Seite sind vereinfacht
+        paare += 1
+        if not (sicher <= genannt <= moeglich and len(genannt) < 4 if genannt else len(moeglich) > 3 or not sicher):
+            falsch.append((I['ort'][i], I['ort'][v], sorted(genannt), je))
+fehler += ['Straßen zwischen zwei Inseln'] if falsch else []
+sag(f'Straßen zwischen zwei Inseln: {paare // 2} Paare in beide Richtungen, falsche Angaben: {len(falsch)}', falsch[:4])
+
 U = [u for u in lies('unfaelle') if u[4] == 4]
 ort = shapely.points(np.c_[um.transform([u[0] for u in U], [u[1] for u in U])] - [OX, OY])
 offen = T.strassenklasse.isin(['G', 'B']) & (T.verkehrsebene == 0)
@@ -170,3 +190,4 @@ gut = [int(q) for q in re.findall(r'rund (\d+) Kinder zwischen|(\d+) von 100', t
 fehler += [] if gut else ['erste Schule']
 print('  ', 'stimmt ' if gut else 'FEHLER ', 'fest eingetragene erste Schule gleicht schulen.json |', sname)
 sag('Fehler:', fehler or 'keine')
+sys.exit(bool(fehler))
