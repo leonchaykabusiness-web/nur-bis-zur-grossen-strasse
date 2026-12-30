@@ -15,13 +15,16 @@ async function strasse(s, nr, name) {
   const a = ++auftrag; $('fehler').textContent = ''; $('nr').disabled = true;
   try {
     const L = await haeuser(s); if (a !== auftrag) return; str = s; HAEUSER = L;
-    strname = NAMEN ? zeig(s) : name; if (!feldStr.getippt) $('str').value = strname; $('nr').replaceChildren(...HAEUSER.map((h, i) => new Option(h.nr, i))); const i = HAEUSER.findIndex(h => h.nr === nr); $('nr').value = Math.max(0, i); if (nr && i < 0) $('fehler').textContent = `Die Nummer ${nr} steht nicht in der Adressliste. Wählt rechts eine andere.`; $('nr').disabled = false; await haus(a);
-  } catch (f) { if (a === auftrag) $('fehler').textContent = 'Die Daten konnten nicht geladen werden. Prüft die Verbindung und wählt die Straße noch einmal.'; console.error(f); } finally { if (a === auftrag) $('nr').disabled = false; }
+    strname = NAMEN ? zeig(s) : name; if (!feldStr.getippt) $('str').value = strname; const i = nummern(nr); if (nr && i < 0) $('fehler').textContent = `Die Nummer ${nr} steht nicht in der Adressliste. Wählt rechts eine andere.`; $('nr').disabled = false; await haus(a);
+  } catch (f) { if (a === auftrag) { zurueck(); $('fehler').textContent = `Die Daten${NAMEN ? ` für „${zeig(s)}“` : ''} konnten nicht geladen werden. Prüft die Verbindung und wählt die Straße noch einmal.`; } console.error(f); } finally { if (a === auftrag) $('nr').disabled = false; }
 }
+const nummern = nr => { $('nr').replaceChildren(...HAEUSER.map((h, i) => new Option(h.nr, i))); const i = HAEUSER.findIndex(h => h.nr === nr); $('nr').value = Math.max(0, i); return i; };
+/* Klappt das Laden nicht, gehören Straße und Nummer wieder zur letzten fertigen Antwort. So steht nie eine alte Antwort unter einer neuen Adresse */
+function zurueck() { if (!HAUS) return; ({ str, strname, liste: HAEUSER } = HAUS); nummern(HAUS.nr); if (!feldStr.getippt) $('str').value = strname; }
 /* a ist die Nummer des Auftrags. Ist inzwischen ein neuer da, zählt dieser hier nicht mehr */
 async function haus(a) {
   const h = HAEUSER[+$('nr').value], [J, S, W] = await Promise.all([inselnLaden(), hole('schulen.json'), HAEUSER.length && h.k >= 0 ? hole(`weg/${h.esb}.json`) : null]); if (a !== auftrag) return;
-  HAUS = { ...h, str, name: strname.replace(/ \(.*/, '') + ' ' + h.nr, S, weglinie: null, ueber: [] };
+  HAUS = { ...h, str, strname, liste: HAEUSER, name: strname.replace(/ \(.*/, '') + ' ' + h.nr, S, weglinie: null, ueber: [] };
   if (W) { let i = h.k; const p = [h.x, h.y]; while (i >= 0) { p.push(W[i][0], W[i][1]); if (W[i][2] < 0) HAUS.ziel = S.schule[W[i][4]]; const st = W[i][3], v = HAUS.ueber.at(-1); if (st >= 0 && !(v && (v.st === st || v.name === S.stelle[st][0] && Math.hypot(v.x - S.stelle[st][3], v.y - S.stelle[st][4]) < 45))) HAUS.ueber.push({ st, name: S.stelle[st][0], an: S.stelle[st][1], art: S.stelle[st][2], x: S.stelle[st][3], y: S.stelle[st][4] }); i = W[i][2]; } HAUS.weglinie = p; }
   D = weite(J, h.insel); kette(J); zeigen(); merke(); stadtInfo?.(); schuleNeu?.();
 }
@@ -29,8 +32,9 @@ const merke = () => { if (NAMEN && gewaehlt) history.replaceState(null, '', '#' 
 let gewaehlt = false;
 /* Genau dieser Name zuerst, und zwar alle: Es gibt elf Waldstraßen. V ist der Name mit Ortsteil, damit auch „Bahnhofstraße Schöneberg“ gefunden wird */
 const suche = (Q, t, V = Q) => { const q = norm(t), L = [[], [], []]; if (q.length < 2) return []; for (let i = 0; i < Q.length; i++) { const r = Q[i] === q ? 0 : V[i].startsWith(q) ? 1 : Q[i].includes(q) ? 2 : 3; if (r < 3 && (!r || L[r].length < 7)) L[r].push(i); } return L.flat().slice(0, Math.max(7, L[0].length)); };
-/* „Mainzer Straße 17“ sucht die Straße und merkt sich die Nummer */
-const sucheStr = t => { const m = t.match(/^(.*\D)\s*?(\d+ ?[a-z]?)$/i), L = suche(NORM, t, VOLL); return L.length || !m ? [L, ''] : [suche(NORM, m[1], VOLL), m[2].replace(' ', '').toLowerCase()]; };
+/* „Mainzer Straße 17“ sucht die Straße und merkt sich die Nummer. Postleitzahl und „Berlin“ dahinter stören nicht, ein Ortsteil hilft */
+const putz = t => t.replace(/[\s,]+1\d{4}\b.*$/, '').replace(/[\s,]+berlin\s*$/i, '');
+const sucheStr = t => { t = putz(t); const L = suche(NORM, t, VOLL), m = L.length ? null : t.match(/^(.*\D)\s*?(\d+ ?[a-z]?)\s*$/i) || t.match(/^(.*\D)\s*?(\d+ ?[a-z]?)[\s,]+(\D+)$/i); return m ? [suche(NORM, m[1] + (m[3] ? ' ' + m[3] : ''), VOLL), m[2].replace(' ', '').toLowerCase()] : [L, '']; };
 /* Ein Suchfeld mit Vorschlägen, gleich bedient für Adresse, Freunde und Schule.
    Bei langsamem Netz ist man schneller als die Daten: Die Eingabe bleibt stehen, und nach dem Laden erscheinen die Vorschläge dazu */
 function suchfeld(e, l, o) {
@@ -39,7 +43,7 @@ function suchfeld(e, l, o) {
   const male = () => { l.innerHTML = vs.map((s, i) => `<li role="option" id="${l.id}${i}" aria-selected="${i === vi}">${esc(o.text(s))}</li>`).join('') || (e.value.length > 1 ? `<li role="option" aria-disabled="true" aria-selected="false">Keine ${o.was} gefunden</li>` : ''); e.setAttribute('aria-expanded', vs.length > 0); vi >= 0 ? e.setAttribute('aria-activedescendant', l.id + vi) : e.removeAttribute('aria-activedescendant'); };
   const nimm = i => { const s = vs[i]; if (s == null) return; const nr = vn; zu(); z.getippt = false; o.nimm(s, nr); };
   /* Wer den ganzen Namen tippt und weitergeht, hat gewählt. Sonst kommt der alte Eintrag zurück */
-  const weg = () => { if (!o.da()) return zu(); if (z.getippt) { const [L, nr] = o.suche(e.value), q = norm(nr ? e.value.replace(/\s*\d+ ?[a-z]?$/i, '') : e.value), G = L.filter(i => norm(o.text(i).replace(/ \(.*/, '')) === q || norm(o.text(i)) === q); if (G.length === 1 && (nr || o.text(G[0]) !== o.alt())) { vs = G; vn = nr; return nimm(0); } } zu(); z.getippt = false; o.weg ? o.weg(e.value) : e.value = o.alt(); };
+  const weg = () => { if (!o.da()) return zu(); if (z.getippt) { const [L, nr] = o.suche(e.value), w = putz(e.value), q = norm(nr ? w.replace(/\s*\d+ ?[a-z]?(?=\s*$|[\s,]+\D+$)/i, '') : w), G = L.filter(i => norm(o.text(i).replace(/ \(.*/, '')) === q || norm(o.text(i)) === q); if (G.length === 1 && (nr || o.text(G[0]) !== o.alt())) { vs = G; vn = nr; return nimm(0); } } zu(); z.getippt = false; o.weg ? o.weg(e.value) : e.value = o.alt(); };
   e.oninput = async () => {
     meld(''); z.getippt = true; const noch = o.da() ? 0 : setTimeout(() => { if (!o.da()) meld(`Einen Moment, die ${o.viele} werden noch geladen.`); }, 500);
     try { await o.laden(); } catch { return meld(`Die ${o.viele} konnten nicht geladen werden. Prüft die Verbindung und tippt noch einmal.`); } finally { clearTimeout(noch); }
@@ -48,19 +52,19 @@ function suchfeld(e, l, o) {
   e.onfocus = () => { o.laden().catch(() => {}); e.select(); }; e.onblur = weg;
   e.onclick = () => { if (!z.getippt) e.select(); }; /* nach einer Auswahl ist das Feld noch aktiv, ein Klick soll neu anfangen */
   e.onkeydown = k => { if (k.key === 'ArrowDown' || k.key === 'ArrowUp') { k.preventDefault(); if (vs.length) { vi = (vi + (k.key === 'ArrowDown' ? 1 : -1) + vs.length) % vs.length; male(); } } else if (k.key === 'Enter') { k.preventDefault(); if (vi >= 0) nimm(vi); else if (e.value.trim() && !(o.da() && e.value === o.alt())) meld(`Diese ${o.was} steht nicht in der ${o.liste}. Prüft die Schreibweise.`); } else if (k.key === 'Escape') zu(); };
-  l.onpointerdown = k => { k.preventDefault(); const q = k.target.closest('li[id]'); if (q) nimm(+q.id.slice(l.id.length)); };
+  /* Gewählt wird erst beim Antippen. Beim Aufsetzen des Fingers würde schon jedes Wischen über die Liste etwas auswählen */
+  l.onmousedown = k => k.preventDefault(); l.onclick = k => { const q = k.target.closest('li[id]'); if (q) nimm(+q.id.slice(l.id.length)); };
   return z;
 }
 const STRASSE = { laden: namen, da: () => !!NAMEN, suche: sucheStr, text: zeig, was: 'Straße', viele: 'Straßen', liste: 'Adressliste' };
 const feldStr = suchfeld($('str'), $('vor'), { ...STRASSE, fehler: $('fehler'), alt: () => str >= 0 ? strname = zeig(str) : '', nimm: (s, nr) => { gewaehlt = true; strasse(s, nr); } });
-/* Klappt das Laden nicht, springt die Nummer zurück. So steht nie eine alte Antwort unter einer neuen Nummer */
 $('nr').onchange = async () => {
   const a = ++auftrag; gewaehlt = true; $('fehler').textContent = '';
-  try { await namen(); await haus(a); } catch { if (a !== auftrag) return; const i = HAUS?.str === str ? HAEUSER.findIndex(h => h.nr === HAUS.nr) : -1; if (i >= 0) $('nr').value = i; $('fehler').textContent = 'Die Daten konnten nicht geladen werden. Prüft die Verbindung und wählt die Nummer noch einmal.'; }
+  try { await namen(); await haus(a); } catch { if (a !== auftrag) return; zurueck(); $('fehler').textContent = 'Die Daten konnten nicht geladen werden. Prüft die Verbindung und wählt die Nummer noch einmal.'; }
 }; $('f').onsubmit = e => e.preventDefault();
 
 /* ---------- Zu Freunden ---------- */
-let FREUND = null, KETTE = new Set(), FH = [], fs = -1;
+let FREUND = null, KETTE = new Set(), FH = [], fs = -1, fauftrag = 0;
 /* Inseln auf dem Weg mit den wenigsten großen Straßen. Gibt es mehrere, zählt der mit den kürzesten Sprüngen */
 function kette(J) {
   KETTE = new Set(); if (!FREUND || !HAUS) return; const z = FREUND.insel, mitte = i => [(J.b[i][0] + J.b[i][2]) / 2, (J.b[i][1] + J.b[i][3]) / 2]; if (!D.has(z)) return;
@@ -68,16 +72,18 @@ function kette(J) {
   for (let i = z; i >= 0; i = von.get(i)[1]) KETTE.add(i);
 }
 function freundText(J) {
-  const a = $('fantwort'); if (!FREUND || !HAUS) return void (a.textContent = ''); const d = D.get(FREUND.insel), luft = `Luftlinie sind es ${meter(Math.hypot(FREUND.x - HAUS.x, FREUND.y - HAUS.y))}.`, gleich = d === 1 ? J.rand[HAUS.insel].filter(s => J.rand[FREUND.insel].includes(s)) : [];
+  const a = $('fantwort'); if (!FREUND || !HAUS) return void (a.textContent = ''); const d = D.get(FREUND.insel), luft = `Luftlinie sind es ${meter(Math.hypot(FREUND.x - HAUS.x, FREUND.y - HAUS.y))}.`,
+    /* Der Name der Straße, die beide Inseln trennt. Wechselt sie den Namen oder liegen sie über Eck, sind es mehrere */
+    dort = d === 1 ? (J.zw?.[HAUS.insel][J.nb[HAUS.insel].indexOf(FREUND.insel)] || []).map(i => J.rand[HAUS.insel][i]) : [];
   if (HAUS.insel < 0 || FREUND.insel < 0) return void (a.innerHTML = `<b>${HAUS.insel < 0 ? 'Eure Adresse' : 'Diese Adresse'} liegt auf einem kleinen Rest zwischen großen Straßen.</b> Wie viele Straßen dazwischenliegen, lässt sich hier nicht sagen. ${luft}`);
-  a.innerHTML = d === 0 ? `<b>Ihr wohnt auf derselben Insel.</b> Euer Kind muss über keine große Straße. ${luft}` : !d ? `<b>Dorthin führt kein Weg nur über Ampeln und Zebrastreifen.</b> ${luft}` : `<b>Dazwischen ${d === 1 ? `liegt eine große Straße${gleich.length === 1 ? ': ' + esc(gleich[0]) : ''}.` : `liegen mindestens ${zahlwort(d)} große Straßen.`}</b> ${d <= n ? 'Eure Regel reicht dafür.' : 'Eure Regel reicht dafür noch nicht.'} ${luft}`;
+  a.innerHTML = d === 0 ? `<b>Ihr wohnt auf derselben Insel.</b> Euer Kind muss über keine große Straße. ${luft}` : !d ? `<b>Dorthin führt kein Weg nur über Ampeln und Zebrastreifen.</b> ${luft}` : `<b>Dazwischen ${d === 1 ? `liegt eine große Straße${dort.length ? ': ' + esc(dort.join(', ').replace(/, ([^,]*)$/, ' oder $1')) : ''}.` : `liegen mindestens ${zahlwort(d)} große Straßen.`}</b> ${d <= n ? 'Eure Regel reicht dafür.' : 'Eure Regel reicht dafür noch nicht.'} ${luft}`;
 }
 async function freund(i) { FREUND = i < 0 ? null : FH[i]; const J = await inselnLaden(); kette(J); if (HAUS) zeigen(); }
 const feldFreund = suchfeld($('fstr'), $('fvor'), { ...STRASSE, fehler: $('ffehler'), alt: () => fs >= 0 ? zeig(fs) : '',
-  weg: t => { if (!t.trim()) { fs = -1; FH = []; $('fnr').replaceChildren(new Option('')); $('fnr').disabled = true; freund(-1); } else if (fs >= 0) $('fstr').value = zeig(fs); else $('ffehler').textContent = 'Wählt eine Straße aus den Vorschlägen.'; },
+  weg: t => { if (!t.trim()) { fauftrag++; fs = -1; FH = []; $('fnr').replaceChildren(new Option('')); $('fnr').disabled = true; freund(-1); } else if (fs >= 0) $('fstr').value = zeig(fs); else $('ffehler').textContent = 'Wählt eine Straße aus den Vorschlägen.'; },
   nimm: async (s, nr) => {
-    $('fstr').value = zeig(s); $('ffehler').textContent = '';
-    try { const L = await haeuser(s); fs = s; FH = L; $('fnr').disabled = false; $('fnr').replaceChildren(...L.map((h, i) => new Option(h.nr, i))); const i = L.findIndex(h => h.nr === nr); $('fnr').value = Math.max(0, i); if (nr && i < 0) $('ffehler').textContent = `Die Nummer ${nr} steht nicht in der Adressliste. Wählt rechts eine andere.`; await freund(Math.max(0, i)); } catch { $('ffehler').textContent = 'Die Daten konnten nicht geladen werden. Prüft die Verbindung und wählt die Straße noch einmal.'; }
+    const a = ++fauftrag; $('fstr').value = zeig(s); $('ffehler').textContent = ''; $('fnr').disabled = true;
+    try { const L = await haeuser(s); if (a !== fauftrag) return; fs = s; FH = L; $('fnr').disabled = false; $('fnr').replaceChildren(...L.map((h, i) => new Option(h.nr, i))); const i = L.findIndex(h => h.nr === nr); $('fnr').value = Math.max(0, i); if (nr && i < 0) $('ffehler').textContent = `Die Nummer ${nr} steht nicht in der Adressliste. Wählt rechts eine andere.`; await freund(Math.max(0, i)); } catch { if (a !== fauftrag) return; $('fstr').value = fs >= 0 ? zeig(fs) : ''; $('fnr').disabled = fs < 0; $('ffehler').textContent = `Die Daten für „${zeig(s)}“ konnten nicht geladen werden. Prüft die Verbindung und wählt die Straße noch einmal.`; }
   } });
 $('fnr').onchange = e => freund(+e.target.value); $('ff').onsubmit = $('sf').onsubmit = e => e.preventDefault();
 
@@ -116,7 +122,7 @@ async function zeigen() {
   const sp = da.reduce((s, i) => s + JI.sp[i], 0), gs = S.schule.filter(q => menge.has(q[2])).length, ha = da.reduce((s, i) => s + JI.ha[i], 0);
   const spt = sp ? sp === 1 ? 'einen Spielplatz' : `${zahlwort(sp)} Spielplätze` : 'keinen Spielplatz', gst = gs ? gs === 1 ? 'eine Grundschule' : `${zahlwort(gs)} Grundschulen` : 'keine Grundschule';
   $('haupt').textContent = da.length ? `${n ? 'Euer Kind erreicht' : 'Auf eurer Insel gibt es'} ${spt} und ${gst}.` : 'Diese Adresse liegt auf einem kleinen Rest zwischen großen Straßen. Eine eigene Insel zeigt die Karte hier nicht.';
-  const gr = n ? [] : JI.rand[HAUS.insel] || []; $('grenze').textContent = da.length ? `Das sind etwa ${fz(Math.max(1, ha < 100 ? Math.round(ha / .714) : Math.round(ha / 7.14) * 10))} Fußballfelder.${gr.length ? ` Die Insel endet an: ${reihe(gr.slice(0, 5))}.` : ''}` : '';
+  const gr = n ? [] : JI.rand[HAUS.insel] || [], kurz = gr.length > 6 ? [...gr.slice(0, 5), zahlwort(gr.length - 5) + ' weiteren großen Straßen'] : gr; $('grenze').textContent = da.length ? `Das sind etwa ${fz(Math.max(1, ha < 100 ? Math.round(ha / .714) : Math.round(ha / 7.14) * 10))} Fußballfelder.${gr.length ? ` Die Insel endet an: ${reihe(kurz)}.` : ''}` : '';
   schulweg(S, D.get(HAUS.ziel?.[2])); freundText(JI);
   const b = rahmen([...da.map(i => JI.b[i]), ...(FREUND ? [[FREUND.x - 150, FREUND.y - 150, FREUND.x + 150, FREUND.y + 150]] : []), ...[...KETTE].filter(i => D.get(i) > n && i !== FREUND.insel).map(i => JI.b[i]), [HAUS.x - 150, HAUS.y - 150, HAUS.x + 150, HAUS.y + 150], HAUS.weglinie || []]); held.zeige(b, erst); erst = frei = false; $('karte').style.touchAction = ''; flut();
   $('karte').setAttribute('aria-label', `Karte: ${HAUS.name} auf einer Insel im Meer. ${$('haupt').textContent} ${$('grenze').textContent}`);
@@ -143,17 +149,23 @@ $('karte').onpointermove = e => { if (zug) { cancelAnimationFrame(held.lauf); he
 /* ---------- Karte für den Kühlschrank ---------- */
 /* Das Blatt ist 1000 Punkte breit und doppelt so fein gezeichnet, damit Straßennamen auf Papier lesbar sind */
 let druckt = false;
-async function blatt(knopf, karte, hoehe, ort, regel, rand, liste = '') {
+async function blatt(knopf, karte, hoehe, texte) {
   if (druckt) return; druckt = true; const text = knopf.textContent;
   const c = document.createElement('canvas'); c.style.cssText = `position:absolute;left:-9999px;width:1000px;height:${hoehe}px`; document.body.append(c); const k = new Karte(c, karte.malen); k.masse = () => { k.W = 1000; k.H = hoehe; k.q = 2; if (c.width !== 2000) { c.width = 2000; c.height = 2 * hoehe; } }; c.width = 0; k.masse(); k.feld = () => [24, 24, 976, hoehe - 24];
   const b = karte.passend; k.S = Math.min(952 / (b[2] - b[0]), (hoehe - 48) / (b[3] - b[1]), 1.6); k.m = [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2]; k.sichtbareKacheln();
   /* Erst drucken, wenn alle Kartenteile da sind, höchstens nach acht Sekunden */
   for (let i = 0; i < 80 && (i < 5 || Object.values(kacheln).includes(null)); i++) { if (i === 5) knopf.textContent = 'Karte wird vorbereitet'; await new Promise(r => setTimeout(r, 100)); }
-  knopf.textContent = text; druckt = false; k.jetzt(); $('druckbild').src = c.toDataURL('image/png'); await $('druckbild').decode(); c.remove();
+  knopf.textContent = text; druckt = false;
+  /* Wer in der Zwischenzeit etwas anderes gewählt hat, bekommt das Blatt dafür */
+  if (karte.passend !== b) { c.remove(); return blatt(knopf, karte, hoehe, texte); }
+  const [ort, regel, rand, liste = ''] = texte(); k.jetzt(); $('druckbild').src = c.toDataURL('image/png'); await $('druckbild').decode(); c.remove();
   $('druckort').textContent = ort; $('druckregel').textContent = regel; $('druckrand').textContent = rand; $('druckliste').innerHTML = liste; document.body.classList.toggle('schulblatt', !!liste); document.body.classList.add('blatt'); print();
 }
-$('drucken').onclick = e => HAUS && blatt(e.currentTarget, held, 487, 'Meine Insel: ' + HAUS.name, n ? `Ich darf über ${zahlwort(n)} große Straße${n > 1 ? 'n' : ''}, immer an Ampel oder Zebrastreifen.` : 'Ich darf bis zur großen Straße.', $('grenze').textContent.replace(/^.*Die Insel endet an: /, 'Hier ist Schluss: '));
-addEventListener('afterprint', () => document.body.classList.remove('blatt'));
+/* Auf dem Blatt stehen alle Grenzstraßen, nicht nur die längsten */
+$('drucken').onclick = e => HAUS && blatt(e.currentTarget, held, 487, () => ['Meine Insel: ' + HAUS.name, n ? `Ich darf über ${zahlwort(n)} große Straße${n > 1 ? 'n' : ''}, immer an Ampel oder Zebrastreifen.` : 'Ich darf bis zur großen Straße.', !n && JI.rand[HAUS.insel]?.length ? `Hier ist Schluss: ${reihe(JI.rand[HAUS.insel])}.` : $('grenze').textContent]);
+/* Das iPhone meldet das Ende des Druckens schon, während der Druckdialog noch offen ist. Mit Touchscreen bleibt das Blatt deshalb bis zur nächsten Berührung */
+const druckEnde = () => document.body.classList.remove('blatt');
+addEventListener('afterprint', () => matchMedia('(any-pointer: coarse)').matches ? addEventListener('pointerdown', druckEnde, { once: true }) : druckEnde());
 
 /* ---------- Berlin als Inselmeer ---------- */
 /* Baut eine Karte erst, wenn sie in die Nähe kommt. Klappt das Laden nicht, steht es bei hin, und alle fünf Sekunden folgt ein neuer Versuch */
@@ -168,15 +180,16 @@ spaet($('stadt'), $('stadtinfo'), async () => {
   k.feld = () => [6, 6, k.W - 6, k.H - 6]; k.zeige(rahmen(J.b), true);
   const treffer = e => { const r = k.c.getBoundingClientRect(), [x, y] = k.welt(e.clientX - r.left, e.clientY - r.top); k.x.setTransform(1, 0, 0, 1, 0, 0); let t = -1; for (let i = 0; i < J.p.length; i++) { const b = J.b[i]; if (x > b[0] && x < b[2] && y > b[1] && y < b[3] && k.x.isPointInPath(J.p[i], x, y, 'evenodd')) t = i; } return t; };
   const info = (i, neu) => { if ((i === gewInsel && !neu) || i < 0) return; gewInsel = i; k.neu(); $('stadtinfo').textContent = `${gewaehlt && i === HAUS?.insel ? 'Eure Insel' : 'Insel'} in ${J.ort[i] || 'Berlin'}: ${J.ki[i] >= 5 ? `rund ${fz(J.ki[i] < 100 ? J.ki[i] : Math.round(J.ki[i] / 10) * 10)} Kinder zwischen 6 und 9` : 'kaum Kinder zwischen 6 und 9'}, ${J.sp[i] === 1 ? 'ein Spielplatz' : `${J.sp[i] ? fz(J.sp[i]) : 'keine'} Spielplätze`}${J.ki[i] >= 5 && J.an[i] >= 0 ? `. Bei ${J.an[i]} von 100 Kindern liegt die Schule auf der Insel.` : '.'}`; };
-  k.c.onpointermove = e => info(treffer(e)); k.c.onclick = e => info(treffer(e)); stadtInfo = () => { if (gewaehlt && HAUS) info(HAUS.insel, true); }; stadtInfo();
+  k.c.onpointermove = e => info(treffer(e)); k.c.onclick = e => info(treffer(e)); stadtInfo = () => { if (!gewaehlt || !HAUS) return; if (HAUS.insel >= 0) return info(HAUS.insel, true); gewInsel = -1; k.neu(); $('stadtinfo').textContent = 'Eure Adresse liegt auf einem kleinen Rest zwischen großen Straßen. Eine eigene Insel hat sie hier nicht.'; }; stadtInfo();
 });
 
 /* ---------- Eure Schule: alle Wege eines Einschulungsbereichs ---------- */
 let schuleNeu = null;
 spaet($('skarte'), $('sfehler'), async () => {
-  const [J, S] = await Promise.all([inselnLaden(), hole('schulen.json')]), voll = new Float32Array(J.p.length).fill(1), leer = {}, name = i => `${S.schule[i][3]} (${S.bezirk[S.schule[i][4]]})`, Q = S.schule.map((q, i) => q[5] < 0 ? '' : norm(name(i))); let wahl = -1, selbst = false, W = [], stufen = [], ue = [], mal = 0;
+  const [J, S] = await Promise.all([inselnLaden(), hole('schulen.json')]), voll = new Float32Array(J.p.length).fill(1), leer = {}, name = i => `${S.schule[i][3]} (${S.bezirk[S.schule[i][4]]})`, Q = S.schule.map((q, i) => q[5] < 0 ? '' : norm(name(i))); let wahl = -1, ohne = null, selbst = false, W = [], stufen = [], ue = [], mal = 0;
   const k = new Karte($('skarte'), k => {
-    if (wahl < 0) return; const T = k.sichtbareKacheln(), c = k.x; grundbild(k, J, voll, leer, T); c.lineCap = c.lineJoin = 'round';
+    if (wahl < 0 && !ohne) return; const T = k.sichtbareKacheln(), c = k.x; grundbild(k, J, voll, leer, T); c.lineCap = c.lineJoin = 'round';
+    if (ohne) { S.schule.forEach(q => k.punkt(q[0], q[1], 9, FARBE.schule)); return strassennamen(k, T, () => true, [k.schild(ohne.nr, ...k.px(ohne.x, ohne.y), FARBE.tinte)]); }
     const strich = (P, b, f) => { c.beginPath(); for (const i of P) { const q = W[i], z = W[q[2]]; c.moveTo(...k.px(q[0], q[1])); c.lineTo(...k.px(z[0], z[1])); } c.lineWidth = b; c.strokeStyle = f; c.stroke(); };
     for (const [b, P] of stufen) strich(P, b + 3, '#fff'); for (const [b, P] of stufen) strich(P, b, FARBE.tinte);
     const belegt = ue.map(([st], i) => { const q = S.stelle[st]; return k.schild(String(i + 1), ...k.px(q[3], q[4]), '#fff', FARBE.tinte); });
@@ -184,7 +197,7 @@ spaet($('skarte'), $('sfehler'), async () => {
   });
   k.feld = () => [34, 44, k.W - 34, k.H - 34];
   const zeig = async (i, sofort) => {
-    const a = ++mal, e = S.schule[i][5], X = await hole(`weg/${e}.json`).catch(f => { if (a === mal) throw f; }); if (a !== mal) return; wahl = i; W = X; const B = S.bereich[e], alle = S.schule.filter(q => q[5] === e).map(q => q[3]); ue = B.ue;
+    const a = ++mal, e = S.schule[i][5], X = await hole(`weg/${e}.json`).catch(f => { if (a === mal) throw f; }); if (a !== mal) return; wahl = i; ohne = null; $('sdruck').disabled = false; W = X; const B = S.bereich[e], alle = S.schule.filter(q => q[5] === e).map(q => q[3]); ue = B.ue;
     const G = [[0, 1.5], [3, 3], [10, 5], [30, 8], [80, 12]]; stufen = G.map(([ab, b], j) => [b, X.map((_, i) => i).filter(i => X[i][2] >= 0 && X[i][4] >= ab && X[i][4] < (G[j + 1]?.[0] ?? 1e9))]);
     if (!feldSchule.getippt) $('sname').value = name(i); const viele = v => fz(v >= 100 ? Math.round(v / 10) * 10 : v);
     $('stext').textContent = `${alle.length > 1 ? `${reihe(alle)} teilen sich einen Einschulungsbereich. Dort` : 'Im Einschulungsbereich'} wohnen rund ${viele(B.k)} Kinder zwischen 6 und 9 Jahren. ${B.null >= 99 ? 'Alle erreichen die Schule ohne große Straße.' : `${100 - B.null} von 100 müssen über eine große Straße, die meisten hier:`}`;
@@ -192,9 +205,12 @@ spaet($('skarte'), $('sfehler'), async () => {
     $('skarte').setAttribute('aria-label', `Karte der Schulwege: ${name(i)}. ${$('stext').textContent}`); k.zeige(rahmen([X.filter(q => q[2] < 0 || q[4] > 0).flatMap(q => [q[0], q[1]])]), sofort);
   };
   const feldSchule = suchfeld($('sname'), $('svor'), { laden: async () => {}, da: () => true, suche: t => [suche(Q, t), ''], text: name, was: 'Schule', viele: 'Schulen', liste: 'Schulliste', fehler: $('sfehler'), alt: () => wahl < 0 ? '' : name(wahl), nimm: i => { const vor = selbst; selbst = true; zeig(i).catch(() => { selbst = vor; $('sname').value = wahl < 0 ? '' : name(wahl); $('sfehler').textContent = 'Die Schulwege konnten nicht geladen werden. Prüft die Verbindung und wählt die Schule noch einmal.'; }); } });
-  $('sdruck').onclick = e => wahl >= 0 && blatt(e.currentTarget, k, 404, S.schule[wahl][3], $('stext').textContent.replace(', die meisten hier:', '.'), 'Je dicker die Linie, desto mehr Kinder gehen dort entlang, wenn alle den kürzesten Weg über Ampeln und Zebrastreifen nehmen. Das ist eine Grundlage zum Reden, kein fertiger Schulwegplan.', $('sliste').innerHTML || '<li>Kein Übergang nötig</li>');
+  $('sdruck').onclick = e => wahl >= 0 && blatt(e.currentTarget, k, 404, () => [S.schule[wahl][3], $('stext').textContent.replace(', die meisten hier:', '.'), 'Je dicker die Linie, desto mehr Kinder gehen dort entlang, wenn alle den kürzesten Weg über Ampeln und Zebrastreifen nehmen. Das ist eine Grundlage zum Reden, kein fertiger Schulwegplan.', $('sliste').innerHTML || '<li>Kein Übergang nötig</li>']);
   /* Solange niemand selbst eine Schule wählt, gehört die Karte zur Adresse von oben */
-  schuleNeu = sofort => { if (selbst || !HAUS?.ziel) return; const i = S.schule.findIndex(q => q === HAUS.ziel || q[3] === HAUS.ziel[3] && q[0] === HAUS.ziel[0]); if (i >= 0 && i !== wahl) zeig(i, sofort === true).catch(() => { $('sfehler').textContent = 'Die Schulwege konnten nicht geladen werden. Prüft die Verbindung.'; }); };
+  schuleNeu = (sofort, eigene) => { if (eigene) selbst = false; if (selbst || !HAUS) return;
+    /* Ohne zuständige Schule zeigt die Karte die Umgebung der Adresse, und das Feld ist leer */
+    if (!HAUS.ziel) { mal++; wahl = -1; ohne = HAUS; $('sdruck').disabled = true; if (!feldSchule.getippt) $('sname').value = ''; $('sliste').innerHTML = ''; $('stext').textContent = 'Zu eurer Adresse gibt es hier keinen Schulweg. Wählt selbst eine Grundschule aus.'; $('skarte').setAttribute('aria-label', `Karte der Umgebung von ${HAUS.name}`); return k.zeige([HAUS.x - 900, HAUS.y - 900, HAUS.x + 900, HAUS.y + 900], sofort === true); }
+    const i = S.schule.findIndex(q => q === HAUS.ziel || q[3] === HAUS.ziel[3] && q[0] === HAUS.ziel[0]); if (i >= 0 && i !== wahl) zeig(i, sofort === true).catch(() => { $('sfehler').textContent = 'Die Schulwege konnten nicht geladen werden. Prüft die Verbindung.'; }); };
   schuleNeu(true);
 });
 
@@ -242,6 +258,7 @@ $('teilen').onclick = async () => {
 
 /* ---------- Zugeklappte Antworten: Links darauf und der Druck öffnen sie ---------- */
 document.addEventListener('click', e => { const z = e.target.closest('a[href^="#"]')?.hash.slice(1), d = z && $(z); if (d?.tagName === 'DETAILS') d.open = true;
+  if (z === 'eure-schule') schuleNeu?.(false, true); /* „Alle Wege zu dieser Schule“ meint die Schule der Adresse, auch wenn unten schon eine andere gewählt war */
   /* Mit gewählter Adresse selbst hinscrollen, sonst löscht der Sprung sie aus der Adresszeile */
   if (!d || !location.hash.includes('strasse=') || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); history.pushState(null, '', location.href); d.scrollIntoView(); if (!d.matches('a,button,input')) d.tabIndex = -1; d.focus({ preventScroll: true }); });
 addEventListener('beforeprint', () => { if (!document.body.classList.contains('blatt')) document.querySelectorAll('details').forEach(d => { d.open = true; }); });

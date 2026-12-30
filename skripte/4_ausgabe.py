@@ -192,6 +192,20 @@ def inselflaechen():
     return o
 
 
+def dazwischen(paare, flaeche, gr, rand):
+    """Welche große Straße trennt zwei Nachbarinseln? Die, die an beiden zugleich entlangführt, mindestens 50 m weit. Die längste zuerst, als Nummer in rand. Mehr als drei Namen helfen niemandem, dann bleibt die Liste leer"""
+    nah = shapely.buffer(np.array(flaeche, dtype=object), 20, quad_segs=4)
+    a, b = np.array(paare).T
+    streifen = shapely.intersection(nah[a], nah[b])
+    je = [collections.Counter() for _ in paare]
+    p, k = shapely.STRtree(sg[gr]).query(streifen, predicate='intersects')
+    for i, u, l in zip(p, gr[k], shapely.length(shapely.intersection(streifen[p], sg[gr][k]))):
+        if names[u]:
+            je[i][names[u]] += l
+    aus = {q: [rand[q[0]].index(n) for n, l in z.most_common() if l > 50 and n in rand[q[0]]] for q, z in zip(paare, je)}
+    return {q: v if len(v) < 4 else [] for q, v in aus.items()}
+
+
 def main():
     for q in (ZIEL, TAB):
         if q.exists():
@@ -215,11 +229,14 @@ def main():
     flaeche = [(shapely.union_all(F[k]) if len(F[k]) > 1 else F[k][0]) for k in ids]
     sag('Inseln', len(ids), 'mit Adressen, aber ohne Fläche:', sum(k not in neu for k in wohn), 'Kinder dort', round(A.kinder[~A.insel.isin(ids)].sum()))
     gr = np.where(S.gross)[0]
+    # Grenzstraßen: Es zählt nur die Strecke, die wirklich an der Insel entlangführt. Wer sie bloß an einer Ecke berührt (unter 50 m), ist keine Grenze
     rand = [collections.Counter() for _ in ids]
     si, fi = shapely.STRtree(flaeche).query(sg[gr], predicate='dwithin', distance=20)
-    for u, v in zip(si, fi):
+    nah = shapely.buffer(np.array(flaeche, dtype=object), 20, quad_segs=4)
+    for u, v, l in zip(si, fi, shapely.length(shapely.intersection(sg[gr][si], nah[fi]))):
         if names[gr[u]]:
-            rand[v][names[gr[u]]] += sg[gr[u]].length
+            rand[v][names[gr[u]]] += l
+    rand = [[n for n, l in q.most_common() if l > 50] for q in rand]
     kinder = A.groupby('insel').kinder.sum()
     sp = SP.groupby('insel').size()
     orte = A.groupby('insel').ort_name.agg(lambda s: s.mode()[0])
@@ -233,10 +250,12 @@ def main():
                 o.append([kette(q.exterior.coords)] + [kette(h.coords) for h in q.interiors if shapely.Polygon(h).area > 4000])
         return o
 
+    nb = [sorted(neu[v] for v in J['nb'].get(str(k), []) if v in neu) for k in ids]
+    zw = dazwischen([(i, v) for i, q in enumerate(nb) for v in q], flaeche, gr, rand)
     schreib(ZIEL / 'inseln.json', dict(
         f=[ringe(p) for p in flaeche],
-        nb=[sorted(neu[v] for v in J['nb'].get(str(k), []) if v in neu) for k in ids],
-        rand=[[n for n, l in q.most_common(7) if l > 80] for q in rand],
+        nb=nb, zw=[[zw[i, v] for v in q] for i, q in enumerate(nb)],
+        rand=rand,
         ha=[round(p.area / 1e4, 1) for p in flaeche], sp=[int(sp.get(k, 0)) for k in ids], ki=[round(kinder.get(k, 0)) for k in ids],
         ort=[orte.get(k, '') for k in ids], an=[round(anteil[k]) if k in anteil else -1 for k in ids]))
 
@@ -250,7 +269,7 @@ def main():
 
     schreib(TAB / 'inseln.geojson', dict(type='FeatureCollection', features=[
         dict(type='Feature', geometry=json.loads(shapely.to_geojson(form(p)), parse_float=lambda z: round(float(z), 5)), properties=dict(
-            insel=i, ortsteil=orte.get(k, ''), hektar=round(p.area / 1e4, 1), grosse_strassen_am_rand=[n for n, l in rand[i].most_common(7) if l > 80],
+            insel=i, ortsteil=orte.get(k, ''), hektar=round(p.area / 1e4, 1), grosse_strassen_am_rand=rand[i],
             spielplaetze=int(sp.get(k, 0)), kinder_6_bis_9=round(kinder.get(k, 0)), prozent_schule_auf_der_insel=round(anteil[k]) if k in anteil else None))
         for i, (k, p) in enumerate(zip(ids, flaeche))]))
 

@@ -7,7 +7,8 @@ Gerechnet wird hier nur mit den ausgelieferten Dateien und den Rohdaten, nicht m
 4. Öffnet sich die Karte der Inseln richtig, und stimmen ihre Flächen?
 5. Liegen die Unfälle beim Überqueren wirklich so oft auf großen Straßen? (anderer Weg als in Schritt 5: zwei Abstände statt der nächsten Straße)
 6. Passen die Kinder je Wegstück („Eure Schule“) zu den Kindern je Übergang und je Schule?
-7. Stimmen die Zahlen im Text der Seite?
+7. Nennt die Seite zu jeder Insel die richtigen Grenzstraßen? (anderer Weg als in Schritt 4: vom Inselrand aus gemessen statt von der Straße aus)
+8. Stimmen die Zahlen im Text der Seite?
 """
 import json
 import pathlib
@@ -111,6 +112,17 @@ aussen = [q.exterior.is_ccw for q in shapely.get_parts(geo)]
 gut = len(F) == Z['inseln_karte'] and shapely.is_valid(geo).all() and all(aussen) and (np.abs(eben - soll) < .06 + .02 * soll).all()
 fehler += [] if gut else ['GeoJSON']
 sag(f'GeoJSON: {len(F)} Inseln, alle gültig {shapely.is_valid(geo).all()}, Fläche weicht im Mittel {np.median(np.abs(eben / soll - 1)):.1%} ab')
+
+namen, fehlt, zuviel = T.strassenname.values[gross.values], [], []
+for i, flaechen in enumerate(I['f']):
+    rand = [shapely.LineString(np.cumsum(np.array(q).reshape(-1, 2), axis=0)) for p in flaechen for q in p]
+    punkte = np.concatenate([shapely.get_coordinates(shapely.line_interpolate_point(q, np.arange(0, q.length, 5))) for q in rand])      # alle fünf Meter
+    a, b = baum.query(shapely.points(punkte), predicate='dwithin', distance=22)
+    je = pd.Series([n for _, n in set(zip(a.tolist(), namen[b])) if n], dtype=object).value_counts() * 5
+    fehlt += [(I['ort'][i], n, int(m)) for n, m in je.items() if m >= 90 and n not in I['rand'][i]]
+    zuviel += [(I['ort'][i], n) for n in I['rand'][i] if je.get(n, 0) < 15]
+fehler += ['Grenzstraßen'] if zuviel or len(fehlt) > 10 else []
+sag(f"Grenzstraßen: {sum(map(len, I['rand']))} genannt, davon {len(zuviel)} nicht am Rand, {len(fehlt)} Zweifelsfälle fehlen", fehlt[:6])
 
 U = [u for u in lies('unfaelle') if u[4] == 4]
 ort = shapely.points(np.c_[um.transform([u[0] for u in U], [u[1] for u in U])] - [OX, OY])

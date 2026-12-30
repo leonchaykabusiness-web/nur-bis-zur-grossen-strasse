@@ -49,7 +49,7 @@ Alle liegen in `site/tabellen/` (CSV, UTF-8, Komma). Orte stehen als `breite` un
 
 | Datei | Inhalt |
 |---|---|
-| `inseln.geojson` | Die 760 Inseln als Flächen: Ortsteil, Hektar, große Straßen am Rand, Spielplätze, Kinder zwischen 6 und 9, Anteil mit Schule auf der Insel |
+| `inseln.geojson` | Die 760 Inseln als Flächen: Ortsteil, Hektar, große Straßen am Rand (alle, die mindestens 50 m an der Insel entlangführen, die längste zuerst), Spielplätze, Kinder zwischen 6 und 9, Anteil mit Schule auf der Insel |
 | `grundschulen.csv` | Je Grundschule: Kinder im Bereich, Anteil mit null, einer oder mehr großen Straßen, wichtigste Übergänge |
 | `uebergaenge.csv` | Je Ampel (a) oder Zebrastreifen (z): Kinder auf dem Schulweg |
 | `fehlende_querungen.csv` | 30 Stellen, an denen ein neuer Übergang die meisten Wege verkürzt |
